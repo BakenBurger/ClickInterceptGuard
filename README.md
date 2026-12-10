@@ -71,5 +71,5 @@ Set `CHROME=/path/to/chrome` if Chrome is not at `/usr/bin/google-chrome`. Brand
 
 - The hook runs in the page's own JavaScript world, so a hostile page that runs before it, or that detects it, could evade it.
 - Script attribution uses the call stack; wrapper libraries (e.g. analytics that patch functions) can appear on the stack and be blamed.
-- "Third party" is decided by registrable domain (a short built-in suffix list, no full Public Suffix List and no entity list), so first-party CDNs on other domains (e.g. `cdninstagram.com` for Instagram) count as third party.
+- "Third party" is decided by registrable domain (a short built-in suffix list, no full Public Suffix List) plus a small hand-made list of same-organisation domains (`ENTITIES` in `hook.js`, added in v3 after Microsoft 365 -> SharePoint was blocked when creating a Word file). Sites run by an organisation that is not on the list, and first-party CDNs on other domains, still count as third party. The benchmark uses only `*.test` domains, so the list does not change benchmark results; it does change real-site results, which were measured before it was added. Turn it off with `"entities": false` in the config.
 - The benchmark is small and self-built; test pages share technique families with the pilot pages (different parameters and sites).

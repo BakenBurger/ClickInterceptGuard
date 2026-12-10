@@ -59,7 +59,36 @@
   }
   function siteOf(url) { try { return siteOfHost(new URL(url, location.href).hostname); } catch (_) { return ''; } }
   const PAGE_SITE = siteOfHost(location.hostname);
-  const isThirdParty = (url) => !!url && siteOf(url) !== PAGE_SITE;
+
+  // Same-organisation groups (v3, after a false block on Microsoft 365 -> SharePoint): registrable domains
+  // run by one organisation count as one party, so e.g. a script from office.net opening a document on
+  // sharepoint.com from microsoft365.com is first party. Ad and tracking domains (doubleclick.net,
+  // googlesyndication.com, googletagmanager.com, ...) are deliberately left out, so ad scripts stay third
+  // party; generic hosting shared by many customers (azureedge.net, windows.net, googleusercontent.com,
+  // amazonaws.com, cloudfront.net) is left out too. Turn off with "entities": false in the config.
+  const ENTITIES = {
+    microsoft: ['microsoft.com', 'cloud.microsoft', 'microsoft365.com', 'office.com', 'office.net', 'office365.com',
+      'live.com', 'sharepoint.com', 'onedrive.com', 'microsoftonline.com', 'msauth.net',
+      'msftauth.net', 'msocdn.com', 'outlook.com', 'onenote.com', 'onenote.net', 'skype.com', 'bing.com', 'msn.com',
+      'microsoftstream.com', 'sway.com', 'sfx.ms', 'gfx.ms'],
+    google: ['google.com', 'gstatic.com', 'googleapis.com', 'youtube.com', 'ytimg.com', 'googlevideo.com',
+      'ggpht.com', 'gmail.com', 'withgoogle.com', 'youtube-nocookie.com', 'google.com.my'],
+    meta: ['facebook.com', 'fbcdn.net', 'facebook.net', 'instagram.com', 'cdninstagram.com', 'whatsapp.com',
+      'whatsapp.net', 'messenger.com', 'threads.net'],
+    amazon: ['amazon.com', 'media-amazon.com', 'ssl-images-amazon.com', 'amazon.com.my', 'primevideo.com'],
+    apple: ['apple.com', 'icloud.com', 'mzstatic.com', 'cdn-apple.com'],
+    x: ['x.com', 'twitter.com', 'twimg.com', 't.co'],
+    linkedin: ['linkedin.com', 'licdn.com'],
+    yahoo: ['yahoo.com', 'yimg.com', 'aol.com'],
+    github: ['github.com', 'githubusercontent.com', 'githubassets.com'],
+    zoom: ['zoom.us', 'zoom.com', 'zoomgov.com'],
+  };
+  const PARTY = new Map();
+  if (CFG.entities !== false) for (const [org, sites] of Object.entries(ENTITIES)) for (const s of sites) PARTY.set(s, 'org:' + org);
+  const partyOfSite = (s) => PARTY.get(s) || s;
+  const partyOf = (url) => partyOfSite(siteOf(url));
+  const PAGE_PARTY = partyOfSite(PAGE_SITE);
+  const isThirdParty = (url) => !!url && partyOf(url) !== PAGE_PARTY;
 
   // Removes link decoration (tracking parameters) so that a change that only adds them is not counted (PURL, USENIX Sec 2024).
   const TRACKING = /^(utm_.*|gclid|fbclid|msclkid|dclid|yclid|mc_eid|mc_cid|_ga|_gl|ref|ref_src|igshid|si|spm)$/i;
@@ -284,7 +313,7 @@
     const changed = normalise(cur) !== normalise(b.href);
     const x = {
       href_changed: changed ? 1 : 0,
-      cross_site: changed && siteOf(cur) !== siteOf(b.href) ? 1 : 0,
+      cross_site: changed && partyOf(cur) !== partyOf(b.href) ? 1 : 0,
       third_party_writer: changed && w && isThirdParty(w.script) ? 1 : 0,
       post_load: changed && w && w.t > DCL.t ? 1 : 0,
       click_time: atClick && changed && w && CLICK && w.t >= CLICK.t0 - 50 ? 1 : 0,
@@ -308,7 +337,7 @@
   function eGated(url) {
     if (!E_GATE) return false;
     if (!url || /^about:blank/i.test(url) || /^javascript:/i.test(url)) return true;
-    return siteOf(url) === PAGE_SITE;
+    return partyOf(url) === PAGE_PARTY;
   }
   function evalE(kind, url, script) {
     const rec = ACTIVE;
@@ -319,7 +348,7 @@
     const suppressed = CLICK.suppress.some((s) => s.script && script && siteOf(s.script) === scriptSite);
     const x = {
       third_party: isThirdParty(script) ? 1 : 0,
-      cross_site_target: siteOf(url) !== PAGE_SITE && (!intended || siteOf(url) !== siteOf(intended)) ? 1 : 0,
+      cross_site_target: partyOf(url) !== PAGE_PARTY && (!intended || partyOf(url) !== partyOf(intended)) ? 1 : 0,
       broad_scope: broad ? 1 : 0,
       suppresses_default: suppressed ? 1 : 0,
       new_window: kind === 'open' ? 1 : 0,
@@ -377,7 +406,7 @@
     }
     let crossSite = false;
     const a = clickAnchor || (top.closest && top.closest('a[href]'));
-    if (a && siteOf(a.href) !== PAGE_SITE) crossSite = true;
+    if (a && partyOf(a.href) !== PAGE_PARTY) crossSite = true;
     if (top.tagName === 'IFRAME' && isThirdParty(top.src)) crossSite = true;
     for (let e = top; e && e !== document.body && e.nodeType === 1; e = e.parentElement) {
       if (LISTENERS.some((l) => l.target === e && isThirdParty(l.script))) { crossSite = true; break; }
