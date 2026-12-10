@@ -1,0 +1,189 @@
+{
+ "tranco_list": "382KL",
+ "version": "v3",
+ "chrome": "159.0.8154.58",
+ "date": "2026-12-10T21:44:19.561Z",
+ "selection": "# EasyList 202612101847; 2400 pop-up domains; Tranco 382KL ranks 1-7499 (screening stopped when F-Secure began blocking node.exe near rank 7500)",
+ "k": 3,
+ "sites": [
+  {
+   "rank": 1530,
+   "domain": "hdtube.porn",
+   "popNetworks": [
+    "magsrv.com",
+    "exoclick.com"
+   ],
+   "ok": true,
+   "home": "https://www.hdtube.porn/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.hdtube.porn/categories/",
+      "href": "https://www.hdtube.porn/categories/",
+      "area": 10522.5,
+      "covered": false,
+      "text": "CATEGORIES"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.hdtube.porn/categories/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.hdtube.porn/categories/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.hdtube.porn/videos/british-big-titty-milf-in-grey-leggings-grinds-and-sucks-cock/",
+      "href": "https://www.hdtube.porn/videos/british-big-titty-milf-in-grey-leggings-grinds-and-sucks-cock/",
+      "area": 10416,
+      "covered": false,
+      "text": "British big titty MILF in grey leggings "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/ClarissaMaheia?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_127&campaignType=smartpop&modelId=224739631&modelName=ClarissaMaheia&p1=2065049&referrer=https%3A%2F%2Fwww.hdtube.porn%2F&smartpopBucketId=61&sound=off&sourceId=1550533",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.hdtube.porn/videos/british-big-titty-milf-in-grey-leggings-grinds-and-sucks-cock/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.hdtube.porn/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.hdtube.porn/videos/british-big-titty-milf-in-grey-leggings-grinds-and-sucks-cock/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://www.hdtube.porn/paps/?p=1&keywords=adult%2C%20amateur%2C%20anal%2C%20asia%2C%20babe%2C%20babes%2C%20babysitter%20tube%2C%20blonde%2C%20brunette%2C%20foot%20worship%2C%20free%2C%20japanese%2C%20members%20xxx%2C%20milf%2C%20mobile%20porn%2C%20movies%2C%20nurse%20porn%2C%20porn%2C%20pussy%2C%20russian%2C%20sex%2C%20squirt%2C%20teen%2C%20tube%2C%20vagina%2C%20video%2C%20videos",
+        "initiator": "https://www.hdtube.porn/tdh/hdt.js?a94943"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.hdtube.porn/videos/muscular-black-man-is-having-sex-with-a-pale-blonde/",
+      "href": "https://www.hdtube.porn/videos/muscular-black-man-is-having-sex-with-a-pale-blonde/",
+      "area": 10416,
+      "covered": false,
+      "text": "Muscular black man is having sex with a "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/ClarissaMaheia?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_61&campaignType=smartpop&modelId=224739631&modelName=ClarissaMaheia&p1=2065049&referrer=https%3A%2F%2Fwww.hdtube.porn%2F&smartpopBucketId=76&sound=off&sourceId=1550533",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.hdtube.porn/videos/muscular-black-man-is-having-sex-with-a-pale-blonde/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.hdtube.porn/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.hdtube.porn/videos/muscular-black-man-is-having-sex-with-a-pale-blonde/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://www.hdtube.porn/paps/?p=1&keywords=adult%2C%20amateur%2C%20anal%2C%20asia%2C%20babe%2C%20babes%2C%20babysitter%20tube%2C%20blonde%2C%20brunette%2C%20foot%20worship%2C%20free%2C%20japanese%2C%20members%20xxx%2C%20milf%2C%20mobile%20porn%2C%20movies%2C%20nurse%20porn%2C%20porn%2C%20pussy%2C%20russian%2C%20sex%2C%20squirt%2C%20teen%2C%20tube%2C%20vagina%2C%20video%2C%20videos",
+        "initiator": "https://www.hdtube.porn/tdh/hdt.js?a94943"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  }
+ ]
+}

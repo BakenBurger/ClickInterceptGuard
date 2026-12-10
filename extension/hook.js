@@ -20,6 +20,7 @@
   const ENFORCE = CFG.mode === 'enforce';
   const DEMO = !!CFG.demo;
   const CLICK_WINDOW_MS = 1500;
+  const TAB_UNDER = CFG.tabUnder !== false; // rule added after the v3 real-world run (hdtube.porn tab-under)
   const IS_TOP = window === window.top;
 
   // ---------- native references (so the page cannot fool our own calls) ----------
@@ -475,6 +476,8 @@
   window.open = function (url, ...rest) {
     if (CLICK && !CLICK.restoring && N.now() - CLICK.t0 < CLICK_WINDOW_MS && url) {
       let abs; try { abs = new URL(url, location.href).href; } catch (_) { abs = String(url); }
+      // tab-under, step 1: the clicked link is opened in a NEW tab by a script (see the navigate handler)
+      if (TAB_UNDER && CLICK.intended && normalise(abs) === normalise(CLICK.intended)) CLICK.tabUnder = { t: N.now(), script: callerScript() };
       if (!(CLICK.intended && normalise(abs) === normalise(CLICK.intended)) && !eGated(abs)) {
         const script = callerScript();
         const r = evalE('open', abs, script);
@@ -495,6 +498,15 @@
       const url = e.destination.url;
       if (CLICK.intended && normalise(url) === normalise(CLICK.intended)) return;
       const script = callerScript();
+      // tab-under, step 2: after opening the clicked link in a new tab, a script moves THIS tab elsewhere
+      // (often through a same-site redirector such as /paps/ that the server forwards to the ad, so the
+      // cross-site gate cannot see it). A fixed rule, not a scored feature: the calibrated weights are unchanged.
+      if (CLICK.tabUnder && !e.userInitiated && e.cancelable) {
+        emit({ module: 'E', src: 'tabunder', features: { tab_under: 1 }, score: 1, decision: 'neutralise', rule: true, target: url, initiator: script || CLICK.tabUnder.script, intended: CLICK.intended });
+        if (ENFORCE) { N.preventDefault.call(e); CLICK.navCancelled = true; }
+        if (ENFORCE) toast('neutralise', 'tab-under blocked', `Your link opened in a new tab, and a script tried to send this tab to ${esc(short(url))}.\nThis tab was kept.`, proceed(url, false));
+        return;
+      }
       if (script) {
         if (eGated(url)) return;
         const r = evalE('navigate', url, script);

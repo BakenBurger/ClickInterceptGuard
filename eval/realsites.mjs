@@ -1,7 +1,9 @@
 // Legitimate-site evaluation on Tranco top sites (RQ2: false positives, breakage, overhead).
 // For each site: load the home page without and with the extension, measure load time and JS heap,
 // then click up to K visible same-site links in both browsers and compare where each click ends up.
-// Usage: node eval/realsites.mjs --n 60 --k 3 [--start 1] [--config results/config.json]
+// Usage: node eval/realsites.mjs --n 60 --k 3 [--start 1] [--config results/config.json] [--inject] [--version v3]
+// --inject: inject config + extension/hook.js into every frame at document start instead of --load-extension
+// (branded Chrome 137+ ignores --load-extension; the injected code is the same MAIN-world hook the extension runs).
 import { chromium } from 'playwright-core';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -13,14 +15,17 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = Object.fromEntries(process.argv.slice(2).reduce((a, x, i, arr) => (x.startsWith('--') ? [...a, [x.slice(2), arr[i + 1]]] : a), []));
 const N = Number(args.n || 60), K = Number(args.k || 3), START = Number(args.start || 1), MAXRANK = Number(args.maxrank || 300);
 const CONFIG = path.resolve(args.config || path.join(ROOT, 'results', 'config.json'));
-const VERSION = JSON.parse(fs.readFileSync(CONFIG, 'utf8')).eGate ? 'v2' : 'v1';
+const VERSION = args.version || (JSON.parse(fs.readFileSync(CONFIG, 'utf8')).eGate ? 'v2' : 'v1');
+const INJECT = 'inject' in args;
+// --skip file.csv: domains (2nd column) to leave out, e.g. the ad-heavy sample, so the two samples do not overlap
+const SKIP = new Set(args.skip ? fs.readFileSync(path.resolve(args.skip), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split(',')[1]) : []);
 const OUT = args.out || path.join(ROOT, 'results', 'realsites.json');
-const CHROME = process.env.CHROME || '/usr/bin/google-chrome';
+const CHROME = process.env.CHROME || (process.platform === 'win32' ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : '/usr/bin/google-chrome');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const norm = (u) => { try { const x = new URL(u); return (x.hostname.replace(/^www\./, '') + x.pathname.replace(/\/$/, '')).toLowerCase(); } catch (_) { return u; } };
 
 async function launch(mode) {
-  const exts = extensionsFor(mode, CONFIG);
+  const exts = INJECT ? [] : extensionsFor(mode, CONFIG);
   const a = ['--no-first-run', '--no-default-browser-check', '--lang=en-US'];
   if (exts.length) a.push(`--disable-extensions-except=${exts.join(',')}`, `--load-extension=${exts.join(',')}`);
   const ctx = await chromium.launchPersistentContext(fs.mkdtempSync(path.join(os.tmpdir(), 'cig-real-')), {
@@ -28,6 +33,10 @@ async function launch(mode) {
     ignoreDefaultArgs: ['--disable-extensions', '--disable-component-extensions-with-background-pages'],
     userAgent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
   });
+  if (INJECT && mode === 'cig') {
+    const cfg = { ...JSON.parse(fs.readFileSync(CONFIG, 'utf8')), mode: 'enforce' };
+    await ctx.addInitScript({ content: `self.__CIG_CFG = ${JSON.stringify(cfg)};\n` + fs.readFileSync(path.join(ROOT, 'extension', 'hook.js'), 'utf8') });
+  }
   await sleep(exts.length ? 2000 : 300);
   return ctx;
 }
@@ -105,7 +114,7 @@ async function main() {
   for (const line of lines) {
     if (sites.length >= N) break;
     const [rank, domain] = line.trim().split(',');
-    if (!domain) continue;
+    if (!domain || SKIP.has(domain)) continue;
     const rec = { rank: Number(rank), domain, ok: false };
     try {
       const home = `https://${domain}/`;

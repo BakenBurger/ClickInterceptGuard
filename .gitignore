@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 baselines/
 data/top-1m.csv
+data/tranco_*.zip
+data/easylist.txt
