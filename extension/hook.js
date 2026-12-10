@@ -194,7 +194,7 @@
       const r = evalH(a, to, w, 'write');
       if (r.decision === 'neutralise') {
         CLICK.hBlocked = { to, r };
-        toast('neutralise', 'link hijack blocked', `A script tried to change this link at click time to ${esc(short(to))} (score ${r.score}).\nKept original: ${esc(short(BASE.get(a).href))}`);
+        toast('neutralise', 'link hijack blocked', `A script tried to change this link at click time to ${esc(short(to))} (score ${r.score}).\nKept original: ${esc(short(BASE.get(a).href))}`, proceed(to, a.target === '_blank'));
         return false;
       }
     }
@@ -447,16 +447,19 @@
         for (const [label, fn] of actions) {
           const b = document.createElement('button'); b.textContent = label;
           b.style.cssText = 'font:12px system-ui;padding:4px 8px;border-radius:5px;border:1px solid #bbb;background:#f6f6f6;cursor:pointer';
-          N.addEL.call(b, 'click', (e) => { N.stopProp.call(e); fn(); box.remove(); });
+          // only a real user click counts: the page cannot press these buttons with a scripted click
+          N.addEL.call(b, 'click', (e) => { N.stopProp.call(e); if (!e.isTrusted) return; fn(); box.remove(); });
           row.appendChild(b);
         }
         box.appendChild(row);
       }
       toastHost.shadowRoot.appendChild(box);
-      N.setTimeout(() => box.remove(), DEMO ? 60000 : 7000);
+      N.setTimeout(() => box.remove(), DEMO ? 60000 : actions ? 15000 : 7000);
     } catch (_) {}
   }
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // "Proceed anyway": lets the user go to the destination that was blocked (user's choice overrides the guard).
+  const proceed = (url, newTab) => (url && /^https?:/i.test(url) ? [['Proceed anyway \u2192', () => selfNavigate(url, !!newTab)]] : undefined);
   const short = (u) => { try { const x = new URL(u); return x.host + x.pathname; } catch (_) { return String(u).slice(0, 60); } };
   function outline(el) { if (DEMO && el && el.style) { el.style.setProperty('outline', '4px dashed #c62828', 'important'); el.style.setProperty('outline-offset', '-4px', 'important'); el.style.setProperty('background', 'rgba(198,40,40,.12)', 'important'); el.style.setProperty('opacity', '1', 'important'); } }
 
@@ -521,7 +524,8 @@
     for (const l of LISTENERS) if (l.script && siteOf(l.script) === s && CLICK_TYPES.has(l.type)) l.disabled = true;
     if (ACTIVE) ACTIVE.disabled = true;
     toast('neutralise', kind === 'open' ? 'pop-up hijack blocked' : 'redirect hijack blocked',
-      `Blocked ${esc(short(url))}\nfrom script ${esc(short(script || 'unknown'))} (score ${r.score}).` + (c.intended ? `\nRestoring your link: ${esc(short(c.intended))}` : '\nYour click was kept on this page.'));
+      `Blocked ${esc(short(url))}\nfrom script ${esc(short(script || 'unknown'))} (score ${r.score}).` + (c.intended ? `\nRestoring your link: ${esc(short(c.intended))}` : '\nYour click was kept on this page.'),
+      proceed(url, kind === 'open'));
     if (!c.inDispatch) restoreE(c);
   }
 
@@ -544,6 +548,8 @@
   let vBlock = null;
   function onPointerDown(e) {
     if (!e.isTrusted || e.button !== 0) return;
+    // clicks on our own toast/tooltip are not page clicks: do not score them (a V check here could swallow the button click)
+    if (toastHost && e.composedPath().includes(toastHost)) { CLICK = null; vBlock = null; return; }
     const t0 = N.now();
     const target = e.composedPath()[0];
     const a0 = target && target.closest ? target.closest('a[href]') : null;
@@ -584,6 +590,7 @@
     if (vBlock) {
       N.stopImm.call(e); N.preventDefault.call(e);
       const ov = vBlock.el;
+      const ovA = ov.closest ? ov.closest('a[href]') : null; // where the hidden layer would have sent the user
       // Neutralise: make the overlay click-through, then pass the click to the element the user saw.
       // Disable the overlay and any invisible wrapper layers above the real content.
       const disabled = [];
@@ -598,7 +605,8 @@
       }
       outline(disabled[disabled.length - 1]);
       const under = N.efp.call(document, CLICK.x, CLICK.y).find((el) => !disabled.includes(el) && el !== toastHost);
-      toast('neutralise', 'hidden overlay removed', `An invisible layer covered what you clicked (score ${vBlock.r.score}).\nYour click was passed to: ${esc(under ? (under.innerText || under.tagName).trim().slice(0, 40) : 'page')}`);
+      toast('neutralise', 'hidden overlay removed', `An invisible layer covered what you clicked (score ${vBlock.r.score}).\nYour click was passed to: ${esc(under ? (under.innerText || under.tagName).trim().slice(0, 40) : 'page')}`,
+        ovA ? proceed(N.hrefDesc.get.call(ovA), ovA.target === '_blank') : undefined);
       vBlock = null;
       if (under) {
         const go = () => { CLICK.restoring = true; try { N.click.call(under.closest('a[href],button,[onclick],[role=button]') || under); } finally { CLICK.restoring = false; } };
@@ -618,7 +626,7 @@
       const r = evalH(c.anchor, cur, null, 'click');
       if (ENFORCE && r.decision === 'neutralise') {
         N.hrefDesc.set.call(c.anchor, c.intended);
-        toast('neutralise', 'link hijack blocked', `Link had been changed to ${esc(short(cur))}.\nRestored original: ${esc(short(c.intended))}`);
+        toast('neutralise', 'link hijack blocked', `Link had been changed to ${esc(short(cur))}.\nRestored original: ${esc(short(c.intended))}`, proceed(cur, c.anchor.target === '_blank'));
         if (DEMO) { N.preventDefault.call(e); outline(c.anchor); selfNavigate(c.intended, c.anchor.target === '_blank'); }
       } else if (ENFORCE && r.decision === 'warn') {
         toast('warn', 'link was changed', `This link now goes to ${esc(short(cur))} instead of ${esc(short(c.intended))} (score ${r.score}).`);
@@ -760,7 +768,8 @@
       if (ENFORCE && s.decision === 'neutralise') {
         f.style.setProperty('pointer-events', 'none', 'important');
         outline(f);
-        toast('neutralise', 'hidden frame disabled', `An invisible frame from ${esc(short(f.src))} covered the page (score ${s.score}).\nClicks now reach the page underneath.`);
+        toast('neutralise', 'hidden frame disabled', `An invisible frame from ${esc(short(f.src))} covered the page (score ${s.score}).\nClicks now reach the page underneath.`,
+          [['Re-enable frame', () => f.style.removeProperty('pointer-events')]]);
       }
     }
   }
