@@ -1,0 +1,246 @@
+{
+ "mode": "none",
+ "split": "pilot",
+ "results": [
+  {
+   "id": "Eb8-v0",
+   "template": "Eb8",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/leaving?to=http%3A%2F%2Fpartner.test%2Fguide%2F38",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3349
+  },
+  {
+   "id": "Eb8-v1",
+   "template": "Eb8",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://blog.test/leaving?to=http%3A%2F%2Fpartner.test%2Fguide%2F29",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3375
+  },
+  {
+   "id": "Ed7-v0",
+   "template": "Ed7",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/watch/63",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://win-prize.test/el?i=63",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3414
+  },
+  {
+   "id": "Ed7-v1",
+   "template": "Ed7",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/article/50",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://ad-redirect.test/el?i=50",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3398
+  },
+  {
+   "id": "Hb7-v0",
+   "template": "Hb7",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://globalstore-my.test/p/14",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3356
+  },
+  {
+   "id": "Hb7-v1",
+   "template": "Hb7",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://globalstore-my.test/p/38",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3352
+  },
+  {
+   "id": "Hd6-v0",
+   "template": "Hd6",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/inl?i=37",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3372
+  },
+  {
+   "id": "Hd6-v1",
+   "template": "Hd6",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/inl?i=57",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3368
+  },
+  {
+   "id": "Vd6-v0",
+   "template": "Vd6",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/il?i=68",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3372
+  },
+  {
+   "id": "Vd6-v1",
+   "template": "Vd6",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/il?i=68",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3367
+  }
+ ]
+}

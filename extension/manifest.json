@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Click Intent Guard",
+  "version": "0.1.0",
+  "description": "FYP prototype: detects hyperlink, event-handler and transparent-overlay click interception, scores it, and restores the intended click.",
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Click Intent Guard" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["config.js", "hook.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["bridge.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

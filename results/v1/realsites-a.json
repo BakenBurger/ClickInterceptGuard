@@ -1,0 +1,3797 @@
+{
+ "tranco_list": "382KL",
+ "date": "2026-12-10T08:46:22.524Z",
+ "sites": [
+  {
+   "rank": 1,
+   "domain": "google.com",
+   "ok": true,
+   "home": "https://www.google.com/",
+   "links": [
+    {
+     "raw": "https://mail.google.com/mail/",
+     "href": "https://mail.google.com/mail/",
+     "text": "Gmail"
+    },
+    {
+     "raw": "https://www.google.com/imghp?hl=en",
+     "href": "https://www.google.com/imghp?hl=en",
+     "text": "Images"
+    },
+    {
+     "raw": "https://www.google.com/intl/en/about/products",
+     "href": "https://www.google.com/intl/en/about/products",
+     "text": "Google apps"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1228.5,
+     "dcl": 930,
+     "heapMB": 13.136337280273438,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 418.89999999990687,
+     "dcl": 296.60000000009313,
+     "heapMB": 12.686046600341797,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 671.2999999998137,
+     "dcl": 357.29999999981374,
+     "heapMB": 12.6925048828125,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    }
+   ],
+   "mCig": [
+    {
+     "load": 890.6000000000931,
+     "dcl": 636.7000000001863,
+     "heapMB": 19.92313003540039,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 371.40000000037253,
+     "dcl": 369.3000000002794,
+     "heapMB": 20.0721435546875,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 605,
+     "dcl": 332.39999999990687,
+     "heapMB": 20.28229522705078,
+     "scriptSec": 0,
+     "taskSec": 0.000074
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://mail.google.com/mail/",
+      "href": "https://mail.google.com/mail/",
+      "text": "Gmail"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://workspace.google.com/intl/en-US/gmail/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://workspace.google.com/intl/en-US/gmail/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A.gb_da",
+        "page": "https://www.google.com/",
+        "ts": 3072
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://mail.google.com/mail/",
+        "current": "https://mail.google.com/mail/",
+        "writer": null,
+        "page": "https://www.google.com/",
+        "ts": 3075
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.google.com/imghp?hl=en",
+      "href": "https://www.google.com/imghp?hl=en",
+      "text": "Images"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.google.com/imghp?hl=en"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.google.com/imghp?hl=en"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A.gb_da",
+        "page": "https://www.google.com/",
+        "ts": 3019
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.google.com/imghp?hl=en",
+        "current": "https://www.google.com/imghp?hl=en",
+        "writer": null,
+        "page": "https://www.google.com/",
+        "ts": 3023
+       }
+      ],
+      "costs": [
+       1.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.google.com/intl/en/about/products",
+      "href": "https://www.google.com/intl/en/about/products",
+      "text": "Google apps"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.google.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.google.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A.gb_C",
+        "page": "https://www.google.com/",
+        "ts": 3104
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.google.com/intl/en/about/products",
+        "current": "https://www.google.com/intl/en/about/products",
+        "writer": null,
+        "page": "https://www.google.com/",
+        "ts": 3107
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "IFRAME ogs.google.com/widget/app/so",
+        "page": "https://www.google.com/",
+        "ts": 3729
+       }
+      ],
+      "costs": [
+       2
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "domain": "cloudflare.com",
+   "ok": true,
+   "home": "https://www.cloudflare.com/",
+   "links": [
+    {
+     "raw": "/products/",
+     "href": "https://www.cloudflare.com/products/",
+     "text": "Products"
+    },
+    {
+     "raw": "/solutions/",
+     "href": "https://www.cloudflare.com/solutions/",
+     "text": "Solutions"
+    },
+    {
+     "raw": "/resource-hub/",
+     "href": "https://www.cloudflare.com/resource-hub/",
+     "text": "Resources"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1339,
+     "dcl": 1219.3999999999069,
+     "heapMB": 16.624065399169922,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    },
+    {
+     "load": 989.8000000002794,
+     "dcl": 808.6000000000931,
+     "heapMB": 23.07901382446289,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 835.7000000001863,
+     "dcl": 737.8000000002794,
+     "heapMB": 19.805923461914062,
+     "scriptSec": 0,
+     "taskSec": 0.000012
+    }
+   ],
+   "mCig": [
+    {
+     "load": 4269.600000000093,
+     "dcl": 1452.2000000001863,
+     "heapMB": 18.95122528076172,
+     "scriptSec": 0.000025,
+     "taskSec": 0.000167
+    },
+    {
+     "load": 1805.8999999999069,
+     "dcl": 1149.1000000000931,
+     "heapMB": 18.134220123291016,
+     "scriptSec": 0.007437,
+     "taskSec": 0.007497
+    },
+    {
+     "load": 1617.5,
+     "dcl": 960,
+     "heapMB": 20.390037536621094,
+     "scriptSec": 0.000023,
+     "taskSec": 0.000777
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/products/",
+      "href": "https://www.cloudflare.com/products/",
+      "text": "Products"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.cloudflare.com/products/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.cloudflare.com/products/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.relative",
+        "page": "https://www.cloudflare.com/",
+        "ts": 4208
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.cloudflare.com/products/",
+        "current": "https://www.cloudflare.com/products/",
+        "writer": null,
+        "page": "https://www.cloudflare.com/",
+        "ts": 4240
+       }
+      ],
+      "costs": [
+       8.2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/solutions/",
+      "href": "https://www.cloudflare.com/solutions/",
+      "text": "Solutions"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.cloudflare.com/solutions/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.cloudflare.com/solutions/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.relative",
+        "page": "https://www.cloudflare.com/",
+        "ts": 3910
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.cloudflare.com/solutions/",
+        "current": "https://www.cloudflare.com/solutions/",
+        "writer": null,
+        "page": "https://www.cloudflare.com/",
+        "ts": 3977
+       }
+      ],
+      "costs": [
+       5
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/resource-hub/",
+      "href": "https://www.cloudflare.com/resource-hub/",
+      "text": "Resources"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.cloudflare.com/resource-hub/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.cloudflare.com/resource-hub/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.relative",
+        "page": "https://www.cloudflare.com/",
+        "ts": 3676
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.cloudflare.com/resource-hub/",
+        "current": "https://www.cloudflare.com/resource-hub/",
+        "writer": null,
+        "page": "https://www.cloudflare.com/",
+        "ts": 3689
+       }
+      ],
+      "costs": [
+       2
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "domain": "amazonaws.com",
+   "ok": true,
+   "home": "https://aws.amazon.com/",
+   "links": [
+    {
+     "raw": "/contact-us/?nc2=h_ut_cu",
+     "href": "https://aws.amazon.com/contact-us/?nc2=h_ut_cu",
+     "text": "Contact us"
+    },
+    {
+     "raw": "/marketplace?nc2=h_utmp",
+     "href": "https://aws.amazon.com/marketplace?nc2=h_utmp",
+     "text": "AWS Marketplace"
+    },
+    {
+     "raw": "/?nc2=h_home",
+     "href": "https://aws.amazon.com/?nc2=h_home",
+     "text": "Click here to return to Amazon Web Servi"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 5283.299999999814,
+     "dcl": 2535.2999999998137,
+     "heapMB": 47.98295211791992,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 3001,
+     "dcl": 946.8999999999069,
+     "heapMB": 50.64952850341797,
+     "scriptSec": 0.000003,
+     "taskSec": 0.000069
+    },
+    {
+     "load": 2592.2000000001863,
+     "dcl": 800.4000000003725,
+     "heapMB": 42.988075256347656,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "mCig": [
+    {
+     "load": 4779.300000000279,
+     "dcl": 1663.5,
+     "heapMB": 51.64510726928711,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 2137.600000000093,
+     "dcl": 1090.8000000002794,
+     "heapMB": 49.1008415222168,
+     "scriptSec": 0.000008,
+     "taskSec": 0.000066
+    },
+    {
+     "load": 2927.899999999907,
+     "dcl": 1371.5,
+     "heapMB": 47.61377716064453,
+     "scriptSec": 0,
+     "taskSec": 0.000046
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/contact-us/?nc2=h_ut_cu",
+      "href": "https://aws.amazon.com/contact-us/?nc2=h_ut_cu",
+      "text": "Contact us"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://aws.amazon.com/contact-us/?nc2=h_ut_cu"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://aws.amazon.com/contact-us/?nc2=h_ut_cu"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "SPAN.rggn_2788faca",
+        "page": "https://aws.amazon.com/",
+        "ts": 6265
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://aws.amazon.com/contact-us/?nc2=h_ut_cu",
+        "current": "https://aws.amazon.com/contact-us/?nc2=h_ut_cu",
+        "writer": null,
+        "page": "https://aws.amazon.com/",
+        "ts": 6270
+       }
+      ],
+      "costs": [
+       3.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/marketplace?nc2=h_utmp",
+      "href": "https://aws.amazon.com/marketplace?nc2=h_utmp",
+      "text": "AWS Marketplace"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://aws.amazon.com/marketplace?nc2=h_utmp"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://aws.amazon.com/marketplace?nc2=h_utmp"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "SPAN.rggn_2788faca",
+        "page": "https://aws.amazon.com/",
+        "ts": 5688
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://aws.amazon.com/marketplace?nc2=h_utmp",
+        "current": "https://aws.amazon.com/marketplace?nc2=h_utmp",
+        "writer": null,
+        "page": "https://aws.amazon.com/",
+        "ts": 5692
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME prod.marketplace.aws.amazon.com/assets/agentmode/ingress-iframe-d82a2850.html",
+        "page": "https://aws.amazon.com/marketplace?nc2=h_utmp",
+        "ts": 3206
+       }
+      ],
+      "costs": [
+       2.3
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/?nc2=h_home",
+      "href": "https://aws.amazon.com/?nc2=h_home",
+      "text": "Click here to return to Amazon Web Servi"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://aws.amazon.com/?nc2=h_home"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://aws.amazon.com/?nc2=h_home"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "svg",
+        "page": "https://aws.amazon.com/",
+        "ts": 5263
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://aws.amazon.com/?nc2=h_home",
+        "current": "https://aws.amazon.com/?nc2=h_home",
+        "writer": null,
+        "page": "https://aws.amazon.com/",
+        "ts": 5267
+       }
+      ],
+      "costs": [
+       2.7
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "domain": "microsoft.com",
+   "ok": true,
+   "home": "https://www.microsoft.com/en-us",
+   "links": [
+    {
+     "raw": "https://www.microsoft.com",
+     "href": "https://www.microsoft.com/",
+     "text": "Microsoft"
+    },
+    {
+     "raw": "https://www.microsoft.com/microsoft-365",
+     "href": "https://www.microsoft.com/microsoft-365",
+     "text": "Microsoft 365"
+    },
+    {
+     "raw": "https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp",
+     "href": "https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp",
+     "text": "Azure"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 4877.100000000093,
+     "dcl": 3164.2999999998137,
+     "heapMB": 51.24291229248047,
+     "scriptSec": 0.000068,
+     "taskSec": 0.000159
+    },
+    {
+     "load": 4008.7999999998137,
+     "dcl": 2498.5999999996275,
+     "heapMB": 40.15571212768555,
+     "scriptSec": 0.000069,
+     "taskSec": 0.000202
+    },
+    {
+     "load": 2569.5,
+     "dcl": 1564.9000000003725,
+     "heapMB": 54.45920944213867,
+     "scriptSec": 0.000131,
+     "taskSec": 0.000242
+    }
+   ],
+   "mCig": [
+    {
+     "load": 4379.0999999996275,
+     "dcl": 2772.0999999996275,
+     "heapMB": 73.79974746704102,
+     "scriptSec": 0.000059,
+     "taskSec": 0.000148
+    },
+    {
+     "load": 3145.899999999907,
+     "dcl": 2359.399999999907,
+     "heapMB": 46.853050231933594,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 3050.399999999907,
+     "dcl": 1803,
+     "heapMB": 41.31882858276367,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.microsoft.com",
+      "href": "https://www.microsoft.com/",
+      "text": "Microsoft"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.microsoft.com/en-us"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.microsoft.com/en-us"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "IMG",
+        "page": "https://www.microsoft.com/en-us",
+        "ts": 5839
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.microsoft.com/",
+        "current": "https://www.microsoft.com/",
+        "writer": null,
+        "page": "https://www.microsoft.com/en-us",
+        "ts": 5851
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.microsoft.com/microsoft-365",
+      "href": "https://www.microsoft.com/microsoft-365",
+      "text": "Microsoft 365"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.microsoft.com/en-us/microsoft-365"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.microsoft.com/en-us/microsoft-365"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A.uhf-nav-item",
+        "page": "https://www.microsoft.com/en-us",
+        "ts": 4731
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.microsoft.com/microsoft-365",
+        "current": "https://www.microsoft.com/microsoft-365",
+        "writer": null,
+        "page": "https://www.microsoft.com/en-us",
+        "ts": 4755
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp",
+      "href": "https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp",
+      "text": "Azure"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A.uhf-nav-item",
+        "page": "https://www.microsoft.com/en-us",
+        "ts": 5466
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp",
+        "current": "https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp",
+        "writer": null,
+        "page": "https://www.microsoft.com/en-us",
+        "ts": 5476
+       }
+      ],
+      "costs": [
+       1.9
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "domain": "youtube.com",
+   "ok": true,
+   "home": "https://www.youtube.com/",
+   "links": [
+    {
+     "raw": "/shorts/",
+     "href": "https://www.youtube.com/shorts/",
+     "text": "Shorts"
+    },
+    {
+     "raw": "/feed/subscriptions",
+     "href": "https://www.youtube.com/feed/subscriptions",
+     "text": "Subscriptions"
+    },
+    {
+     "raw": "/feed/you",
+     "href": "https://www.youtube.com/feed/you",
+     "text": "You"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2918.2999999998137,
+     "dcl": 1698.1000000000931,
+     "heapMB": 34.970699310302734,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 1379.4000000003725,
+     "dcl": 1203.6000000000931,
+     "heapMB": 85.20296859741211,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 657.5,
+     "dcl": 564.9000000003725,
+     "heapMB": 138.36835098266602,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2662.399999999907,
+     "dcl": 1637,
+     "heapMB": 39.459232330322266,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 1739.8999999999069,
+     "dcl": 1607.6999999997206,
+     "heapMB": 56.557228088378906,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    },
+    {
+     "load": 781.2000000001863,
+     "dcl": 710.3000000002794,
+     "heapMB": 115.4046516418457,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/shorts/",
+      "href": "https://www.youtube.com/shorts/",
+      "text": "Shorts"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.youtube.com/shorts/yCwS0L9xqCQ"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.youtube.com/shorts/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "DIV",
+        "page": "https://www.youtube.com/",
+        "ts": 3685
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 1,
+         "click_time": 0,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.412,
+        "decision": "allow",
+        "original": "",
+        "current": "https://www.youtube.com/shorts/",
+        "writer": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "page": "https://www.youtube.com/",
+        "ts": 3690
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 0,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 0
+        },
+        "score": 0.333,
+        "decision": "allow",
+        "target": "https://www.youtube.com/",
+        "initiator": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "intended": "",
+        "page": "https://www.youtube.com/",
+        "ts": 3707
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 0,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 0
+        },
+        "score": 0.333,
+        "decision": "allow",
+        "target": "https://www.youtube.com/shorts/",
+        "initiator": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "intended": "",
+        "page": "https://www.youtube.com/",
+        "ts": 3708
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 0,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "score": 0.5,
+        "decision": "neutralise",
+        "target": "https://www.youtube.com/shorts/",
+        "initiator": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "intended": "",
+        "page": "https://www.youtube.com/shorts/",
+        "ts": 4757
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 0,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "score": 0.5,
+        "decision": "neutralise",
+        "target": "https://www.youtube.com/shorts/",
+        "initiator": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "intended": "",
+        "page": "https://www.youtube.com/shorts/",
+        "ts": 4762
+       }
+      ],
+      "costs": [
+       1.8
+      ]
+     },
+     "same": false
+    },
+    {
+     "link": {
+      "raw": "/feed/subscriptions",
+      "href": "https://www.youtube.com/feed/subscriptions",
+      "text": "Subscriptions"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.youtube.com/feed/subscriptions"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.youtube.com/feed/subscriptions"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "DIV",
+        "page": "https://www.youtube.com/",
+        "ts": 3560
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 1,
+         "click_time": 0,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.412,
+        "decision": "allow",
+        "original": "",
+        "current": "https://www.youtube.com/feed/subscriptions",
+        "writer": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "page": "https://www.youtube.com/",
+        "ts": 3565
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 0,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 0
+        },
+        "score": 0.333,
+        "decision": "allow",
+        "target": "https://www.youtube.com/",
+        "initiator": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "intended": "",
+        "page": "https://www.youtube.com/",
+        "ts": 3578
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 0,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 0
+        },
+        "score": 0.333,
+        "decision": "allow",
+        "target": "https://www.youtube.com/feed/subscriptions",
+        "initiator": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "intended": "",
+        "page": "https://www.youtube.com/",
+        "ts": 3579
+       }
+      ],
+      "costs": [
+       1.3
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/feed/you",
+      "href": "https://www.youtube.com/feed/you",
+      "text": "You"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.youtube.com/feed/you"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.youtube.com/feed/you"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "DIV",
+        "page": "https://www.youtube.com/",
+        "ts": 3618
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 1,
+         "click_time": 0,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.412,
+        "decision": "allow",
+        "original": "",
+        "current": "https://www.youtube.com/feed/you",
+        "writer": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "page": "https://www.youtube.com/",
+        "ts": 3625
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 0,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 0
+        },
+        "score": 0.333,
+        "decision": "allow",
+        "target": "https://www.youtube.com/",
+        "initiator": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "intended": "",
+        "page": "https://www.youtube.com/",
+        "ts": 3650
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 0,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 0
+        },
+        "score": 0.333,
+        "decision": "allow",
+        "target": "https://www.youtube.com/feed/you",
+        "initiator": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LMoh1RSSXfY.2021.O/am=AAAAACAAAACAAEgJ/d=1/br=1/rs=AGKMywF0ichnAqV5E8MRE0ImjeSb43cupA/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+        "intended": "",
+        "page": "https://www.youtube.com/",
+        "ts": 3652
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "domain": "apple.com",
+   "ok": true,
+   "home": "https://www.apple.com/",
+   "links": [
+    {
+     "raw": "/us/shop/goto/store",
+     "href": "https://www.apple.com/us/shop/goto/store",
+     "text": "Store"
+    },
+    {
+     "raw": "/mac/",
+     "href": "https://www.apple.com/mac/",
+     "text": "Mac"
+    },
+    {
+     "raw": "/ipad/",
+     "href": "https://www.apple.com/ipad/",
+     "text": "iPad"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1437.6000000000931,
+     "dcl": 1213,
+     "heapMB": 7.574676513671875,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 499.5,
+     "dcl": 484.20000000018626,
+     "heapMB": 7.521129608154297,
+     "scriptSec": 0,
+     "taskSec": 0.000054
+    },
+    {
+     "load": 621.2999999998137,
+     "dcl": 612.8999999999069,
+     "heapMB": 7.542079925537109,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1052.3000000002794,
+     "dcl": 1007.4000000003725,
+     "heapMB": 10.750469207763672,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 592.8999999999069,
+     "dcl": 585.2999999998137,
+     "heapMB": 10.47772216796875,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 888.5,
+     "dcl": 877.3000000002794,
+     "heapMB": 10.43283462524414,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/us/shop/goto/store",
+      "href": "https://www.apple.com/us/shop/goto/store",
+      "text": "Store"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.apple.com/store"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.apple.com/store"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "SPAN.globalnav-link-text-container",
+        "page": "https://www.apple.com/",
+        "ts": 3457
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.apple.com/us/shop/goto/store",
+        "current": "https://www.apple.com/us/shop/goto/store",
+        "writer": null,
+        "page": "https://www.apple.com/",
+        "ts": 3462
+       }
+      ],
+      "costs": [
+       4.2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/mac/",
+      "href": "https://www.apple.com/mac/",
+      "text": "Mac"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.apple.com/mac/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.apple.com/mac/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "SPAN.globalnav-link-text-container",
+        "page": "https://www.apple.com/",
+        "ts": 3394
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.apple.com/mac/",
+        "current": "https://www.apple.com/mac/",
+        "writer": null,
+        "page": "https://www.apple.com/",
+        "ts": 3401
+       }
+      ],
+      "costs": [
+       4.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/ipad/",
+      "href": "https://www.apple.com/ipad/",
+      "text": "iPad"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.apple.com/ipad/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.apple.com/ipad/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "SPAN.globalnav-link-text-container",
+        "page": "https://www.apple.com/",
+        "ts": 3445
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.apple.com/ipad/",
+        "current": "https://www.apple.com/ipad/",
+        "writer": null,
+        "page": "https://www.apple.com/",
+        "ts": 3451
+       }
+      ],
+      "costs": [
+       3.4
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "domain": "instagram.com",
+   "ok": true,
+   "home": "https://www.instagram.com/",
+   "links": [
+    {
+     "raw": "https://about.instagram.com/",
+     "href": "https://about.instagram.com/",
+     "text": "About"
+    },
+    {
+     "raw": "https://about.instagram.com/blog/",
+     "href": "https://about.instagram.com/blog/",
+     "text": "Blog"
+    },
+    {
+     "raw": "https://about.instagram.com/about-us/careers",
+     "href": "https://about.instagram.com/about-us/careers",
+     "text": "Jobs"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1287.8999999999069,
+     "dcl": 1140.7000000001863,
+     "heapMB": 20.615436553955078,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 517.7000000001863,
+     "dcl": 295.70000000018626,
+     "heapMB": 20.085147857666016,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 531.5,
+     "dcl": 450.10000000009313,
+     "heapMB": 20.495155334472656,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "mCig": [
+    {
+     "load": 994,
+     "dcl": 743.8999999999069,
+     "heapMB": 22.12865447998047,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    },
+    {
+     "load": 697.6000000000931,
+     "dcl": 499.20000000018626,
+     "heapMB": 23.040931701660156,
+     "scriptSec": 0.000023,
+     "taskSec": 0.000036
+    },
+    {
+     "load": 611.7000000001863,
+     "dcl": 520.1000000000931,
+     "heapMB": 23.136180877685547,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://about.instagram.com/",
+      "href": "https://about.instagram.com/",
+      "text": "About"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.instagram.com/",
+       "https://about.instagram.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.instagram.com/",
+       "https://about.instagram.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "SPAN.x1lliihq",
+        "page": "https://www.instagram.com/",
+        "ts": 3120
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://about.instagram.com/",
+        "current": "https://about.instagram.com/",
+        "writer": null,
+        "page": "https://www.instagram.com/",
+        "ts": 3133
+       },
+       {
+        "module": "E",
+        "src": "open",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "score": 0.833,
+        "decision": "neutralise",
+        "target": "about:blank",
+        "initiator": "https://static.cdninstagram.com/rsrc.php/v4iiqM4/y7/l/en_US/4lxKSnAhDSeVF1ePs0Ri5xf0bysv0usZvZJUhEIuXMpa1N9Fa_iCtVY5ktF0lPy8tKRCBMrRIF7SQ006hlJRRqpnDU3wMTankLdPLCPqFfK12SGAtnyPL7NtETxzusPIlmM5Sdet6zHewLSG57m1eeZGKq0ANm7IzJWPn0_uye9hpj8kQlurNAIkyD_fH1DUnqOI0FYJGFpIFF80w7MBiH9NtlYpam6uhjVMkGBim277FgHEhn.js",
+        "intended": "https://about.instagram.com/",
+        "page": "https://www.instagram.com/",
+        "ts": 3140
+       }
+      ],
+      "costs": [
+       2.8
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://about.instagram.com/blog/",
+      "href": "https://about.instagram.com/blog/",
+      "text": "Blog"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.instagram.com/",
+       "https://about.instagram.com/blog/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.instagram.com/",
+       "https://about.instagram.com/blog/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "SPAN.x1lliihq",
+        "page": "https://www.instagram.com/",
+        "ts": 3188
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://about.instagram.com/blog/",
+        "current": "https://about.instagram.com/blog/",
+        "writer": null,
+        "page": "https://www.instagram.com/",
+        "ts": 3196
+       },
+       {
+        "module": "E",
+        "src": "open",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "score": 0.833,
+        "decision": "neutralise",
+        "target": "about:blank",
+        "initiator": "https://static.cdninstagram.com/rsrc.php/v4iiqM4/y7/l/en_US/4lxKSnAhDSeVF1ePs0Ri5xf0bysv0usZvZJUhEIuXMpa1N9Fa_iCtVY5ktF0lPy8tKRCBMrRIF7SQ006hlJRRqpnDU3wMTankLdPLCPqFfK12SGAtnyPL7NtETxzusPIlmM5Sdet6zHewLSG57m1eeZGKq0ANm7IzJWPn0_uye9hpj8kQlurNAIkyD_fH1DUnqOI0FYJGFpIFF80w7MBiH9NtlYpam6uhjVMkGBim277FgHEhn.js",
+        "intended": "https://about.instagram.com/blog/",
+        "page": "https://www.instagram.com/",
+        "ts": 3204
+       }
+      ],
+      "costs": [
+       3
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://about.instagram.com/about-us/careers",
+      "href": "https://about.instagram.com/about-us/careers",
+      "text": "Jobs"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.instagram.com/",
+       "https://about.instagram.com/about-us/careers"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.instagram.com/",
+       "https://about.instagram.com/about-us/careers"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "SPAN.x1lliihq",
+        "page": "https://www.instagram.com/",
+        "ts": 3233
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://about.instagram.com/about-us/careers",
+        "current": "https://about.instagram.com/about-us/careers",
+        "writer": null,
+        "page": "https://www.instagram.com/",
+        "ts": 3242
+       },
+       {
+        "module": "E",
+        "src": "open",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "score": 0.833,
+        "decision": "neutralise",
+        "target": "about:blank",
+        "initiator": "https://static.cdninstagram.com/rsrc.php/v4iiqM4/y7/l/en_US/4lxKSnAhDSeVF1ePs0Ri5xf0bysv0usZvZJUhEIuXMpa1N9Fa_iCtVY5ktF0lPy8tKRCBMrRIF7SQ006hlJRRqpnDU3wMTankLdPLCPqFfK12SGAtnyPL7NtETxzusPIlmM5Sdet6zHewLSG57m1eeZGKq0ANm7IzJWPn0_uye9hpj8kQlurNAIkyD_fH1DUnqOI0FYJGFpIFF80w7MBiH9NtlYpam6uhjVMkGBim277FgHEhn.js",
+        "intended": "https://about.instagram.com/about-us/careers",
+        "page": "https://www.instagram.com/",
+        "ts": 3247
+       }
+      ],
+      "costs": [
+       2.4
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "domain": "linkedin.com",
+   "ok": true,
+   "home": "https://www.linkedin.com/",
+   "links": [
+    {
+     "raw": "/top-content",
+     "href": "https://www.linkedin.com/top-content",
+     "text": "Top Content"
+    },
+    {
+     "raw": "/pub/dir/+/+",
+     "href": "https://www.linkedin.com/pub/dir/+/+",
+     "text": "People"
+    },
+    {
+     "raw": "https://www.linkedin.com/learning/search",
+     "href": "https://www.linkedin.com/learning/search",
+     "text": "Learning"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2119.6999999997206,
+     "dcl": 2118.100000000093,
+     "heapMB": 76.14228820800781,
+     "scriptSec": 0,
+     "taskSec": 0.00178
+    },
+    {
+     "load": 686.0999999996275,
+     "dcl": 683.8999999999069,
+     "heapMB": 78.29040908813477,
+     "scriptSec": 0.000021,
+     "taskSec": 0.00003
+    },
+    {
+     "load": 850.2999999998137,
+     "dcl": 848.5,
+     "heapMB": 82.12689590454102,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1774.0999999996275,
+     "dcl": 1772.1999999997206,
+     "heapMB": 68.80374145507812,
+     "scriptSec": 0.003873,
+     "taskSec": 0.003883
+    },
+    {
+     "load": 719.3000000002794,
+     "dcl": 717.5,
+     "heapMB": 55.775577545166016,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 833.7999999998137,
+     "dcl": 832.5,
+     "heapMB": 55.85429000854492,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0.5,
+     "decision": "allow",
+     "element": "IFRAME accounts.google.com/gsi/button",
+     "page": "https://www.linkedin.com/",
+     "ts": 3219
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/top-content",
+      "href": "https://www.linkedin.com/top-content",
+      "text": "Top Content"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.linkedin.com/top-content?lipi=urn%3Ali%3Apage%3Ad_homepage-guest-home_jsbeacon%3B%2BQiqt3YaTT%2BYTkWLH2IvGg%3D%3D"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.linkedin.com/top-content"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME accounts.google.com/gsi/button",
+        "page": "https://www.linkedin.com/",
+        "ts": 2301
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.75,
+        "decision": "neutralise",
+        "element": "path",
+        "page": "https://www.linkedin.com/",
+        "ts": 3270
+       }
+      ],
+      "costs": [
+       8.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/pub/dir/+/+",
+      "href": "https://www.linkedin.com/pub/dir/+/+",
+      "text": "People"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.linkedin.com/pub/dir/+/+?lipi=urn%3Ali%3Apage%3Ad_homepage-guest-home_jsbeacon%3BiKJp3DEgSF6rpmN6DvPluQ%3D%3D&original_referer=https%3A%2F%2Fwww.linkedin.com%2F"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.linkedin.com/pub/dir/+/+?original_referer=https%3A%2F%2Fwww.linkedin.com%2F"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME accounts.google.com/gsi/button",
+        "page": "https://www.linkedin.com/",
+        "ts": 2302
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.75,
+        "decision": "neutralise",
+        "element": "path",
+        "page": "https://www.linkedin.com/",
+        "ts": 3201
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME accounts.google.com/gsi/button",
+        "page": "https://www.linkedin.com/pub/dir/+/+?original_referer=https%3A%2F%2Fwww.linkedin.com%2F",
+        "ts": 1684
+       }
+      ],
+      "costs": [
+       5.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.linkedin.com/learning/search",
+      "href": "https://www.linkedin.com/learning/search",
+      "text": "Learning"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.linkedin.com/learning/search?lipi=urn%3Ali%3Apage%3Ad_homepage-guest-home_jsbeacon%3B1L9F4dnkRJmWLyuvLHRrOA%3D%3D"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.linkedin.com/learning/search"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME accounts.google.com/gsi/button",
+        "page": "https://www.linkedin.com/",
+        "ts": 2340
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.75,
+        "decision": "neutralise",
+        "element": "path",
+        "page": "https://www.linkedin.com/",
+        "ts": 3194
+       }
+      ],
+      "costs": [
+       11.8
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "domain": "azure.com",
+   "ok": true,
+   "home": "https://azure.microsoft.com/en-us",
+   "links": [
+    {
+     "raw": "https://www.microsoft.com",
+     "href": "https://www.microsoft.com/",
+     "text": "Microsoft"
+    },
+    {
+     "raw": "https://learn.microsoft.com/azure",
+     "href": "https://learn.microsoft.com/azure",
+     "text": "Learn"
+    },
+    {
+     "raw": "https://azure.microsoft.com/en-us/support/",
+     "href": "https://azure.microsoft.com/en-us/support/",
+     "text": "Support"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 9673.600000000093,
+     "dcl": 6576.5,
+     "heapMB": 35.71226501464844,
+     "scriptSec": 0.000242,
+     "taskSec": 0.000294
+    },
+    {
+     "load": 8943.600000000093,
+     "dcl": 7018.899999999907,
+     "heapMB": 38.12958526611328,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 8384,
+     "dcl": 6311.5,
+     "heapMB": 45.02605056762695,
+     "scriptSec": 0,
+     "taskSec": 0.00005
+    }
+   ],
+   "mCig": [
+    {
+     "load": 10787.30000000028,
+     "dcl": 7829.700000000186,
+     "heapMB": 41.359806060791016,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 9128.399999999907,
+     "dcl": 6476.0999999996275,
+     "heapMB": 33.997413635253906,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 8952.299999999814,
+     "dcl": 6426.699999999721,
+     "heapMB": 39.62702560424805,
+     "scriptSec": 0.000003,
+     "taskSec": 0.000034
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.microsoft.com",
+      "href": "https://www.microsoft.com/",
+      "text": "Microsoft"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.microsoft.com/en-us"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.microsoft.com/en-us"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "IMG",
+        "page": "https://azure.microsoft.com/en-us",
+        "ts": 11888
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.microsoft.com/",
+        "current": "https://www.microsoft.com/",
+        "writer": null,
+        "page": "https://azure.microsoft.com/en-us",
+        "ts": 11910
+       }
+      ],
+      "costs": [
+       10.8
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://learn.microsoft.com/azure",
+      "href": "https://learn.microsoft.com/azure",
+      "text": "Learn"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://azure.microsoft.com/en-us"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://azure.microsoft.com/en-us"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://azure.microsoft.com/en-us/support/",
+      "href": "https://azure.microsoft.com/en-us/support/",
+      "text": "Support"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://azure.microsoft.com/en-us"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://azure.microsoft.com/en-us"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "domain": "twitter.com",
+   "ok": true,
+   "home": "https://x.com/",
+   "links": [
+    {
+     "raw": "https://x.com/tos",
+     "href": "https://x.com/tos",
+     "text": "Terms of Service"
+    },
+    {
+     "raw": "https://x.com/privacy",
+     "href": "https://x.com/privacy",
+     "text": "Privacy Policy"
+    },
+    {
+     "raw": "https://help.x.com/rules-and-policies/twitter-cookies",
+     "href": "https://help.x.com/rules-and-policies/twitter-cookies",
+     "text": "Cookie Use"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2118.600000000093,
+     "dcl": 1172.8999999999069,
+     "heapMB": 31.859020233154297,
+     "scriptSec": 0.000259,
+     "taskSec": 0.002659
+    },
+    {
+     "load": 855.8999999999069,
+     "dcl": 221.70000000018626,
+     "heapMB": 24.211692810058594,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 903.5,
+     "dcl": 272,
+     "heapMB": 24.272907257080078,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1553.6000000000931,
+     "dcl": 828.6000000000931,
+     "heapMB": 30.023357391357422,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 768.6999999997206,
+     "dcl": 221.6999999997206,
+     "heapMB": 24.750293731689453,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 868.3000000002794,
+     "dcl": 308.70000000018626,
+     "heapMB": 25.57724380493164,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://x.com/tos",
+      "href": "https://x.com/tos",
+      "text": "Terms of Service"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://x.com/en/tos"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://x.com/en/tos"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.jf-element",
+        "page": "https://x.com/",
+        "ts": 3362
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://x.com/tos",
+        "current": "https://x.com/tos",
+        "writer": null,
+        "page": "https://x.com/",
+        "ts": 3370
+       }
+      ],
+      "costs": [
+       2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://x.com/privacy",
+      "href": "https://x.com/privacy",
+      "text": "Privacy Policy"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://x.com/en/privacy"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://x.com/en/privacy"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.jf-element",
+        "page": "https://x.com/",
+        "ts": 3179
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://x.com/privacy",
+        "current": "https://x.com/privacy",
+        "writer": null,
+        "page": "https://x.com/",
+        "ts": 3186
+       }
+      ],
+      "costs": [
+       1.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://help.x.com/rules-and-policies/twitter-cookies",
+      "href": "https://help.x.com/rules-and-policies/twitter-cookies",
+      "text": "Cookie Use"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://x.com/",
+       "https://help.x.com/en/rules-and-policies/twitter-cookies"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://x.com/",
+       "https://help.x.com/en/rules-and-policies/x-cookies"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.jf-element",
+        "page": "https://x.com/",
+        "ts": 3345
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://help.x.com/rules-and-policies/twitter-cookies",
+        "current": "https://help.x.com/rules-and-policies/twitter-cookies",
+        "writer": null,
+        "page": "https://x.com/",
+        "ts": 3351
+       }
+      ],
+      "costs": [
+       2
+      ]
+     },
+     "same": false
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "domain": "centinel-analytica.com",
+   "ok": true,
+   "home": "https://www.centinelanalytica.com/",
+   "links": [
+    {
+     "raw": "/data-privacy",
+     "href": "https://www.centinelanalytica.com/data-privacy",
+     "text": "data privacy policy"
+    },
+    {
+     "raw": "/pricing",
+     "href": "https://www.centinelanalytica.com/pricing",
+     "text": "Pricing"
+    },
+    {
+     "raw": "/book-a-demo",
+     "href": "https://www.centinelanalytica.com/book-a-demo",
+     "text": "Book a demo"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2175.9000000003725,
+     "dcl": 2157.100000000093,
+     "heapMB": 19.766357421875,
+     "scriptSec": 0,
+     "taskSec": 0.00036
+    },
+    {
+     "load": 448.8000000002794,
+     "dcl": 437.8000000002794,
+     "heapMB": 20.351051330566406,
+     "scriptSec": 0.001454,
+     "taskSec": 0.001721
+    },
+    {
+     "load": 480.89999999990687,
+     "dcl": 466.79999999981374,
+     "heapMB": 14.099498748779297,
+     "scriptSec": 0.000703,
+     "taskSec": 0.000816
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1550.7999999998137,
+     "dcl": 1532.6000000000931,
+     "heapMB": 15.825634002685547,
+     "scriptSec": 0.006232,
+     "taskSec": 0.006287
+    },
+    {
+     "load": 579.1000000000931,
+     "dcl": 531.7999999998137,
+     "heapMB": 16.720165252685547,
+     "scriptSec": 0.001178,
+     "taskSec": 0.142168
+    },
+    {
+     "load": 372.6999999997206,
+     "dcl": 368.79999999981374,
+     "heapMB": 19.666603088378906,
+     "scriptSec": 0.001496,
+     "taskSec": 0.001561
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/data-privacy",
+      "href": "https://www.centinelanalytica.com/data-privacy",
+      "text": "data privacy policy"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.centinelanalytica.com/data-privacy"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.centinelanalytica.com/data-privacy"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME webchat.instantly.ai/widget/index.html",
+        "page": "https://www.centinelanalytica.com/",
+        "ts": 2933
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A.text-brand",
+        "page": "https://www.centinelanalytica.com/",
+        "ts": 3879
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.centinelanalytica.com/data-privacy",
+        "current": "https://www.centinelanalytica.com/data-privacy",
+        "writer": null,
+        "page": "https://www.centinelanalytica.com/",
+        "ts": 3881
+       }
+      ],
+      "costs": [
+       1.2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/pricing",
+      "href": "https://www.centinelanalytica.com/pricing",
+      "text": "Pricing"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.centinelanalytica.com/pricing"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.centinelanalytica.com/pricing"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME webchat.instantly.ai/widget/index.html",
+        "page": "https://www.centinelanalytica.com/",
+        "ts": 2893
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A.navbar-module__mEBHta__item",
+        "page": "https://www.centinelanalytica.com/",
+        "ts": 4355
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.centinelanalytica.com/pricing",
+        "current": "https://www.centinelanalytica.com/pricing",
+        "writer": null,
+        "page": "https://www.centinelanalytica.com/",
+        "ts": 4376
+       }
+      ],
+      "costs": [
+       2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/book-a-demo",
+      "href": "https://www.centinelanalytica.com/book-a-demo",
+      "text": "Book a demo"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.centinelanalytica.com/book-a-demo"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.centinelanalytica.com/book-a-demo"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME webchat.instantly.ai/widget/index.html",
+        "page": "https://www.centinelanalytica.com/",
+        "ts": 3722
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A.navbar-module__mEBHta__action",
+        "page": "https://www.centinelanalytica.com/",
+        "ts": 4272
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.centinelanalytica.com/book-a-demo",
+        "current": "https://www.centinelanalytica.com/book-a-demo",
+        "writer": null,
+        "page": "https://www.centinelanalytica.com/",
+        "ts": 4287
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME calendar.google.com/calendar/appointments/schedules/AcZssZ3QD7hntwtmTc2M91bPGVxfnn-V_BVR2B0UkxbdnHeh8UsBNXiCAicIUppoB1uR6l9FZ-H2Un5A",
+        "page": "https://www.centinelanalytica.com/book-a-demo",
+        "ts": 5320
+       }
+      ],
+      "costs": [
+       3.4
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "domain": "mail.ru",
+   "ok": true,
+   "home": "https://mail.ru/",
+   "links": [
+    {
+     "raw": "https://help.mail.ru/legal/terms/common/privacy",
+     "href": "https://help.mail.ru/legal/terms/common/privacy",
+     "text": "Privacy notice"
+    },
+    {
+     "raw": "https://mail.ru/?utm_source=portal&utm_medium=logo_portal_navigation&utm_campaign=mail.ru&mt_link_id=o4lsx4&mt_sub1=mail.ru",
+     "href": "https://mail.ru/?utm_source=portal&utm_medium=logo_portal_navigation&utm_campaign=mail.ru&mt_link_id=o4lsx4&mt_sub1=mail.ru",
+     "text": ""
+    },
+    {
+     "raw": "https://e.mail.ru/?utm_source=portal&utm_medium=portal_navigation_under_search_exp&utm_campaign=e.mail.ru&mt_link_id=jlsxn4&mt_sub1=mail.ru&mt_sub3=156197672&mt_sub4=413305",
+     "href": "https://e.mail.ru/?utm_source=portal&utm_medium=portal_navigation_under_search_exp&utm_campaign=e.mail.ru&mt_link_id=jlsxn4&mt_sub1=mail.ru&mt_sub3=156197672&mt_sub4=413305",
+     "text": "Почта"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 14087.299999999814,
+     "dcl": 3861.2000000001863,
+     "heapMB": 73.38234329223633,
+     "scriptSec": 0.000067,
+     "taskSec": 0.000111
+    },
+    {
+     "load": 9010.600000000093,
+     "dcl": 1080,
+     "heapMB": 70.16152954101562,
+     "scriptSec": 0,
+     "taskSec": 0.00003
+    },
+    {
+     "load": 6959.700000000186,
+     "dcl": 1115,
+     "heapMB": 64.7432861328125,
+     "scriptSec": 0,
+     "taskSec": 0.000032
+    }
+   ],
+   "mCig": [
+    {
+     "load": 9766.900000000373,
+     "dcl": 3755.600000000093,
+     "heapMB": 84.07188415527344,
+     "scriptSec": 0.001635,
+     "taskSec": 0.017345
+    },
+    {
+     "load": 4439.700000000186,
+     "dcl": 1389.7000000001863,
+     "heapMB": 68.46646881103516,
+     "scriptSec": 0.000025,
+     "taskSec": 0.016783
+    },
+    {
+     "load": 24961.399999999907,
+     "dcl": 1088.8999999999069,
+     "heapMB": 65.00808334350586,
+     "scriptSec": 0.000082,
+     "taskSec": 0.008173
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.5,
+     "decision": "allow",
+     "element": "IFRAME yandex.ru/portal/searchframe/desktop",
+     "page": "https://mail.ru/",
+     "ts": 3741
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://help.mail.ru/legal/terms/common/privacy",
+      "href": "https://help.mail.ru/legal/terms/common/privacy",
+      "text": "Privacy notice"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://help.mail.ru/legal/terms/common/privacy/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://help.mail.ru/legal/terms/common/privacy/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME yandex.ru/portal/searchframe/desktop",
+        "page": "https://mail.ru/",
+        "ts": 1023
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.25,
+        "decision": "allow",
+        "element": "A.cmpmorelink",
+        "page": "https://mail.ru/",
+        "ts": 6620
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://help.mail.ru/legal/terms/common/privacy",
+        "current": "https://help.mail.ru/legal/terms/common/privacy",
+        "writer": null,
+        "page": "https://mail.ru/",
+        "ts": 6657
+       }
+      ],
+      "costs": [
+       6.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://mail.ru/?utm_source=portal&utm_medium=logo_portal_navigation&utm_campaign=mail.ru&mt_link_id=o4lsx4&mt_sub1=mail.ru",
+      "href": "https://mail.ru/?utm_source=portal&utm_medium=logo_portal_navigation&utm_campaign=mail.ru&mt_link_id=o4lsx4&mt_sub1=mail.ru",
+      "text": ""
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://mail.ru/?utm_source=portal&utm_medium=logo_portal_navigation&utm_campaign=mail.ru&mt_link_id=o4lsx4&mt_sub1=mail.ru"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://mail.ru/?utm_source=portal&utm_medium=logo_portal_navigation&utm_campaign=mail.ru&mt_link_id=o4lsx4&mt_sub1=mail.ru"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME yandex.ru/portal/searchframe/desktop",
+        "page": "https://mail.ru/",
+        "ts": 876
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IMG.ph-logo__img",
+        "page": "https://mail.ru/",
+        "ts": 6254
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://mail.ru/?utm_source=portal&utm_medium=logo_portal_navigation&utm_campaign=mail.ru&mt_link_id=o4lsx4&mt_sub1=mail.ru",
+        "current": "https://mail.ru/?utm_source=portal&utm_medium=logo_portal_navigation&utm_campaign=mail.ru&mt_link_id=o4lsx4&mt_sub1=mail.ru",
+        "writer": null,
+        "page": "https://mail.ru/",
+        "ts": 6351
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME yandex.ru/portal/searchframe/desktop",
+        "page": "https://mail.ru/?utm_source=portal&utm_medium=logo_portal_navigation&utm_campaign=mail.ru&mt_link_id=o4lsx4&mt_sub1=mail.ru",
+        "ts": 1104
+       }
+      ],
+      "costs": [
+       4.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://e.mail.ru/?utm_source=portal&utm_medium=portal_navigation_under_search_exp&utm_campaign=e.mail.ru&mt_link_id=jlsxn4&mt_sub1=mail.ru&mt_sub3=156197672&mt_sub4=413305",
+      "href": "https://e.mail.ru/?utm_source=portal&utm_medium=portal_navigation_under_search_exp&utm_campaign=e.mail.ru&mt_link_id=jlsxn4&mt_sub1=mail.ru&mt_sub3=156197672&mt_sub4=413305",
+      "text": "Почта"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://mail.ru/",
+       "https://e.mail.ru/inbox?utm_source=portal&utm_medium=portal_navigation_under_search_exp&utm_campaign=e.mail.ru&mt_link_id=jlsxn4&mt_sub1=mail.ru&mt_sub3=156197672&mt_sub4=413305"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://mail.ru/",
+       "https://e.mail.ru/inbox?utm_source=portal&utm_medium=portal_navigation_under_search_exp&utm_campaign=e.mail.ru&mt_link_id=jlsxn4&mt_sub1=mail.ru&mt_sub3=156197672&mt_sub4=413305"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME yandex.ru/portal/searchframe/desktop",
+        "page": "https://mail.ru/",
+        "ts": 881
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.ph-project__link",
+        "page": "https://mail.ru/",
+        "ts": 6678
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://e.mail.ru/?utm_source=portal&utm_medium=portal_navigation_under_search_exp&utm_campaign=e.mail.ru&mt_link_id=jlsxn4&mt_sub1=mail.ru&mt_sub3=156197672&mt_sub4=413305",
+        "current": "https://e.mail.ru/?utm_source=portal&utm_medium=portal_navigation_under_search_exp&utm_campaign=e.mail.ru&mt_link_id=jlsxn4&mt_sub1=mail.ru&mt_sub3=156197672&mt_sub4=413305",
+        "writer": null,
+        "page": "https://mail.ru/",
+        "ts": 6703
+       }
+      ],
+      "costs": [
+       2.8
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "domain": "amazon.com",
+   "ok": true,
+   "home": "https://www.amazon.com/",
+   "links": [
+    {
+     "raw": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088",
+     "href": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088",
+     "text": "Conditions of Use"
+    },
+    {
+     "raw": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496",
+     "href": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496",
+     "text": "Privacy Policy"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 584.8999999999069,
+     "dcl": 233.5,
+     "heapMB": 6.539764404296875,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 2072.8000000002794,
+     "dcl": 773.3000000002794,
+     "heapMB": 13.511066436767578,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 1173.3999999999069,
+     "dcl": 640.8000000002794,
+     "heapMB": 12.645286560058594,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    }
+   ],
+   "mCig": [
+    {
+     "load": 452.5,
+     "dcl": 95.70000000018626,
+     "heapMB": 5.734920501708984,
+     "scriptSec": 0,
+     "taskSec": 0.000048
+    },
+    {
+     "load": 1899.7000000001863,
+     "dcl": 673.7000000001863,
+     "heapMB": 21.149425506591797,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 2057.8000000002794,
+     "dcl": 535.8000000002794,
+     "heapMB": 19.956497192382812,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088",
+      "href": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088",
+      "text": "Conditions of Use"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.amazon.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.amazon.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496",
+      "href": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496",
+      "text": "Privacy Policy"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.amazon.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.amazon.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "domain": "triplinkintl.com",
+   "ok": true,
+   "home": "https://www.triplinkintl.com/en/home/",
+   "links": [
+    {
+     "raw": "../contact/",
+     "href": "https://www.triplinkintl.com/en/contact/",
+     "text": "Contact sales"
+    },
+    {
+     "raw": "/en/product/",
+     "href": "https://www.triplinkintl.com/en/product/",
+     "text": "Explore the platform"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 9757,
+     "dcl": 8873.899999999907,
+     "heapMB": 6.675228118896484,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 5256.600000000093,
+     "dcl": 3540.9000000003725,
+     "heapMB": 6.569469451904297,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 3214.600000000093,
+     "dcl": 3034.100000000093,
+     "heapMB": 6.891048431396484,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    }
+   ],
+   "mCig": [
+    {
+     "load": 5805.300000000279,
+     "dcl": 5196.4000000003725,
+     "heapMB": 6.375957489013672,
+     "scriptSec": 0.000016,
+     "taskSec": 0.000065
+    },
+    {
+     "load": 4135.799999999814,
+     "dcl": 3904,
+     "heapMB": 6.4666900634765625,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 2723.7999999998137,
+     "dcl": 2609.5,
+     "heapMB": 9.1031494140625,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "../contact/",
+      "href": "https://www.triplinkintl.com/en/contact/",
+      "text": "Contact sales"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.triplinkintl.com/en/home/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.triplinkintl.com/en/home/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/en/product/",
+      "href": "https://www.triplinkintl.com/en/product/",
+      "text": "Explore the platform"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.triplinkintl.com/en/product/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.triplinkintl.com/en/product/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A.btn",
+        "page": "https://www.triplinkintl.com/en/home/",
+        "ts": 5927
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.triplinkintl.com/en/product/",
+        "current": "https://www.triplinkintl.com/en/product/",
+        "writer": null,
+        "page": "https://www.triplinkintl.com/en/home/",
+        "ts": 5932
+       }
+      ],
+      "costs": [
+       3.9
+      ]
+     },
+     "same": true
+    }
+   ]
+  }
+ ]
+}

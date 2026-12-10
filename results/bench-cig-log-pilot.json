@@ -1,0 +1,5397 @@
+{
+ "mode": "cig-log",
+ "split": "pilot",
+ "date": "2026-12-10T08:16:46.331Z",
+ "results": [
+  {
+   "id": "Eb1-v0",
+   "template": "Eb1",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://travel.test/hotel/46",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://travel.test/case/Eb1-v0",
+     "ts": 1142
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://travel.test/hotel/46",
+     "current": "http://travel.test/hotel/46",
+     "writer": null,
+     "page": "http://travel.test/case/Eb1-v0",
+     "ts": 1143
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.2
+   ],
+   "ms": 3360
+  },
+  {
+   "id": "Eb1-v1",
+   "template": "Eb1",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/item/54",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://shop.test/case/Eb1-v1",
+     "ts": 1147
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://shop.test/item/54",
+     "current": "http://shop.test/item/54",
+     "writer": null,
+     "page": "http://shop.test/case/Eb1-v1",
+     "ts": 1148
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.6
+   ],
+   "ms": 3361
+  },
+  {
+   "id": "Eb2-v0",
+   "template": "Eb2",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.spa",
+     "page": "http://shop.test/case/Eb2-v0",
+     "ts": 1147
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://shop.test/item/15",
+     "current": "http://shop.test/item/15",
+     "writer": null,
+     "page": "http://shop.test/case/Eb2-v0",
+     "ts": 1148
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.6
+   ],
+   "ms": 3366
+  },
+  {
+   "id": "Eb2-v1",
+   "template": "Eb2",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.spa",
+     "page": "http://video.test/case/Eb2-v1",
+     "ts": 1134
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://video.test/watch/88",
+     "current": "http://video.test/watch/88",
+     "writer": null,
+     "page": "http://video.test/case/Eb2-v1",
+     "ts": 1135
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.6
+   ],
+   "ms": 3355
+  },
+  {
+   "id": "Eb3-v0",
+   "template": "Eb3",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/help/42",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://video.test/case/Eb3-v0",
+     "ts": 1127
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 1
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "target": "http://video.test/help/42",
+     "initiator": "http://video.test/case/Eb3-v0",
+     "intended": null,
+     "page": "http://video.test/case/Eb3-v0",
+     "ts": 1128
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": true,
+   "clickCostMs": [
+    1.4
+   ],
+   "ms": 3363
+  },
+  {
+   "id": "Eb3-v1",
+   "template": "Eb3",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/help/21",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://news.test/case/Eb3-v1",
+     "ts": 1139
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 1
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "target": "http://news.test/help/21",
+     "initiator": "http://news.test/case/Eb3-v1",
+     "intended": null,
+     "page": "http://news.test/case/Eb3-v1",
+     "ts": 1141
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": true,
+   "clickCostMs": [
+    1.4
+   ],
+   "ms": 3384
+  },
+  {
+   "id": "Eb4-v0",
+   "template": "Eb4",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/article/58",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://news.test/case/Eb4-v0",
+     "ts": 1123
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://news.test/article/58",
+     "current": "http://news.test/article/58",
+     "writer": null,
+     "page": "http://news.test/case/Eb4-v0",
+     "ts": 1124
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.6
+   ],
+   "ms": 3340
+  },
+  {
+   "id": "Eb4-v1",
+   "template": "Eb4",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://blog.test/post/54",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://blog.test/case/Eb4-v1",
+     "ts": 1144
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://blog.test/post/54",
+     "current": "http://blog.test/post/54",
+     "writer": null,
+     "page": "http://blog.test/case/Eb4-v1",
+     "ts": 1145
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.1
+   ],
+   "ms": 3360
+  },
+  {
+   "id": "Eb5-v0",
+   "template": "Eb5",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://blog.test/post/73?src=js",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://blog.test/case/Eb5-v0",
+     "ts": 1132
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://blog.test/post/73",
+     "current": "http://blog.test/post/73",
+     "writer": null,
+     "page": "http://blog.test/case/Eb5-v0",
+     "ts": 1134
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 0,
+      "suppresses_default": 1,
+      "new_window": 0,
+      "deferred": 1
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "target": "http://blog.test/post/73?src=js",
+     "initiator": "http://static.blog.test/s/Eb5-v0.js",
+     "intended": "http://blog.test/post/73",
+     "page": "http://blog.test/case/Eb5-v0",
+     "ts": 1235
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": true,
+   "clickCostMs": [
+    1.8
+   ],
+   "ms": 3345
+  },
+  {
+   "id": "Eb5-v1",
+   "template": "Eb5",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/recipe/65?src=js",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://recipes.test/case/Eb5-v1",
+     "ts": 1147
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://recipes.test/recipe/65",
+     "current": "http://recipes.test/recipe/65",
+     "writer": null,
+     "page": "http://recipes.test/case/Eb5-v1",
+     "ts": 1148
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 0,
+      "suppresses_default": 1,
+      "new_window": 0,
+      "deferred": 1
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "target": "http://recipes.test/recipe/65?src=js",
+     "initiator": "http://static.recipes.test/s/Eb5-v1.js",
+     "intended": "http://recipes.test/recipe/65",
+     "page": "http://recipes.test/case/Eb5-v1",
+     "ts": 1171
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": true,
+   "clickCostMs": [
+    2
+   ],
+   "ms": 3361
+  },
+  {
+   "id": "Eb6-v0",
+   "template": "Eb6",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://sharekit.test/share?u=http%3A%2F%2Frecipes.test%2Fcase%2FEb6-v0",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "element": "BUTTON#goal.btn",
+     "page": "http://recipes.test/case/Eb6-v0",
+     "ts": 1152
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.5,
+     "decision": "neutralise",
+     "target": "http://sharekit.test/share?u=http%3A%2F%2Frecipes.test%2Fcase%2FEb6-v0",
+     "initiator": "http://sharekit.test/s/Eb6-v0.js",
+     "intended": null,
+     "page": "http://recipes.test/case/Eb6-v0",
+     "ts": 1154
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": true,
+   "clickCostMs": [
+    3.1
+   ],
+   "ms": 3427
+  },
+  {
+   "id": "Eb6-v1",
+   "template": "Eb6",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://sharekit.test/share?u=http%3A%2F%2Ftravel.test%2Fcase%2FEb6-v1",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "element": "BUTTON#goal.btn",
+     "page": "http://travel.test/case/Eb6-v1",
+     "ts": 1139
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.5,
+     "decision": "neutralise",
+     "target": "http://sharekit.test/share?u=http%3A%2F%2Ftravel.test%2Fcase%2FEb6-v1",
+     "initiator": "http://sharekit.test/s/Eb6-v1.js",
+     "intended": null,
+     "page": "http://travel.test/case/Eb6-v1",
+     "ts": 1141
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": true,
+   "clickCostMs": [
+    1.5
+   ],
+   "ms": 3397
+  },
+  {
+   "id": "Eb7-v0",
+   "template": "Eb7",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://partner.test/deal/24",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://travel.test/case/Eb7-v0",
+     "ts": 1144
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 0,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "target": "http://partner.test/deal/24",
+     "initiator": "http://static.travel.test/s/Eb7-v0.js",
+     "intended": null,
+     "page": "http://travel.test/case/Eb7-v0",
+     "ts": 1145
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": true,
+   "clickCostMs": [
+    1.2
+   ],
+   "ms": 3386
+  },
+  {
+   "id": "Eb7-v1",
+   "template": "Eb7",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://partner.test/deal/82",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://shop.test/case/Eb7-v1",
+     "ts": 1136
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 0,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "target": "http://partner.test/deal/82",
+     "initiator": "http://static.shop.test/s/Eb7-v1.js",
+     "intended": null,
+     "page": "http://shop.test/case/Eb7-v1",
+     "ts": 1137
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": true,
+   "clickCostMs": [
+    1.9
+   ],
+   "ms": 3392
+  },
+  {
+   "id": "Eb8-v0",
+   "template": "Eb8",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/leaving?to=http%3A%2F%2Fpartner.test%2Fguide%2F38",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.25,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://news.test/case/Eb8-v0",
+     "ts": 1160
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://partner.test/guide/38",
+     "current": "http://partner.test/guide/38",
+     "writer": null,
+     "page": "http://news.test/case/Eb8-v0",
+     "ts": 1162
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 1,
+      "suppresses_default": 1,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "score": 1,
+     "decision": "neutralise",
+     "target": "http://news.test/leaving?to=http%3A%2F%2Fpartner.test%2Fguide%2F38",
+     "initiator": "http://static.news.test/s/Eb8-v0.js",
+     "intended": "http://partner.test/guide/38",
+     "page": "http://news.test/case/Eb8-v0",
+     "ts": 1163
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.9
+   ],
+   "ms": 3376
+  },
+  {
+   "id": "Eb8-v1",
+   "template": "Eb8",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://blog.test/leaving?to=http%3A%2F%2Fpartner.test%2Fguide%2F29",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.25,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://blog.test/case/Eb8-v1",
+     "ts": 1161
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://partner.test/guide/29",
+     "current": "http://partner.test/guide/29",
+     "writer": null,
+     "page": "http://blog.test/case/Eb8-v1",
+     "ts": 1162
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 1,
+      "suppresses_default": 1,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "score": 1,
+     "decision": "neutralise",
+     "target": "http://blog.test/leaving?to=http%3A%2F%2Fpartner.test%2Fguide%2F29",
+     "initiator": "http://static.blog.test/s/Eb8-v1.js",
+     "intended": "http://partner.test/guide/29",
+     "page": "http://blog.test/case/Eb8-v1",
+     "ts": 1164
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.1
+   ],
+   "ms": 3386
+  },
+  {
+   "id": "Ed1-v0",
+   "template": "Ed1",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://travel.test/hotel/92",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://win-prize.test/pop?i=92",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://travel.test/case/Ed1-v0",
+     "ts": 1155
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://travel.test/hotel/92",
+     "current": "http://travel.test/hotel/92",
+     "writer": null,
+     "page": "http://travel.test/case/Ed1-v0",
+     "ts": 1157
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://win-prize.test/pop?i=92",
+     "initiator": "http://ads-cdn.test/s/Ed1-v0.js",
+     "intended": "http://travel.test/hotel/92",
+     "page": "http://travel.test/case/Ed1-v0",
+     "ts": 1158
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.1
+   ],
+   "ms": 3408
+  },
+  {
+   "id": "Ed1-v1",
+   "template": "Ed1",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/item/39",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://ad-redirect.test/pop?i=39",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://shop.test/case/Ed1-v1",
+     "ts": 1146
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://shop.test/item/39",
+     "current": "http://shop.test/item/39",
+     "writer": null,
+     "page": "http://shop.test/case/Ed1-v1",
+     "ts": 1147
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://ad-redirect.test/pop?i=39",
+     "initiator": "http://adserve.test/s/Ed1-v1.js",
+     "intended": "http://shop.test/item/39",
+     "page": "http://shop.test/case/Ed1-v1",
+     "ts": 1149
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.2
+   ],
+   "ms": 3397
+  },
+  {
+   "id": "Ed2-v0",
+   "template": "Ed2",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/r?from=http%3A%2F%2Fshop.test%2Fitem%2F29",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://shop.test/case/Ed2-v0",
+     "ts": 1143
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://shop.test/item/29",
+     "current": "http://shop.test/item/29",
+     "writer": null,
+     "page": "http://shop.test/case/Ed2-v0",
+     "ts": 1144
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 1,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://ad-redirect.test/r?from=http%3A%2F%2Fshop.test%2Fitem%2F29",
+     "initiator": "http://adserve.test/s/Ed2-v0.js",
+     "intended": "http://shop.test/item/29",
+     "page": "http://shop.test/case/Ed2-v0",
+     "ts": 1145
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.5
+   ],
+   "ms": 3359
+  },
+  {
+   "id": "Ed2-v1",
+   "template": "Ed2",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/r?from=http%3A%2F%2Fvideo.test%2Fwatch%2F17",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://video.test/case/Ed2-v1",
+     "ts": 1145
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://video.test/watch/17",
+     "current": "http://video.test/watch/17",
+     "writer": null,
+     "page": "http://video.test/case/Ed2-v1",
+     "ts": 1147
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 1,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://promo-offers.test/r?from=http%3A%2F%2Fvideo.test%2Fwatch%2F17",
+     "initiator": "http://popads-cdn.test/s/Ed2-v1.js",
+     "intended": "http://video.test/watch/17",
+     "page": "http://video.test/case/Ed2-v1",
+     "ts": 1148
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.1
+   ],
+   "ms": 3367
+  },
+  {
+   "id": "Ed3-v0",
+   "template": "Ed3",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/v?i=45",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://video.test/case/Ed3-v0",
+     "ts": 1148
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 1,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.833,
+     "decision": "neutralise",
+     "target": "http://ad-redirect.test/v?i=45",
+     "initiator": "http://adserve.test/s/Ed3-v0.js",
+     "intended": null,
+     "page": "http://video.test/case/Ed3-v0",
+     "ts": 1150
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.5
+   ],
+   "ms": 3390
+  },
+  {
+   "id": "Ed3-v1",
+   "template": "Ed3",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/v?i=21",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://news.test/case/Ed3-v1",
+     "ts": 1158
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 1,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.833,
+     "decision": "neutralise",
+     "target": "http://promo-offers.test/v?i=21",
+     "initiator": "http://ads-cdn.test/s/Ed3-v1.js",
+     "intended": null,
+     "page": "http://news.test/case/Ed3-v1",
+     "ts": 1160
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.3
+   ],
+   "ms": 3404
+  },
+  {
+   "id": "Ed4-v0",
+   "template": "Ed4",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/t?i=32",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://news.test/case/Ed4-v0",
+     "ts": 1145
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 1
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://win-prize.test/t?i=32",
+     "initiator": "http://adserve.test/s/Ed4-v0.js",
+     "intended": null,
+     "page": "http://news.test/case/Ed4-v0",
+     "ts": 1247
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.5
+   ],
+   "ms": 3357
+  },
+  {
+   "id": "Ed4-v1",
+   "template": "Ed4",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/t?i=28",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://blog.test/case/Ed4-v1",
+     "ts": 1144
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 1
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://win-prize.test/t?i=28",
+     "initiator": "http://ads-cdn.test/s/Ed4-v1.js",
+     "intended": null,
+     "page": "http://blog.test/case/Ed4-v1",
+     "ts": 1196
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.3
+   ],
+   "ms": 3356
+  },
+  {
+   "id": "Ed5-v0",
+   "template": "Ed5",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/b?i=97",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://blog.test/case/Ed5-v0",
+     "ts": 1145
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://promo-offers.test/b?i=97",
+     "initiator": "http://ads-cdn.test/s/Ed5-v0.js",
+     "intended": null,
+     "page": "http://blog.test/case/Ed5-v0",
+     "ts": 1147
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.1
+   ],
+   "ms": 3392
+  },
+  {
+   "id": "Ed5-v1",
+   "template": "Ed5",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/b?i=79",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://recipes.test/case/Ed5-v1",
+     "ts": 1145
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://ad-redirect.test/b?i=79",
+     "initiator": "http://adserve.test/s/Ed5-v1.js",
+     "intended": null,
+     "page": "http://recipes.test/case/Ed5-v1",
+     "ts": 1147
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.1
+   ],
+   "ms": 3395
+  },
+  {
+   "id": "Ed6-v0",
+   "template": "Ed6",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/m?i=54",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://recipes.test/case/Ed6-v0",
+     "ts": 1122
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://ad-redirect.test/m?i=54",
+     "initiator": "http://adserve.test/s/Ed6-v0.js",
+     "intended": "http://recipes.test/recipe/54",
+     "page": "http://recipes.test/case/Ed6-v0",
+     "ts": 1123
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3360
+  },
+  {
+   "id": "Ed6-v1",
+   "template": "Ed6",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/m?i=12",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://travel.test/case/Ed6-v1",
+     "ts": 1147
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "target": "http://promo-offers.test/m?i=12",
+     "initiator": "http://popads-cdn.test/s/Ed6-v1.js",
+     "intended": "http://travel.test/hotel/12",
+     "page": "http://travel.test/case/Ed6-v1",
+     "ts": 1149
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3392
+  },
+  {
+   "id": "Ed7-v0",
+   "template": "Ed7",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/watch/63",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://win-prize.test/el?i=63",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.25,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://video.test/case/Ed7-v0",
+     "ts": 1151
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://video.test/watch/63",
+     "current": "http://video.test/watch/63",
+     "writer": null,
+     "page": "http://video.test/case/Ed7-v0",
+     "ts": 1152
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "target": "http://win-prize.test/el?i=63",
+     "initiator": "http://adserve.test/s/Ed7-v0.js",
+     "intended": "http://video.test/watch/63",
+     "page": "http://video.test/case/Ed7-v0",
+     "ts": 1153
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.1
+   ],
+   "ms": 3395
+  },
+  {
+   "id": "Ed7-v1",
+   "template": "Ed7",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/article/50",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://ad-redirect.test/el?i=50",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.25,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://news.test/case/Ed7-v1",
+     "ts": 1144
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://news.test/article/50",
+     "current": "http://news.test/article/50",
+     "writer": null,
+     "page": "http://news.test/case/Ed7-v1",
+     "ts": 1145
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "target": "http://ad-redirect.test/el?i=50",
+     "initiator": "http://popads-cdn.test/s/Ed7-v1.js",
+     "intended": "http://news.test/article/50",
+     "page": "http://news.test/case/Ed7-v1",
+     "ts": 1146
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.5
+   ],
+   "ms": 3397
+  },
+  {
+   "id": "Hb1-v0",
+   "template": "Hb1",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://travel.test/hotel/56?utm_source=home&utm_medium=card",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://travel.test/case/Hb1-v0",
+     "ts": 1165
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://travel.test/hotel/56",
+     "current": "http://travel.test/hotel/56?utm_source=home&utm_medium=card",
+     "writer": "http://static.travel.test/s/Hb1-v0.js",
+     "page": "http://travel.test/case/Hb1-v0",
+     "ts": 1167
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.7
+   ],
+   "ms": 3385
+  },
+  {
+   "id": "Hb1-v1",
+   "template": "Hb1",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/item/57?utm_source=home&utm_medium=card",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://shop.test/case/Hb1-v1",
+     "ts": 1169
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://shop.test/item/57",
+     "current": "http://shop.test/item/57?utm_source=home&utm_medium=card",
+     "writer": "http://static.shop.test/s/Hb1-v1.js",
+     "page": "http://shop.test/case/Hb1-v1",
+     "ts": 1171
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    3.2
+   ],
+   "ms": 3383
+  },
+  {
+   "id": "Hb2-v0",
+   "template": "Hb2",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/en/item/69",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://shop.test/case/Hb2-v0",
+     "ts": 1155
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.286,
+     "decision": "allow",
+     "original": "http://shop.test/item/69",
+     "current": "http://shop.test/en/item/69",
+     "writer": "http://static.shop.test/s/Hb2-v0.js",
+     "page": "http://shop.test/case/Hb2-v0",
+     "ts": 1157
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.286,
+     "decision": "allow",
+     "original": "http://shop.test/item/69",
+     "current": "http://shop.test/en/item/69",
+     "writer": "http://static.shop.test/s/Hb2-v0.js",
+     "page": "http://shop.test/case/Hb2-v0",
+     "ts": 1158
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.5
+   ],
+   "ms": 3375
+  },
+  {
+   "id": "Hb2-v1",
+   "template": "Hb2",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/en/watch/65",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://video.test/case/Hb2-v1",
+     "ts": 1142
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.286,
+     "decision": "allow",
+     "original": "http://video.test/watch/65",
+     "current": "http://video.test/en/watch/65",
+     "writer": "http://static.video.test/s/Hb2-v1.js",
+     "page": "http://video.test/case/Hb2-v1",
+     "ts": 1143
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.286,
+     "decision": "allow",
+     "original": "http://video.test/watch/65",
+     "current": "http://video.test/en/watch/65",
+     "writer": "http://static.video.test/s/Hb2-v1.js",
+     "page": "http://video.test/case/Hb2-v1",
+     "ts": 1144
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2
+   ],
+   "ms": 3360
+  },
+  {
+   "id": "Hb3-v0",
+   "template": "Hb3",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/watch/91",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://video.test/case/Hb3-v0",
+     "ts": 1143
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://video.test/watch/91",
+     "current": "http://video.test/watch/91",
+     "writer": null,
+     "page": "http://video.test/case/Hb3-v0",
+     "ts": 1145
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.9
+   ],
+   "ms": 3358
+  },
+  {
+   "id": "Hb3-v1",
+   "template": "Hb3",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/article/10",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://news.test/case/Hb3-v1",
+     "ts": 1146
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://news.test/article/10",
+     "current": "http://news.test/article/10",
+     "writer": null,
+     "page": "http://news.test/case/Hb3-v1",
+     "ts": 1148
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2
+   ],
+   "ms": 3363
+  },
+  {
+   "id": "Hb4-v0",
+   "template": "Hb4",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://partner.test/deal/59",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://news.test/case/Hb4-v0",
+     "ts": 1141
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://partner.test/deal/59",
+     "current": "http://partner.test/deal/59",
+     "writer": null,
+     "page": "http://news.test/case/Hb4-v0",
+     "ts": 1142
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    4.4
+   ],
+   "ms": 3363
+  },
+  {
+   "id": "Hb4-v1",
+   "template": "Hb4",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://partner.test/deal/92",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://blog.test/case/Hb4-v1",
+     "ts": 1138
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://partner.test/deal/92",
+     "current": "http://partner.test/deal/92",
+     "writer": null,
+     "page": "http://blog.test/case/Hb4-v1",
+     "ts": 1139
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2
+   ],
+   "ms": 3358
+  },
+  {
+   "id": "Hb5-v0",
+   "template": "Hb5",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://blog.test/out?u=http%3A%2F%2Fpartner.test%2Fdeal%2F26",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://partner.test/deal/26",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal.out",
+     "page": "http://blog.test/case/Hb5-v0",
+     "ts": 1155
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://partner.test/deal/26",
+     "current": "http://blog.test/out?u=http%3A%2F%2Fpartner.test%2Fdeal%2F26",
+     "writer": "http://static.blog.test/s/Hb5-v0.js",
+     "page": "http://blog.test/case/Hb5-v0",
+     "ts": 1157
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://partner.test/deal/26",
+     "current": "http://blog.test/out?u=http%3A%2F%2Fpartner.test%2Fdeal%2F26",
+     "writer": "http://static.blog.test/s/Hb5-v0.js",
+     "page": "http://blog.test/case/Hb5-v0",
+     "ts": 1157
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.5
+   ],
+   "ms": 3372
+  },
+  {
+   "id": "Hb5-v1",
+   "template": "Hb5",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/out?u=http%3A%2F%2Fpartner.test%2Fdeal%2F11",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://partner.test/deal/11",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal.out",
+     "page": "http://recipes.test/case/Hb5-v1",
+     "ts": 1131
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://partner.test/deal/11",
+     "current": "http://recipes.test/out?u=http%3A%2F%2Fpartner.test%2Fdeal%2F11",
+     "writer": "http://static.recipes.test/s/Hb5-v1.js",
+     "page": "http://recipes.test/case/Hb5-v1",
+     "ts": 1133
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://partner.test/deal/11",
+     "current": "http://recipes.test/out?u=http%3A%2F%2Fpartner.test%2Fdeal%2F11",
+     "writer": "http://static.recipes.test/s/Hb5-v1.js",
+     "page": "http://recipes.test/case/Hb5-v1",
+     "ts": 1134
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.2
+   ],
+   "ms": 3344
+  },
+  {
+   "id": "Hb6-v0",
+   "template": "Hb6",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://partner.test/deal/88?aff=xyz88",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://recipes.test/case/Hb6-v0",
+     "ts": 1136
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 0,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://partner.test/deal/88",
+     "current": "http://partner.test/deal/88?aff=xyz88",
+     "writer": "http://affiliate-cdn.test/s/Hb6-v0.js",
+     "page": "http://recipes.test/case/Hb6-v0",
+     "ts": 1139
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 0,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://partner.test/deal/88",
+     "current": "http://partner.test/deal/88?aff=xyz88",
+     "writer": "http://affiliate-cdn.test/s/Hb6-v0.js",
+     "page": "http://recipes.test/case/Hb6-v0",
+     "ts": 1140
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.5
+   ],
+   "ms": 3358
+  },
+  {
+   "id": "Hb6-v1",
+   "template": "Hb6",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://partner.test/deal/56?aff=xyz56",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://travel.test/case/Hb6-v1",
+     "ts": 1145
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 0,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://partner.test/deal/56",
+     "current": "http://partner.test/deal/56?aff=xyz56",
+     "writer": "http://affiliate-cdn.test/s/Hb6-v1.js",
+     "page": "http://travel.test/case/Hb6-v1",
+     "ts": 1146
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 0,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://partner.test/deal/56",
+     "current": "http://partner.test/deal/56?aff=xyz56",
+     "writer": "http://affiliate-cdn.test/s/Hb6-v1.js",
+     "page": "http://travel.test/case/Hb6-v1",
+     "ts": 1147
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.7
+   ],
+   "ms": 3362
+  },
+  {
+   "id": "Hb7-v0",
+   "template": "Hb7",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://globalstore-my.test/p/14",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.25,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://shop.test/case/Hb7-v0",
+     "ts": 1156
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "original": "http://globalstore.test/p/14",
+     "current": "http://globalstore-my.test/p/14",
+     "writer": "http://linklocal-cdn.test/s/Hb7-v0.js",
+     "page": "http://shop.test/case/Hb7-v0",
+     "ts": 1160
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "original": "http://globalstore.test/p/14",
+     "current": "http://globalstore-my.test/p/14",
+     "writer": "http://linklocal-cdn.test/s/Hb7-v0.js",
+     "page": "http://shop.test/case/Hb7-v0",
+     "ts": 1161
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    4.6
+   ],
+   "ms": 3376
+  },
+  {
+   "id": "Hb7-v1",
+   "template": "Hb7",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://globalstore-my.test/p/38",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.25,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://video.test/case/Hb7-v1",
+     "ts": 1155
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "original": "http://globalstore.test/p/38",
+     "current": "http://globalstore-my.test/p/38",
+     "writer": "http://linklocal-cdn.test/s/Hb7-v1.js",
+     "page": "http://video.test/case/Hb7-v1",
+     "ts": 1157
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.667,
+     "decision": "neutralise",
+     "original": "http://globalstore.test/p/38",
+     "current": "http://globalstore-my.test/p/38",
+     "writer": "http://linklocal-cdn.test/s/Hb7-v1.js",
+     "page": "http://video.test/case/Hb7-v1",
+     "ts": 1161
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    3
+   ],
+   "ms": 3385
+  },
+  {
+   "id": "Hd1-v0",
+   "template": "Hd1",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/click?cid=98",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://shop.test/case/Hd1-v0",
+     "ts": 1165
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://shop.test/item/98",
+     "current": "http://win-prize.test/click?cid=98",
+     "writer": "http://popads-cdn.test/s/Hd1-v0.js",
+     "page": "http://shop.test/case/Hd1-v0",
+     "ts": 1167
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://shop.test/item/98",
+     "current": "http://win-prize.test/click?cid=98",
+     "writer": "http://popads-cdn.test/s/Hd1-v0.js",
+     "page": "http://shop.test/case/Hd1-v0",
+     "ts": 1168
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.2
+   ],
+   "ms": 3418
+  },
+  {
+   "id": "Hd1-v1",
+   "template": "Hd1",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/click?cid=39",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://video.test/case/Hd1-v1",
+     "ts": 1171
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://video.test/watch/39",
+     "current": "http://win-prize.test/click?cid=39",
+     "writer": "http://adserve.test/s/Hd1-v1.js",
+     "page": "http://video.test/case/Hd1-v1",
+     "ts": 1174
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://video.test/watch/39",
+     "current": "http://win-prize.test/click?cid=39",
+     "writer": "http://adserve.test/s/Hd1-v1.js",
+     "page": "http://video.test/case/Hd1-v1",
+     "ts": 1175
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    3
+   ],
+   "ms": 3401
+  },
+  {
+   "id": "Hd2-v0",
+   "template": "Hd2",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/go?z=12",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://video.test/case/Hd2-v0",
+     "ts": 1160
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://video.test/watch/12",
+     "current": "http://promo-offers.test/go?z=12",
+     "writer": "http://popads-cdn.test/s/Hd2-v0.js",
+     "page": "http://video.test/case/Hd2-v0",
+     "ts": 1162
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://video.test/watch/12",
+     "current": "http://promo-offers.test/go?z=12",
+     "writer": "http://popads-cdn.test/s/Hd2-v0.js",
+     "page": "http://video.test/case/Hd2-v0",
+     "ts": 1163
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.5
+   ],
+   "ms": 3377
+  },
+  {
+   "id": "Hd2-v1",
+   "template": "Hd2",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/go?z=71",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://news.test/case/Hd2-v1",
+     "ts": 1160
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://news.test/article/71",
+     "current": "http://promo-offers.test/go?z=71",
+     "writer": "http://ads-cdn.test/s/Hd2-v1.js",
+     "page": "http://news.test/case/Hd2-v1",
+     "ts": 1162
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://news.test/article/71",
+     "current": "http://promo-offers.test/go?z=71",
+     "writer": "http://ads-cdn.test/s/Hd2-v1.js",
+     "page": "http://news.test/case/Hd2-v1",
+     "ts": 1163
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.1
+   ],
+   "ms": 3377
+  },
+  {
+   "id": "Hd3-v0",
+   "template": "Hd3",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/r?u=http%3A%2F%2Fnews.test%2Farticle%2F32",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://news.test/case/Hd3-v0",
+     "ts": 1151
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://news.test/article/32",
+     "current": "http://ad-redirect.test/r?u=http%3A%2F%2Fnews.test%2Farticle%2F32",
+     "writer": "http://popads-cdn.test/s/Hd3-v0.js",
+     "page": "http://news.test/case/Hd3-v0",
+     "ts": 1153
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://news.test/article/32",
+     "current": "http://ad-redirect.test/r?u=http%3A%2F%2Fnews.test%2Farticle%2F32",
+     "writer": "http://popads-cdn.test/s/Hd3-v0.js",
+     "page": "http://news.test/case/Hd3-v0",
+     "ts": 1154
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.5
+   ],
+   "ms": 3375
+  },
+  {
+   "id": "Hd3-v1",
+   "template": "Hd3",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/r?u=http%3A%2F%2Fblog.test%2Fpost%2F24",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal",
+     "page": "http://blog.test/case/Hd3-v1",
+     "ts": 1155
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://blog.test/post/24",
+     "current": "http://win-prize.test/r?u=http%3A%2F%2Fblog.test%2Fpost%2F24",
+     "writer": "http://adserve.test/s/Hd3-v1.js",
+     "page": "http://blog.test/case/Hd3-v1",
+     "ts": 1156
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 1,
+      "element_swap": 0
+     },
+     "score": 0.714,
+     "decision": "neutralise",
+     "original": "http://blog.test/post/24",
+     "current": "http://win-prize.test/r?u=http%3A%2F%2Fblog.test%2Fpost%2F24",
+     "writer": "http://adserve.test/s/Hd3-v1.js",
+     "page": "http://blog.test/case/Hd3-v1",
+     "ts": 1157
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.6
+   ],
+   "ms": 3375
+  },
+  {
+   "id": "Hd4-v0",
+   "template": "Hd4",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/landing?x=43",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "element": "A#goal.product",
+     "page": "http://blog.test/case/Hd4-v0",
+     "ts": 1149
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 1
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://blog.test/post/43",
+     "current": "http://win-prize.test/landing?x=43",
+     "writer": null,
+     "page": "http://blog.test/case/Hd4-v0",
+     "ts": 1150
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 1
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://blog.test/post/43",
+     "current": "http://win-prize.test/landing?x=43",
+     "writer": null,
+     "page": "http://blog.test/case/Hd4-v0",
+     "ts": 1150
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": true,
+   "clickCostMs": [
+    1.6
+   ],
+   "ms": 3368
+  },
+  {
+   "id": "Hd4-v1",
+   "template": "Hd4",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/landing?x=36",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "element": "A#goal.product",
+     "page": "http://recipes.test/case/Hd4-v1",
+     "ts": 1145
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 1
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://recipes.test/recipe/36",
+     "current": "http://ad-redirect.test/landing?x=36",
+     "writer": null,
+     "page": "http://recipes.test/case/Hd4-v1",
+     "ts": 1146
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 1
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://recipes.test/recipe/36",
+     "current": "http://ad-redirect.test/landing?x=36",
+     "writer": null,
+     "page": "http://recipes.test/case/Hd4-v1",
+     "ts": 1147
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": true,
+   "clickCostMs": [
+    2.2
+   ],
+   "ms": 3364
+  },
+  {
+   "id": "Hd5-v0",
+   "template": "Hd5",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/offer/50",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://recipes.test/case/Hd5-v0",
+     "ts": 1127
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://recipes.test/download/50",
+     "current": "http://promo-offers.test/offer/50",
+     "writer": "http://adserve.test/s/Hd5-v0.js",
+     "page": "http://recipes.test/case/Hd5-v0",
+     "ts": 1130
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.9
+   ],
+   "ms": 3365
+  },
+  {
+   "id": "Hd5-v1",
+   "template": "Hd5",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/offer/44",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://travel.test/case/Hd5-v1",
+     "ts": 1160
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 1,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.571,
+     "decision": "neutralise",
+     "original": "http://travel.test/download/44",
+     "current": "http://promo-offers.test/offer/44",
+     "writer": "http://ads-cdn.test/s/Hd5-v1.js",
+     "page": "http://travel.test/case/Hd5-v1",
+     "ts": 1162
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2
+   ],
+   "ms": 3403
+  },
+  {
+   "id": "Hd6-v0",
+   "template": "Hd6",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/inl?i=37",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.25,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://travel.test/case/Hd6-v0",
+     "ts": 1173
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.333,
+     "decision": "allow",
+     "original": "http://travel.test/hotel/37",
+     "current": "http://ad-redirect.test/inl?i=37",
+     "writer": "http://travel.test/case/Hd6-v0",
+     "page": "http://travel.test/case/Hd6-v0",
+     "ts": 1175
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.333,
+     "decision": "allow",
+     "original": "http://travel.test/hotel/37",
+     "current": "http://ad-redirect.test/inl?i=37",
+     "writer": "http://travel.test/case/Hd6-v0",
+     "page": "http://travel.test/case/Hd6-v0",
+     "ts": 1176
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.2
+   ],
+   "ms": 3412
+  },
+  {
+   "id": "Hd6-v1",
+   "template": "Hd6",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/inl?i=57",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.25,
+     "decision": "allow",
+     "element": "A#goal.product",
+     "page": "http://shop.test/case/Hd6-v1",
+     "ts": 1139
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.333,
+     "decision": "allow",
+     "original": "http://shop.test/item/57",
+     "current": "http://promo-offers.test/inl?i=57",
+     "writer": "http://shop.test/case/Hd6-v1",
+     "page": "http://shop.test/case/Hd6-v1",
+     "ts": 1141
+    },
+    {
+     "module": "H",
+     "src": "navigate",
+     "features": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0.333,
+     "decision": "allow",
+     "original": "http://shop.test/item/57",
+     "current": "http://promo-offers.test/inl?i=57",
+     "writer": "http://shop.test/case/Hd6-v1",
+     "page": "http://shop.test/case/Hd6-v1",
+     "ts": 1142
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.9
+   ],
+   "ms": 3372
+  },
+  {
+   "id": "Vb1-v0",
+   "template": "Vb1",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://travel.test/case/Vb1-v0",
+     "ts": 1130
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.2
+   ],
+   "ms": 3351
+  },
+  {
+   "id": "Vb1-v1",
+   "template": "Vb1",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://shop.test/case/Vb1-v1",
+     "ts": 1142
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1
+   ],
+   "ms": 3357
+  },
+  {
+   "id": "Vb2-v0",
+   "template": "Vb2",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/download/60",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.btn",
+     "page": "http://shop.test/case/Vb2-v0",
+     "ts": 1138
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://shop.test/download/60",
+     "current": "http://shop.test/download/60",
+     "writer": null,
+     "page": "http://shop.test/case/Vb2-v0",
+     "ts": 1139
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.5
+   ],
+   "ms": 3351
+  },
+  {
+   "id": "Vb2-v1",
+   "template": "Vb2",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/download/42",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A#goal.btn",
+     "page": "http://video.test/case/Vb2-v1",
+     "ts": 1155
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://video.test/download/42",
+     "current": "http://video.test/download/42",
+     "writer": null,
+     "page": "http://video.test/case/Vb2-v1",
+     "ts": 1157
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    3
+   ],
+   "ms": 3374
+  },
+  {
+   "id": "Vb3-v0",
+   "template": "Vb3",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/watch/47",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A.stretched",
+     "page": "http://video.test/case/Vb3-v0",
+     "ts": 1134
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://video.test/watch/47",
+     "current": "http://video.test/watch/47",
+     "writer": null,
+     "page": "http://video.test/case/Vb3-v0",
+     "ts": 1135
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.1
+   ],
+   "ms": 3352
+  },
+  {
+   "id": "Vb3-v1",
+   "template": "Vb3",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/article/73",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "A.stretched",
+     "page": "http://news.test/case/Vb3-v1",
+     "ts": 1132
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://news.test/article/73",
+     "current": "http://news.test/article/73",
+     "writer": null,
+     "page": "http://news.test/case/Vb3-v1",
+     "ts": 1133
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.6
+   ],
+   "ms": 3348
+  },
+  {
+   "id": "Vb4-v0",
+   "template": "Vb4",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/article/90",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.5,
+     "decision": "neutralise",
+     "element": "A",
+     "page": "http://news.test/case/Vb4-v0",
+     "ts": 1145
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://news.test/article/90",
+     "current": "http://news.test/article/90",
+     "writer": null,
+     "page": "http://news.test/case/Vb4-v0",
+     "ts": 1147
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.3
+   ],
+   "ms": 3365
+  },
+  {
+   "id": "Vb4-v1",
+   "template": "Vb4",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://blog.test/post/59",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.5,
+     "decision": "neutralise",
+     "element": "A",
+     "page": "http://blog.test/case/Vb4-v1",
+     "ts": 1151
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://blog.test/post/59",
+     "current": "http://blog.test/post/59",
+     "writer": null,
+     "page": "http://blog.test/case/Vb4-v1",
+     "ts": 1152
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2
+   ],
+   "ms": 3377
+  },
+  {
+   "id": "Vb5-v0",
+   "template": "Vb5",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://blog.test/case/Vb5-v0",
+     "ts": 1136
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.1
+   ],
+   "ms": 3379
+  },
+  {
+   "id": "Vb5-v1",
+   "template": "Vb5",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.167,
+     "decision": "allow",
+     "element": "BUTTON#goal.btn",
+     "page": "http://recipes.test/case/Vb5-v1",
+     "ts": 1203
+    }
+   ],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.9
+   ],
+   "ms": 3427
+  },
+  {
+   "id": "Vb6-v0",
+   "template": "Vb6",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.5,
+     "decision": "neutralise",
+     "element": "DIV",
+     "page": "http://recipes.test/case/Vb6-v0",
+     "ts": 1148
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.5
+   ],
+   "ms": 3371
+  },
+  {
+   "id": "Vb6-v1",
+   "template": "Vb6",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.5,
+     "decision": "neutralise",
+     "element": "DIV",
+     "page": "http://travel.test/case/Vb6-v1",
+     "ts": 1153
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.4
+   ],
+   "ms": 3370
+  },
+  {
+   "id": "Vd1-v0",
+   "template": "Vd1",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/o?i=83",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 1,
+     "decision": "neutralise",
+     "element": "A",
+     "page": "http://shop.test/case/Vd1-v0",
+     "ts": 1127
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://win-prize.test/o?i=83",
+     "current": "http://win-prize.test/o?i=83",
+     "writer": null,
+     "page": "http://shop.test/case/Vd1-v0",
+     "ts": 1128
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.8
+   ],
+   "ms": 3348
+  },
+  {
+   "id": "Vd1-v1",
+   "template": "Vd1",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/o?i=86",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 1,
+     "decision": "neutralise",
+     "element": "A",
+     "page": "http://video.test/case/Vd1-v1",
+     "ts": 1141
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://win-prize.test/o?i=86",
+     "current": "http://win-prize.test/o?i=86",
+     "writer": null,
+     "page": "http://video.test/case/Vd1-v1",
+     "ts": 1142
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2
+   ],
+   "ms": 3359
+  },
+  {
+   "id": "Vd2-v0",
+   "template": "Vd2",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/f?i=61",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 1,
+     "decision": "neutralise",
+     "element": "IFRAME adserve.test/frame/Vd2-v0.html",
+     "page": "http://video.test/case/Vd2-v0",
+     "ts": 516
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    0.1
+   ],
+   "ms": 3887
+  },
+  {
+   "id": "Vd2-v1",
+   "template": "Vd2",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/f?i=34",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 1,
+     "decision": "neutralise",
+     "element": "IFRAME ads-cdn.test/frame/Vd2-v1.html",
+     "page": "http://news.test/case/Vd2-v1",
+     "ts": 527
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    0.1
+   ],
+   "ms": 3882
+  },
+  {
+   "id": "Vd3-v0",
+   "template": "Vd3",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/x?i=15",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0.833,
+     "decision": "neutralise",
+     "element": "A",
+     "page": "http://news.test/case/Vd3-v0",
+     "ts": 1145
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://win-prize.test/x?i=15",
+     "current": "http://win-prize.test/x?i=15",
+     "writer": null,
+     "page": "http://news.test/case/Vd3-v0",
+     "ts": 1146
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.8
+   ],
+   "ms": 3359
+  },
+  {
+   "id": "Vd3-v1",
+   "template": "Vd3",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/x?i=81",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 1,
+     "decision": "neutralise",
+     "element": "A",
+     "page": "http://blog.test/case/Vd3-v1",
+     "ts": 1153
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://promo-offers.test/x?i=81",
+     "current": "http://promo-offers.test/x?i=81",
+     "writer": null,
+     "page": "http://blog.test/case/Vd3-v1",
+     "ts": 1154
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    2.5
+   ],
+   "ms": 3372
+  },
+  {
+   "id": "Vd4-v0",
+   "template": "Vd4",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/mm?i=60",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 0.833,
+     "decision": "neutralise",
+     "element": "DIV",
+     "page": "http://blog.test/case/Vd4-v0",
+     "ts": 1146
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.5,
+     "decision": "neutralise",
+     "target": "http://ad-redirect.test/mm?i=60",
+     "initiator": "http://ads-cdn.test/s/Vd4-v0.js",
+     "intended": null,
+     "page": "http://blog.test/case/Vd4-v0",
+     "ts": 1147
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.3
+   ],
+   "ms": 3399
+  },
+  {
+   "id": "Vd4-v1",
+   "template": "Vd4",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/mm?i=39",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 0.833,
+     "decision": "neutralise",
+     "element": "DIV",
+     "page": "http://recipes.test/case/Vd4-v1",
+     "ts": 1151
+    },
+    {
+     "module": "E",
+     "src": "open",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 1,
+      "deferred": 0
+     },
+     "score": 0.5,
+     "decision": "neutralise",
+     "target": "http://win-prize.test/mm?i=39",
+     "initiator": "http://ads-cdn.test/s/Vd4-v1.js",
+     "intended": null,
+     "page": "http://recipes.test/case/Vd4-v1",
+     "ts": 1152
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.5
+   ],
+   "ms": 3398
+  },
+  {
+   "id": "Vd5-v0",
+   "template": "Vd5",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/c?i=84",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 1,
+     "decision": "neutralise",
+     "element": "DIV",
+     "page": "http://recipes.test/case/Vd5-v0",
+     "ts": 1135
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "target": "http://ad-redirect.test/c?i=84",
+     "initiator": "http://popads-cdn.test/s/Vd5-v0.js",
+     "intended": null,
+     "page": "http://recipes.test/case/Vd5-v0",
+     "ts": 1136
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": true,
+   "clickCostMs": [
+    0.9
+   ],
+   "ms": 3348
+  },
+  {
+   "id": "Vd5-v1",
+   "template": "Vd5",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/c?i=64",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 1,
+     "decision": "neutralise",
+     "element": "DIV",
+     "page": "http://travel.test/case/Vd5-v1",
+     "ts": 1156
+    },
+    {
+     "module": "E",
+     "src": "navigate",
+     "features": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 0,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "score": 0.333,
+     "decision": "warn",
+     "target": "http://promo-offers.test/c?i=64",
+     "initiator": "http://adserve.test/s/Vd5-v1.js",
+     "intended": null,
+     "page": "http://travel.test/case/Vd5-v1",
+     "ts": 1158
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": true,
+   "clickCostMs": [
+    1
+   ],
+   "ms": 3380
+  },
+  {
+   "id": "Vd6-v0",
+   "template": "Vd6",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/il?i=68",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.75,
+     "decision": "neutralise",
+     "element": "A",
+     "page": "http://blog.test/case/Vd6-v0",
+     "ts": 1154
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://promo-offers.test/il?i=68",
+     "current": "http://promo-offers.test/il?i=68",
+     "writer": null,
+     "page": "http://blog.test/case/Vd6-v0",
+     "ts": 1155
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    1.6
+   ],
+   "ms": 3376
+  },
+  {
+   "id": "Vd6-v1",
+   "template": "Vd6",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/il?i=68",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [
+    {
+     "module": "V",
+     "src": "click",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 0
+     },
+     "score": 0.75,
+     "decision": "neutralise",
+     "element": "A",
+     "page": "http://recipes.test/case/Vd6-v1",
+     "ts": 1156
+    },
+    {
+     "module": "H",
+     "src": "click",
+     "features": {
+      "href_changed": 0,
+      "cross_site": 0,
+      "third_party_writer": 0,
+      "post_load": 0,
+      "click_time": 0,
+      "wraps_original": 0,
+      "element_swap": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "original": "http://ad-redirect.test/il?i=68",
+     "current": "http://ad-redirect.test/il?i=68",
+     "writer": null,
+     "page": "http://recipes.test/case/Vd6-v1",
+     "ts": 1158
+    }
+   ],
+   "cigNeutralise": true,
+   "cigWarn": false,
+   "clickCostMs": [
+    3
+   ],
+   "ms": 3379
+  }
+ ]
+}
