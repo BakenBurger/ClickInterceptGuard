@@ -277,7 +277,8 @@
   }
 
   // H: hyperlink interception.
-  function evalH(a, cur, write, src) {
+  // hFeatures has no side effects, so the hover tooltip can reuse it; atClick=false keeps click_time at 0.
+  function hFeatures(a, cur, write, atClick) {
     const b = BASE.get(a) || { href: cur };
     const w = write || WRITES.get(a) || null;
     const changed = normalise(cur) !== normalise(b.href);
@@ -286,13 +287,17 @@
       cross_site: changed && siteOf(cur) !== siteOf(b.href) ? 1 : 0,
       third_party_writer: changed && w && isThirdParty(w.script) ? 1 : 0,
       post_load: changed && w && w.t > DCL.t ? 1 : 0,
-      click_time: changed && w && CLICK && w.t >= CLICK.t0 - 50 ? 1 : 0,
+      click_time: atClick && changed && w && CLICK && w.t >= CLICK.t0 - 50 ? 1 : 0,
       wraps_original: changed && (cur.includes(encodeURIComponent(b.href)) || decodeURIComponent(cur).includes(b.href)) ? 1 : 0,
       element_swap: changed && w && w.swap ? 1 : 0,
     };
     const r = changed ? score('H', x) : { score: 0, decision: 'allow' };
-    emit({ module: 'H', src, features: x, ...r, original: b.href, current: cur, writer: w && w.script });
-    return r;
+    return { x, r, changed, original: b.href, writer: w && w.script };
+  }
+  function evalH(a, cur, write, src) {
+    const h = hFeatures(a, cur, write, true);
+    emit({ module: 'H', src, features: h.x, ...h.r, original: h.original, current: cur, writer: h.writer });
+    return h.r;
   }
 
   // E: event-handler interception (scored when a navigation is attempted shortly after a trusted click).
@@ -595,6 +600,117 @@
     // After every listener has run: restore if a hijack was blocked during dispatch.
     N.setTimeout(() => { c.inDispatch = false; restoreE(c); }, 0);
   }, true);
+
+  // ---------- HOVER SCORE (optional: CFG.hover) ----------
+  // Shows the H (link) and V (hidden layer) score of whatever is under the pointer:
+  //   - always while Alt is held, and
+  //   - by itself when a score reaches that module's warn level.
+  // It is a "so far" score: E hijacks and click-time rewrites only happen at the click, which the
+  // click pipeline above still handles. Nothing here is logged or emitted, and hover is off unless the
+  // config sets it, so evaluation runs (whose config is rebuilt from results/config.json) are unchanged.
+  let tipHost = null;
+  if (CFG.hover && IS_TOP) {
+    const H_TXT = {
+      href_changed: 'link changed after it appeared', cross_site: 'now points to a different site',
+      third_party_writer: 'changed by a third-party script', post_load: 'changed after the page loaded',
+      click_time: 'changed at click time', wraps_original: 'original URL wrapped inside the new one',
+      element_swap: 'link element was swapped',
+    };
+    const V_TXT = {
+      low_opacity: 'nearly invisible (opacity < 0.1)', no_visible_content: 'no visible content',
+      covers_interactive: 'covers a clickable element', cross_site_action: 'leads to another site',
+      positioned_on_top: 'positioned on top of the page', third_party_inserted: 'inserted by a third-party script',
+    };
+    const COL = { allow: '#2e7d32', warn: '#ef8f00', neutralise: '#c62828' };
+    const LABEL = { allow: 'low risk', warn: 'warning', neutralise: 'would block' };
+    let tipBox = null, last = null, alt = false, timer = null, shownKey = null;
+
+    const tip = () => {
+      if (!tipHost) {
+        tipHost = document.createElement('cig-hover');
+        tipHost.style.cssText = 'all:initial;position:fixed;left:0;top:0;z-index:2147483647;pointer-events:none;display:none;';
+        tipBox = document.createElement('div');
+        tipBox.style.cssText = 'font:12px/1.4 system-ui,Segoe UI,Arial,sans-serif;background:#fff;color:#222;box-shadow:0 4px 18px rgba(0,0,0,.25);border-radius:8px;padding:8px 10px;max-width:340px;word-break:break-all;';
+        tipHost.attachShadow({ mode: 'open' }).appendChild(tipBox);
+      }
+      if (!tipHost.isConnected && document.documentElement) Node.prototype.appendChild.call(document.documentElement, tipHost);
+      return tipHost;
+    };
+    const hide = () => { if (tipHost) tipHost.style.display = 'none'; shownKey = null; };
+
+    // Feature list for one module: fired indicators with their weight (weight 0 = shown but not counted).
+    const fired = (mod, x, txt) => Object.keys(x).filter((k) => x[k]).map((k) => {
+      const w = (CFG[mod] && CFG[mod].w && CFG[mod].w[k]) ?? 1;
+      return `<div style="color:${w ? '#222' : '#999'}">&#10003; ${esc(txt[k] || k)} <span style="color:#888">(w${w})</span></div>`;
+    }).join('');
+    const head = (mod, name, r) => {
+      const m = CFG[mod] || {};
+      return `<div style="font-weight:700;color:${COL[r.decision]}">${name}: ${r.score.toFixed(2)} &middot; ${LABEL[r.decision]}</div>` +
+        `<div style="color:#888;font-size:11px">warn &ge; ${m.warn ?? 0.3}, block &ge; ${m.act ?? 0.5}</div>`;
+    };
+
+    function assess() {
+      if (!last) return;
+      const { x: px, y: py, target } = last;
+      const a0 = target && target.closest ? target.closest('a[href]') : null;
+      const a = a0 instanceof HTMLAnchorElement ? a0 : null;
+      const stack = N.efp.call(document, px, py).filter((el) => el !== toastHost && el !== tipHost);
+      const top = stack[0];
+
+      let h = null;
+      if (a) { recordAnchor(a); h = hFeatures(a, N.hrefDesc.get.call(a), null, false); }
+      let v = null;
+      if (top && top !== document.body && top !== document.documentElement) {
+        const vx = vFeatures(top, stack, a);
+        v = { x: vx, r: vScore(vx) };
+      }
+      const hHit = h && h.r.decision !== 'allow';
+      const vHit = v && v.r.decision !== 'allow';
+      if (!alt && !hHit && !vHit) return hide();
+      if (!h && !(v && !v.r.gated)) return hide(); // Alt over plain page content: nothing to score
+
+      let html = '<div style="font-weight:700;margin-bottom:4px">&#128737; Click Intent Guard <span style="font-weight:400;color:#888">(score so far)</span></div>';
+      if (h) {
+        html += head('H', 'Link', h.r);
+        html += `<div style="margin-top:2px">Goes to: ${esc(short(N.hrefDesc.get.call(a)))}</div>`;
+        if (h.changed) html += `<div>Original: ${esc(short(h.original))}</div>` + fired('H', h.x, H_TXT);
+        else html += '<div style="color:#666">Unchanged since it appeared.</div>';
+      }
+      if (v && !v.r.gated) {
+        html += `<div style="margin-top:${h ? 6 : 0}px">` + head('V', 'Hidden layer', v.r) + fired('V', v.x, V_TXT) + '</div>';
+      }
+      if (alt) {
+        // E cannot be scored before a click; list third-party scripts that would see this click.
+        const sites = new Set();
+        for (const l of LISTENERS) {
+          if (!l.script || !isThirdParty(l.script) || !CLICK_TYPES.has(l.type)) continue;
+          const t = l.target;
+          if (t === window || t === document || (t && t.nodeType === 1 && top && t.contains(top))) sites.add(siteOf(l.script));
+        }
+        if (sites.size) html += `<div style="margin-top:6px;color:#666">Click listeners from: ${esc([...sites].slice(0, 4).join(', '))}${sites.size > 4 ? ' &hellip;' : ''}<br>(handler hijacks are only scored at the click)</div>`;
+      }
+
+      tip();
+      if (html !== shownKey) { tipBox.innerHTML = html; shownKey = html; }
+      tipHost.style.display = 'block';
+      const bw = tipBox.offsetWidth, bh = tipBox.offsetHeight;
+      const left = Math.min(px + 14, innerWidth - bw - 8), topY = py + 18 + bh > innerHeight ? py - bh - 12 : py + 18;
+      tipHost.style.left = Math.max(4, left) + 'px';
+      tipHost.style.top = Math.max(4, topY) + 'px';
+    }
+    const schedule = () => { if (!timer) timer = N.setTimeout(() => { timer = null; try { assess(); } catch (_) { hide(); } }, 80); };
+
+    N.addEL.call(window, 'mousemove', (e) => {
+      last = { x: e.clientX, y: e.clientY, target: e.composedPath()[0] };
+      alt = e.altKey;
+      schedule();
+    }, true);
+    N.addEL.call(window, 'keydown', (e) => { if (e.key === 'Alt' && !alt) { alt = true; N.preventDefault.call(e); schedule(); } }, true);
+    N.addEL.call(window, 'keyup', (e) => { if (e.key === 'Alt') { alt = false; N.preventDefault.call(e); schedule(); } }, true);
+    N.addEL.call(window, 'blur', () => { alt = false; hide(); });
+    N.addEL.call(window, 'scroll', hide, true);
+    N.addEL.call(document.documentElement || document, 'mouseleave', hide);
+  }
 
   // Proactive scan for transparent cross-site iframes (clicks inside them never reach this document).
   const scanned = new WeakSet();
