@@ -112,3 +112,15 @@ Unwanted = tabs/redirects to another site after the click. Reached = clicks that
 | 15250 | flyfrontier.com | clicktripz.com | 0 -> 0 | 0/1 -> 0/1 | 0 / 0 / 0 / 1 | - |
 | 15651 | canada.com | content-loader.com | 0 -> 0 | 2/2 -> 2/2 | 0 / 0 / 0 / 2 | - |
 | 16242 | robbreport.com | content-loader.com | 0 -> 0 | 0/3 -> 0/3 | 0 / 0 / 0 / 3 | - |
+
+## 4. Fix after this run: overlay with an inline ad script (manwa.me)
+
+The one non-adult miss: an invisible Adsterra layer (`DIV#creativeDisplayed-adsterra`) covers the links; its click handler comes from ad code pasted inline into the page, so the stack shows the page itself (first party). At pointerdown V saw an invisible layer covering a link but no off-site link, third-party frame or third-party listener, so `cross_site_action` (the only V feature with weight after calibration) was 0; E then saw a first-party `window.open` to seminarycentral.org (Adsterra, forwarding to a casino page) with no intended link and scored 0.333. Change in `hook.js`: when the click lands on an invisible layer that covers a link/button and its destination is unknown, `cross_site_action` is measured when the click actually opens or navigates somewhere instead of guessed at pointerdown; if it goes to another site, V is re-scored with the same weights, the pop-up/navigation is blocked and the click is passed to the element underneath (config `"vPending": false` turns this off). No weight changed; the 160 benchmark test cases give identical outcomes, and no click on the 50 normal sites went to another site, so it cannot have fired there. Developed on this sample, so the re-run below checks the fix; it is not an independent result.
+
+| Measure | Value |
+|---|---|
+| manwa.me clicks compared | 3 |
+| Hijacked without the extension | 2 |
+| Unwanted tabs with the fix | 0 |
+| Clicked page reached without -> with the fix | 1 -> 3 of 3 |
+| Overlay blocks measured at action time | 3 |

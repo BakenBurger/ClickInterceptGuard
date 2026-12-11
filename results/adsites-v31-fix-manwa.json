@@ -1,0 +1,224 @@
+{
+ "tranco_list": "382KL",
+ "version": "v3",
+ "chrome": "159.0.8154.58",
+ "date": "2026-12-11T01:25:04.806Z",
+ "selection": "# non-adult ad-heavy sites, checked by hand (page title and description) from data/adsites-candidates-nonadult.csv; adult sites and ad-network infrastructure domains (Surveza, Monetag pages) removed",
+ "k": 3,
+ "group": "nonadult",
+ "sites": [
+  {
+   "rank": 10532,
+   "domain": "manwa.me",
+   "popNetworks": [
+    "exdynsrv.com",
+    "pemsrv.com"
+   ],
+   "ok": true,
+   "home": "https://manwa.me/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/book/554770",
+      "href": "https://manwa.me/book/554770",
+      "area": 2176,
+      "covered": false,
+      "text": "欢迎加入粉丝团！"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://brazzerssurvey.com/34/?text=1&ad_id=827543_FREE&ata=internalmobexo&atc=Preroll_zz_free_BF_827543_&apb=otdNPNHNPNHVZHNNO79ZXVUyzT21umquontqtpdK5000rqZnTupldK6d1tjprJnTWUUS01umsoqmrmdK6Z0rpXSuldM6V0rpnWxVz3Tzz653XVW166bU0XcU63W610XVUzZuu0rm4mzu0qz4zltn21t3r2uznppnq3uzdK7_MCc4_93OdNa6V0rpXSuldK6V0rprLq7qp5rqHOdK6V0rpXSuldK6V0rpXTOldK4sYt_ykRHqH9znO_zAnOP_d1LpXRTOldxLbtPNrTptrRTbnpLPnLVNRdbxRNvdNrTxRNRttpnTVxtZtrdxdxvxNNTrTXddTQ4PsA--",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://manwa.me/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://manwa.me/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://manwa.me/book/554770",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "V",
+        "src": "action",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 0
+        },
+        "target": "https://seminarycentral.org/4/2688fb736684efe99a1cf5299373123f"
+       }
+      ],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/book/554768",
+      "href": "https://manwa.me/book/554768",
+      "area": 1360,
+      "covered": false,
+      "text": "母女的秘密"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://manwa.me/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://manwa.me/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://manwa.me/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://manwa.me/book/554768",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "V",
+        "src": "action",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 0
+        },
+        "target": "https://seminarycentral.org/4/2688fb736684efe99a1cf5299373123f"
+       }
+      ],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/update",
+      "href": "https://manwa.me/update",
+      "area": 1344,
+      "covered": false,
+      "text": "更新"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cerdma.com/pu/?psid=ed_dbpmp0ww&utm_source=tr&ms_notrack=1&category=girl&site=jsm&target=pulfclow&utm_medium=network&sub_source=SSP+27&q=manwa&qs=1",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://manwa.me/update",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://manwa.me/update",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "V",
+        "src": "action",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 0
+        },
+        "target": "https://seminarycentral.org/4/2688fb736684efe99a1cf5299373123f"
+       }
+      ],
+      "costs": [
+       0.9
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "unusable": []
+}

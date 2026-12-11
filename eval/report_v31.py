@@ -190,6 +190,29 @@ for g, A in groups:
     if un:
         md.append(f"\nLeft out (no link clicked in both runs), replaced by the next candidate: {', '.join(s['domain'] for s in un)}.\n")
 
+# ---------------- fix made after this run ----------------
+F = load('adsites-v31-fix-manwa.json')
+if F:
+    cl = [c for x in F['sites'] for c in x['clicks'] if c['none'].get('clicked') and c['cig'].get('clicked')]
+    hj = [c for c in cl if c['none']['unwanted'] > 0]
+    md += ['\n## 4. Fix after this run: overlay with an inline ad script (manwa.me)\n',
+           'The one non-adult miss: an invisible Adsterra layer (`DIV#creativeDisplayed-adsterra`) covers the links; its click handler '
+           'comes from ad code pasted inline into the page, so the stack shows the page itself (first party). At pointerdown V saw an '
+           'invisible layer covering a link but no off-site link, third-party frame or third-party listener, so `cross_site_action` (the '
+           'only V feature with weight after calibration) was 0; E then saw a first-party `window.open` to seminarycentral.org (Adsterra, '
+           'forwarding to a casino page) with no intended link and scored 0.333. Change in `hook.js`: when the click lands on an invisible '
+           'layer that covers a link/button and its destination is unknown, `cross_site_action` is measured when the click actually opens or '
+           'navigates somewhere instead of guessed at pointerdown; if it goes to another site, V is re-scored with the same weights, the '
+           'pop-up/navigation is blocked and the click is passed to the element underneath (config `"vPending": false` turns this off). '
+           'No weight changed; the 160 benchmark test cases give identical outcomes, and no click on the 50 normal sites went to another '
+           'site, so it cannot have fired there. Developed on this sample, so the re-run below checks the fix; it is not an independent result.\n',
+           '| Measure | Value |', '|---|---|',
+           f"| manwa.me clicks compared | {len(cl)} |",
+           f"| Hijacked without the extension | {len(hj)} |",
+           f"| Unwanted tabs with the fix | {sum(c['cig']['unwanted'] for c in cl)} |",
+           f"| Clicked page reached without -> with the fix | {sum(c['none']['reached'] for c in cl)} -> {sum(c['cig']['reached'] for c in cl)} of {len(cl)} |",
+           f"| Overlay blocks measured at action time | {sum(1 for c in cl for e in c['cig'].get('cig', []) if e.get('src') == 'action' and e['decision'] == 'neutralise')} |"]
+
 open(os.path.join(RES, 'REALWORLD-V31.md'), 'w', encoding='utf-8').write('\n'.join(md) + '\n')
 with open(os.path.join(RES, 'adsites-v31-clicks.md'), 'w', encoding='utf-8') as f:
     f.write('# Ad-heavy sites, every click (v3.1)\n\nlabel: hijack/clean (ground truth), flagged/not (extension), prevented, EL = hijack known only from the EasyList check\n\n')

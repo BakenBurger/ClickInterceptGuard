@@ -476,6 +476,7 @@
   window.open = function (url, ...rest) {
     if (CLICK && !CLICK.restoring && N.now() - CLICK.t0 < CLICK_WINDOW_MS && url) {
       let abs; try { abs = new URL(url, location.href).href; } catch (_) { abs = String(url); }
+      if (vOnAction(abs)) return null; // an invisible layer's click opened another site: block, pass the click on
       // tab-under, step 1: the clicked link is opened in a NEW tab by a script (see the navigate handler)
       if (TAB_UNDER && CLICK.intended && normalise(abs) === normalise(CLICK.intended)) CLICK.tabUnder = { t: N.now(), script: callerScript() };
       if (!(CLICK.intended && normalise(abs) === normalise(CLICK.intended)) && !eGated(abs)) {
@@ -497,6 +498,7 @@
       if (SELF_NAV || !CLICK || N.now() - CLICK.t0 > CLICK_WINDOW_MS || e.hashChange || e.downloadRequest != null) return;
       const url = e.destination.url;
       if (CLICK.intended && normalise(url) === normalise(CLICK.intended)) return;
+      if (vOnAction(url)) { if (e.cancelable) N.preventDefault.call(e); return; }
       const script = callerScript();
       // tab-under, step 2: after opening the clicked link in a new tab, a script moves THIS tab elsewhere
       // (often through a same-site redirector such as /paps/ that the server forwards to the ad, so the
@@ -557,6 +559,46 @@
   }
 
   // Click pipeline, registered first so it runs before any page listener.
+  function neutraliseOverlay(ov, r, blockedUrl) {
+    const ovA = ov.closest ? ov.closest('a[href]') : null; // where the hidden layer would have sent the user
+    // Neutralise: make the overlay click-through, then pass the click to the element the user saw.
+    // Disable the overlay and any invisible wrapper layers above the real content.
+    const disabled = [];
+    const disable = (el) => { el.style.setProperty('pointer-events', 'none', 'important'); disabled.push(el); };
+    disable(ov);
+    for (let i = 0; i < 6; i++) {
+      const s2 = N.efp.call(document, CLICK.x, CLICK.y).filter((el) => el !== toastHost);
+      const t2 = s2[0];
+      if (!t2 || t2 === document.body || t2 === document.documentElement) break;
+      if (!t2.contains(ov) || hasVisibleContent(t2, effOpacity(t2))) break;
+      disable(t2);
+    }
+    outline(disabled[disabled.length - 1]);
+    const under = N.efp.call(document, CLICK.x, CLICK.y).find((el) => !disabled.includes(el) && el !== toastHost);
+    toast('neutralise', 'hidden overlay removed', `An invisible layer covered what you clicked (score ${r.score}).\nYour click was passed to: ${esc(under ? (under.innerText || under.tagName).trim().slice(0, 40) : 'page')}`,
+      blockedUrl ? proceed(blockedUrl, true) : ovA ? proceed(N.hrefDesc.get.call(ovA), ovA.target === '_blank') : undefined);
+    if (under) {
+      const go = () => { CLICK.restoring = true; try { N.click.call(under.closest('a[href],button,[onclick],[role=button]') || under); } finally { CLICK.restoring = false; } };
+      // re-target the click context to the element the user meant
+      const a2 = under.closest('a[href]');
+      CLICK.target = under; CLICK.anchor = a2; CLICK.intended = a2 ? (BASE.get(a2) || { href: a2.href }).href : null;
+      if (DEMO) N.setTimeout(go, 2500); else go();
+    }
+  }
+
+  // V measured at action time: the pending invisible layer's click opened / navigated to another site.
+  const V_PENDING = CFG.vPending !== false;
+  function vOnAction(url) {
+    const p = CLICK && CLICK.vPending;
+    if (!p || CLICK.restoring || !url || partyOf(url) === PAGE_PARTY) return false;
+    CLICK.vPending = null;
+    const x = { ...p.x, cross_site_action: 1 };
+    const r = vScore(x);
+    emit({ module: 'V', src: 'action', features: x, ...r, target: url, element: p.el.tagName + (p.el.id ? '#' + p.el.id : '') });
+    if (!(ENFORCE && r.decision === 'neutralise')) return false;
+    N.setTimeout(() => neutraliseOverlay(p.el, r, url), 0);
+    return true;
+  }
   let vBlock = null;
   function onPointerDown(e) {
     if (!e.isTrusted || e.button !== 0) return;
@@ -576,6 +618,10 @@
       try { x = vFeatures(top, stack, a); } catch (err) { emit({ module: 'error', where: 'vFeatures', msg: String(err && err.stack || err) }); throw err; }
       const r = vScore(x);
       emit({ module: 'V', src: 'click', features: x, ...r, element: top.tagName + (top.id ? '#' + top.id : '') + (top.className && typeof top.className === 'string' ? '.' + top.className.split(' ')[0] : '') });
+      // An invisible layer over a link/button whose click destination cannot be seen yet (e.g. an inline ad script
+      // attaches the handler, so no third-party listener or off-site link is visible): cross_site_action is measured
+      // when the click actually opens or navigates somewhere (see vOnAction), instead of being guessed now.
+      if (V_PENDING && r.gated !== true && !x.cross_site_action && x.covers_interactive && r.decision === 'allow') CLICK.vPending = { el: top, x, stack };
       if (ENFORCE && r.decision === 'neutralise') {
         vBlock = { el: top, r };
         N.stopImm.call(e); N.preventDefault.call(e);
@@ -601,32 +647,8 @@
     const t1 = N.now();
     if (vBlock) {
       N.stopImm.call(e); N.preventDefault.call(e);
-      const ov = vBlock.el;
-      const ovA = ov.closest ? ov.closest('a[href]') : null; // where the hidden layer would have sent the user
-      // Neutralise: make the overlay click-through, then pass the click to the element the user saw.
-      // Disable the overlay and any invisible wrapper layers above the real content.
-      const disabled = [];
-      const disable = (el) => { el.style.setProperty('pointer-events', 'none', 'important'); disabled.push(el); };
-      disable(ov);
-      for (let i = 0; i < 6; i++) {
-        const s2 = N.efp.call(document, CLICK.x, CLICK.y).filter((el) => el !== toastHost);
-        const t2 = s2[0];
-        if (!t2 || t2 === document.body || t2 === document.documentElement) break;
-        if (!t2.contains(ov) || hasVisibleContent(t2, effOpacity(t2))) break;
-        disable(t2);
-      }
-      outline(disabled[disabled.length - 1]);
-      const under = N.efp.call(document, CLICK.x, CLICK.y).find((el) => !disabled.includes(el) && el !== toastHost);
-      toast('neutralise', 'hidden overlay removed', `An invisible layer covered what you clicked (score ${vBlock.r.score}).\nYour click was passed to: ${esc(under ? (under.innerText || under.tagName).trim().slice(0, 40) : 'page')}`,
-        ovA ? proceed(N.hrefDesc.get.call(ovA), ovA.target === '_blank') : undefined);
+      neutraliseOverlay(vBlock.el, vBlock.r);
       vBlock = null;
-      if (under) {
-        const go = () => { CLICK.restoring = true; try { N.click.call(under.closest('a[href],button,[onclick],[role=button]') || under); } finally { CLICK.restoring = false; } };
-        // re-target the click context to the element the user meant
-        const a2 = under.closest('a[href]');
-        CLICK.target = under; CLICK.anchor = a2; CLICK.intended = a2 ? (BASE.get(a2) || { href: a2.href }).href : null;
-        if (DEMO) N.setTimeout(go, 2500); else go();
-      }
       CLICK.cost += N.now() - t1;
       emit({ module: 'perf', cost_ms: Math.round(CLICK.cost * 1000) / 1000 });
       return;
