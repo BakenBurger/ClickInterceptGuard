@@ -1,0 +1,6406 @@
+{
+ "tranco_list": "382KL",
+ "version": "v3",
+ "chrome": "159.0.8154.58",
+ "date": "2026-12-11T01:07:20.524Z",
+ "selection": "# adult ad-heavy sites, checked by hand, from data/adsites-candidates.csv (EasyList 202612101847; 2400 pop-up domains; Tranco 382KL ranks 1-9345)\r",
+ "k": 3,
+ "group": "adult",
+ "sites": [
+  {
+   "rank": 1328,
+   "domain": "noodlemagazine.com",
+   "popNetworks": [
+    "tsyndicate.com"
+   ],
+   "ok": true,
+   "home": "https://noodlemagazine.com/home",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/watch/-186011106_456239076",
+      "href": "https://noodlemagazine.com/watch/-186011106_456239076",
+      "area": 58579.00390625,
+      "covered": false,
+      "text": "HD\n 1.3M\n 10:21\nTook a skinny sleeping d"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://displayendpointstarring.com/",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://noodlemagazine.com/watch/-186011106_456239076",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://noodlemagazine.com/home",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://noodlemagazine.com/watch/-186011106_456239076",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 0.667,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 0
+        },
+        "target": "https://egotisticexcavateplywood.com/css/a/nypd/2070917?psp=PVAE3LEDEAISRkxoBDCIco2oL2IWfryuOc62s8Izi-uev_HRiGP50Ov-gHqPOkCYI8AKZlLUrR-zTSwpkXEamL28ygj6yKB7SQLktoNT4IMeaDNp3fJh3MuPufbq0bGK1BBo-EFz1yB86l2D6fI92U6BabYZ6y9pSlePO4UMElPy0EyfUYpAjbB7sopAGs3h48bNX67dbfhIrld23xhd59476jRc-WHAj1MTyKSV5sWZZkEamBtuQRKApHXG1xGcOoi7tnHcJljYRoTurb-SH30kwp9jB40rY8VLn_rQvj6jeSFiDlX6cnbB9r9LvRBnEKdc_WJxkg==&nojs=0&bavar=0&febuild=1.1.131-st&t=0&wcks=1&wgl=1&cnvs=1&os=-480&tz=Asia/Kuala_Lumpur&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=-HorIc4hHyipdg7IHN&pcs=2&plu=PDF%20Viewer::Chrome%20PDF%20Viewer::Chromium%20PDF%20Viewer::Microsoft%20Edge%20PDF%20Viewer::WebKit%20built-in%20PDF&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(NVIDIA)&vcn=ANGLE%20(NVIDIA,%20NVIDIA%20GeForce%20RTX%204060%20Laptop%20GPU%20(0x000028A0)%20Direct3D11%20vs_5_0%20ps_5_0,%20D3D11)&ix=0&x=1280&y=800&md=3&psu=wbmN4fDaHR0cHM6Ly9ub29kbGVtYWdhemluZS5jb20vaG9tZQ&mx=165&my=302&afid=7436114226550020&dl=10&puid=16941208069096402486&tuid=7717836032285718888&eclog=0&snc=0&ssc=3&tp=0&vp=0&pkw=1&pload=2781&rlp=%5B0%2C133.29999999981374%2C851.6000000005588%2C429.90000000037253%2C100382.9999999879%2C14968.800000001676%2C2866%2C13646.800000001676%2C1%5D&srw=1280&srh=800&im=0&cha=x86&chb=64&chbr=%22Google%20Chrome%22%3Bv%3D%22159%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%20%22Chromium%22%3Bv%3D%22159%22&chf=%22Google%20Chrome%22%3Bv%3D%22159.0.8154.58%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%20%22Chromium%22%3Bv%3D%22159.0.8154.58%22&chm=false&chmd=&chp=Windows&chv=10.0&cs=5&btl=1&apc=111111&freq=1&ot=2&ctt=2&ctp=1&adxs=3",
+        "initiator": "https://egotisticexcavateplywood.com/on.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/watch/-198188793_456239240",
+      "href": "https://noodlemagazine.com/watch/-198188793_456239240",
+      "area": 58579.00390625,
+      "covered": false,
+      "text": "HD\n 1M\n 21:35\nThe girl was passed around"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://displayendpointstarring.com/",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://noodlemagazine.com/watch/-198188793_456239240",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://noodlemagazine.com/home",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://noodlemagazine.com/watch/-198188793_456239240",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 0.667,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 0
+        },
+        "target": "https://egotisticexcavateplywood.com/css/a/nypd/2070917?psp=9TPPu1WkbY-01Su6R2uYQBACGisghcwavu5V5pgVB1m7R0IJRZ6NZa3KEeIFBKx304jQ_0PphmS2xa0vLSOsMrHzO5C_8pWXJ8-Kw3aPYXbwNbFUXqB9Yid17LTwThWBl0_RwVuK1S5hjNm6FdRkM8G0J8U6u7KPU-fqLz0yaOIzYfXdHlRU4hFewk8sagIDnZ9aKXJWNZ2QtjmIKXbV4bkT0EuSjkuo4tML3fxgSTIfmmrVsXQeeuZ4lvjzV2g17uzKCQnd4VrU2_4YMxpLCK2ttXnXyuKKvF0JRBEydPZuW5jNIz_pnGJVKb77JjJnpzjN3xy0fQ==&nojs=0&bavar=0&febuild=1.1.131-st&t=0&wcks=1&wgl=1&cnvs=1&os=-480&tz=Asia/Kuala_Lumpur&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=-HorIc4hHyipdg7IHN&pcs=2&plu=PDF%20Viewer::Chrome%20PDF%20Viewer::Chromium%20PDF%20Viewer::Microsoft%20Edge%20PDF%20Viewer::WebKit%20built-in%20PDF&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(NVIDIA)&vcn=ANGLE%20(NVIDIA,%20NVIDIA%20GeForce%20RTX%204060%20Laptop%20GPU%20(0x000028A0)%20Direct3D11%20vs_5_0%20ps_5_0,%20D3D11)&ix=0&x=1280&y=800&md=3&psu=WulEJi2aHR0cHM6Ly9ub29kbGVtYWdhemluZS5jb20vaG9tZQ&mx=481&my=302&afid=2651039623985924&dl=10&puid=16941208163606710093&tuid=7717836126756127098&eclog=0&snc=0&ssc=4&tp=0&vp=0&pkw=1&pload=2771&rlp=%5B0%2C106.8999999994412%2C858.0000000009313%2C438.2000000011176%2C61530.899999988265%2C14289%2C2834.100000000559%2C12957%2C1%5D&srw=1280&srh=800&im=0&cha=x86&chb=64&chbr=%22Google%20Chrome%22%3Bv%3D%22159%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%20%22Chromium%22%3Bv%3D%22159%22&chf=%22Google%20Chrome%22%3Bv%3D%22159.0.8154.58%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%20%22Chromium%22%3Bv%3D%22159.0.8154.58%22&chm=false&chmd=&chp=Windows&chv=10.0&cs=5&btl=1&apc=111111&freq=1&ot=2&ctt=2&ctp=1&adxs=3",
+        "initiator": "https://egotisticexcavateplywood.com/on.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/watch/-202231775_456244683",
+      "href": "https://noodlemagazine.com/watch/-202231775_456244683",
+      "area": 58579.00390625,
+      "covered": false,
+      "text": "HD\n 855.44K\n 1:52:08\nShiromine miu [javc"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://displayendpointstarring.com/",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://noodlemagazine.com/watch/-202231775_456244683",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://noodlemagazine.com/home",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://noodlemagazine.com/watch/-202231775_456244683",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 0.667,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 0
+        },
+        "target": "https://egotisticexcavateplywood.com/css/a/nypd/2070917?psp=PuFEM2204K4zRVE5XOgSVBb2A7dSFLtLHwxd2CR9NSbKNgrg77SeWXpP7Sx_XwZAFr5BSCPsyPx-77A5_IlIGGSzNKgF72ehISnGpGabjCBB-YwR2AYh9qYAykbRmesRSgCKNk2QN4wv4GrreXROU8FAfWa1Cbj5fRDsMDjrfD94C0OdU0laHndPQlWH3ybMcGHByxbF8BzVgTAwMalTB25glYOF51IE8M5Tqf3j90IEVu1JX1lXDSi8QYwMi4Yy_2WfYxJZ-Pi1enpgQ0aoa045d5QEJ63vLI05jmFB-AbKU8UhYT3qpGey1_YdpJMJl8nWxsbTLg==&nojs=0&bavar=1257&febuild=716b49014a2ec5cad72a4ddcd9738182d6681e72-st&t=0&wcks=1&wgl=1&cnvs=1&os=-480&tz=Asia/Kuala_Lumpur&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=-HorIc4hHyipdg7IHN&pcs=2&plu=PDF%20Viewer::Chrome%20PDF%20Viewer::Chromium%20PDF%20Viewer::Microsoft%20Edge%20PDF%20Viewer::WebKit%20built-in%20PDF&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(NVIDIA)&vcn=ANGLE%20(NVIDIA,%20NVIDIA%20GeForce%20RTX%204060%20Laptop%20GPU%20(0x000028A0)%20Direct3D11%20vs_5_0%20ps_5_0,%20D3D11)&ix=0&x=1280&y=800&md=3&psu=3Pn7x3naHR0cHM6Ly9ub29kbGVtYWdhemluZS5jb20vaG9tZQ&mx=798&my=302&afid=680714788508420&dl=10&puid=16941208262367837070&tuid=7717836225555052015&eclog=0&snc=0&ssc=4&tp=0&vp=0&pkw=1&pload=2775&rlp=%5B0%2C108.70000000111759%2C868.7999999998137%2C437.70000000018626%2C76356.40000000969%2C16126.100000000559%2C2861.899999999441%2C14829.000000000931%2C1%5D&srw=1280&srh=800&im=0&cha=x86&chb=64&chbr=%22Google%20Chrome%22%3Bv%3D%22159%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%20%22Chromium%22%3Bv%3D%22159%22&chf=%22Google%20Chrome%22%3Bv%3D%22159.0.8154.58%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%20%22Chromium%22%3Bv%3D%22159.0.8154.58%22&chm=false&chmd=&chp=Windows&chv=10.0&cs=5&btl=1&apc=111111&freq=1&ot=2&ctt=2&ctp=1&adxs=3",
+        "initiator": "https://egotisticexcavateplywood.com/on.js"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1453,
+   "domain": "inxxx.com",
+   "popNetworks": [
+    "tsyndicate.com"
+   ],
+   "ok": true,
+   "home": "https://www.inxxx.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.inxxx.com/v/spanish-stepbro-pranks-stepsis-sugary-kitty.xxx-video",
+      "href": "https://www.inxxx.com/v/spanish-stepbro-pranks-stepsis-sugary-kitty.xxx-video",
+      "area": 50068.875,
+      "covered": false,
+      "text": "23:58\nSpanish Stepbro Pranks Stepsis - S"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.inxxx.com/v/spanish-stepbro-pranks-stepsis-sugary-kitty.xxx-video",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.inxxx.com/v/spanish-stepbro-pranks-stepsis-sugary-kitty.xxx-video",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.inxxx.com/v/not-like-that-stepson-big-bottomed-stepmother-catches-him-masturbating-badly-and-teaches-him.xxx-video",
+      "href": "https://www.inxxx.com/v/not-like-that-stepson-big-bottomed-stepmother-catches-him-masturbating-badly-and-teaches-him.xxx-video",
+      "area": 50068.875,
+      "covered": false,
+      "text": "17:36\nNot like that, stepson! - Big-bott"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.inxxx.com/v/not-like-that-stepson-big-bottomed-stepmother-catches-him-masturbating-badly-and-teaches-him.xxx-video",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.inxxx.com/v/not-like-that-stepson-big-bottomed-stepmother-catches-him-masturbating-badly-and-teaches-him.xxx-video",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       5.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.inxxx.com/v/i-have-always-wanted-to-fuck-my-stepdad.xxx-video",
+      "href": "https://www.inxxx.com/v/i-have-always-wanted-to-fuck-my-stepdad.xxx-video",
+      "area": 50068.875,
+      "covered": false,
+      "text": "7:50\nI have always wanted to fuck my ste"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.inxxx.com/v/i-have-always-wanted-to-fuck-my-stepdad.xxx-video",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.inxxx.com/v/i-have-always-wanted-to-fuck-my-stepdad.xxx-video",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1471,
+   "domain": "pornhat.com",
+   "popNetworks": [
+    "adtng.com",
+    "xlivrdr.com",
+    "magsrv.com",
+    "pemsrv.com"
+   ],
+   "ok": true,
+   "home": "https://www.pornhat.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/video/ivy-lebelle-s-kinky-lesson/",
+      "href": "https://www.pornhat.com/video/ivy-lebelle-s-kinky-lesson/",
+      "area": 57600,
+      "covered": false,
+      "text": "Ivy Lebelle's Kinky Lesson"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/video/inka-sex-thanksgiving-special-has-a-sex-dater-taking-deep-throat-and-hard-anal/",
+      "href": "https://www.pornhat.com/video/inka-sex-thanksgiving-special-has-a-sex-dater-taking-deep-throat-and-hard-anal/",
+      "area": 57600,
+      "covered": false,
+      "text": "Inka Sex Thanksgiving Special Has a Sex "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/video/the-best-solo-moments-of-ersties-2022/",
+      "href": "https://www.pornhat.com/video/the-best-solo-moments-of-ersties-2022/",
+      "area": 57600,
+      "covered": false,
+      "text": "The Best Solo Moments of Ersties 2022"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1487,
+   "domain": "sxyprn.com",
+   "popNetworks": [
+    "magsrv.com",
+    "exoclick.com",
+    "pemsrv.com"
+   ],
+   "ok": true,
+   "home": "https://sxyprn.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/post/6b1a11f8b812e.html",
+      "href": "https://sxyprn.com/post/6b1a11f8b812e.html",
+      "area": 58090,
+      "covered": false,
+      "text": "34:06\nHD\n5\n3\n3\n2\n2"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sxyprn.com/post/6b1a11f8b812e.html",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://stripchat.com/DouYa1206?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GD_81&campaignType=smartpop&modelId=294349888&modelName=DouYa1206&noc=1&p1=8182614&referrer=https%3A%2F%2Fsxyprn.com%2F&smartpopBucketId=39&sound=off&sourceId=8182614_5686798_MYS",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sxyprn.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://sxyprn.com/post/6b1a11f8b812e.html",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - pop-up hijack blocked",
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.833,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5686798&type=8&p=https%3A%2F%2Fsxyprn.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=267706248&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       },
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://periodicstart.com/bT3-VV0WP.2XlYj_PaXbBczdJ-mf9g0hPiU_NknlSmkn5-XpUqkrlsK_WuWv5wKxd-lzlAXBUCm_lEZFVGzHV-rJSK2LlMC_bOUP1QHRR-mTlUZVVWE_0YyZTaVbR-KdaeFfkgy_WimjpkOle-lnlo5pTq0_RsjtMuEv1-UxVymzpAP_RCFDpEtFW-WH1IJJdK1_lM6NQOTPV-aRaSkTQU5_aWUX8YzZW-UbJcqdaeV_MgwhQiVjE-tlJmnnJoy_aqWrQs9tO-TvdwkxNyj_hAhBOCDDV-lFYG2HII1_MKDLUMxNN-2PUQ1RMSW_QU3VMWjXg-yZZaGbQcy_MeGfIgyhZ-GjUkmldmn_Qo9pMqTrc-5tNujvkw0_OyTzEAxBN-yD0E5FMG2_QIzJMKDLN-kNZODPhQl_ZSWTEUyVM-DXFYjZOaG_IcxdOeDfM-1hMiWjUk3_YmjncozpO-GrQswtNuy_Zw6xby2z5-lBaCWDQE9_NGDHEI3JM-TLAM4NNOC_0Q0RMSTTc-xVMWDXgY1_?&sseq=1&dseq=1&rsrc=popscript_popunder",
+        "initiator": "https://www.attentivedetail.com/ecc874/ff83b316bb67.js"
+       }
+      ],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/blog/68e256ea83355/0.html",
+      "href": "https://sxyprn.com/blog/68e256ea83355/0.html",
+      "area": 2129.515625,
+      "covered": false,
+      "text": "BBlackSmith"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sxyprn.com/blog/68e256ea83355/0.html",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://stripchat.com/SexyWet_Pussy19?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_64&campaignType=smartpop&modelId=286058853&modelName=SexyWet_Pussy19&noc=1&p1=8182614&referrer=https%3A%2F%2Fsxyprn.com%2F&smartpopBucketId=84&sound=off&sourceId=8182614_5686798_MYS",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sxyprn.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://sxyprn.com/blog/68e256ea83355/0.html",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - pop-up hijack blocked",
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.833,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5686798&type=8&p=https%3A%2F%2Fsxyprn.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=329536934&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       },
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://periodicstart.com/b.3_VE0FPG2Hl-jJPKXLBMz_JOmP9Q0RP-UTNUnVSWk_5YXZUakbl-KdWeWf5gK_diljlkXlU-mnloZpVqz_VsrtSu2vl-CxbyUz1AH_RCmDlEZFV-EH0IyJTKV_RMKNaOFPk-yRWSmTpUO_eWlXlY5ZT-0bRcjdMeE_1gUhVimjp-PlRmFnpot_WqWr1sJtd-1vlw6xQyT_VAaBaCkDN-VFaGWHUIz_WKULJMqNa-UPsQwRQSU_0UtVJWnXJ-yZaaWbQc9_MezfUg5hN-GjJkllMmj_Uo4pNqTrJ-ktNuDvBwl_OyDzYAxBZ-jDYE0FNGT_UIzJMKTLV-jNNOzPIQ2_MSjTYUmVd-nXQY9ZMaT_cc5dNejfk-0hOiTjEk0_MmCn1ohpM-jrUsztNuz_UwwxZymzV-mBNCzDYE2_MGDHEI2JN-DLgMzNYOm_MQ0RMSmTM-yVMWDXJYj_NambQc2dY-ifZg6hbi2_5kllamWnQ-9pNqDrEs3_MuTvAw4xN-Cz0A0BMCT_cExFMGDHg-1J?&sseq=1&dseq=1&rsrc=popscript_popunder",
+        "initiator": "https://www.attentivedetail.com/ecc874/ff83b316bb67.js"
+       }
+      ],
+      "costs": [
+       2.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/blog/5f38c5670bd25/0.html",
+      "href": "https://sxyprn.com/blog/5f38c5670bd25/0.html",
+      "area": 1979.96875,
+      "covered": false,
+      "text": "BBurunddel"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sxyprn.com/blog/5f38c5670bd25/0.html",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://stripchat.com/Meii-meyy?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_40&campaignType=smartpop&modelId=201940068&modelName=Meii-meyy&noc=1&p1=8182614&referrer=https%3A%2F%2Fsxyprn.com%2F&smartpopBucketId=10&sound=off&sourceId=8182614_5686798_MYS",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sxyprn.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://sxyprn.com/blog/5f38c5670bd25/0.html",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - pop-up hijack blocked",
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.833,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5686798&type=8&p=https%3A%2F%2Fsxyprn.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=183508817&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       },
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://periodicstart.com/bd3-Vf0gP.2hlij_PkXlBmznJ-mp9q0rPsU_NunvSwkx5-XzUAkBlCK_WEWF5GKHd-lJlKXLUMm_lOZPVQzRV-rTSU2VlWC_bYUZ1aHbR-mdleZfVgE_0iyjTkVlR-KnaoFpkqy_WsmtpuOve-lxly5zTA0_RCjDMEEF1-UHVImJpKP_RMFNpOtPW-WR1SJTdU1_lW6XQYTZV-abackdNex_agWhUizjW-UlJmqnaoU_lqsrZs0t0-tvJwnxJyy_aAWBQC9DY-zFgGzHNIz_lKmLMMTNM-0PMQDRASw_MUWVEW3XO-GZJakbZcD_RejfMgDhI-1jOkWlQmw_YojphqmrN-2tEumvdwn_Qy9zMATBc-5DNEjFkG0_OITJEK2LM-iN0OxPMQG_ZSkTZUDVJ-iXYYTZFaj_NcTdke2fZ-WhMi1jMkm_Ym0nMoWpN-hrYsTtlui_MwzxQy3zN-DBdClDYES_ZG6HbI2J5-lLaMWNQO9_NQDRES3TM-TVAW4XNYC_0a0bMcTdc-xfMgDhgi1_?&sseq=1&dseq=1&rsrc=popscript_popunder",
+        "initiator": "https://www.attentivedetail.com/ecc874/ff83b316bb67.js"
+       }
+      ],
+      "costs": [
+       2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1530,
+   "domain": "hdtube.porn",
+   "popNetworks": [
+    "magsrv.com",
+    "exoclick.com"
+   ],
+   "ok": true,
+   "home": "https://www.hdtube.porn/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.hdtube.porn/categories/",
+      "href": "https://www.hdtube.porn/categories/",
+      "area": 10522.5,
+      "covered": false,
+      "text": "CATEGORIES"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.hdtube.porn/categories/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.hdtube.porn/categories/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.hdtube.porn/videos/leggy-girl-with-a-tight-ass-seeks-real-fucking-orgasms/",
+      "href": "https://www.hdtube.porn/videos/leggy-girl-with-a-tight-ass-seeks-real-fucking-orgasms/",
+      "area": 10416,
+      "covered": false,
+      "text": "Leggy girl with a tight ass seeks real f"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://shopee.com.my/maybellinemy?mmp_pid=an_12227430000&share_channel_code=7&uls_trackid=57a6fcfa02dj&utm_campaign=id_4nsRpIEaPXd&utm_content=5ca1d4774a3054049b6fffb0-map14-1689394--&utm_medium=affiliates&utm_source=an_12227430000&utm_term=fyhnxk7obbxb",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.hdtube.porn/videos/leggy-girl-with-a-tight-ass-seeks-real-fucking-orgasms/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.hdtube.porn/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.hdtube.porn/videos/two-studs-fuck-one-girl-in-the-sex-dungeon-episode-bondage/",
+      "href": "https://www.hdtube.porn/videos/two-studs-fuck-one-girl-in-the-sex-dungeon-episode-bondage/",
+      "area": 10416,
+      "covered": false,
+      "text": "Two studs fuck one girl in the sex dunge"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.hdtube.porn/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.hdtube.porn/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1560,
+   "domain": "luticlip.com",
+   "popNetworks": [
+    "juicyads.com"
+   ],
+   "ok": true,
+   "home": "https://luticlip.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://luticlip.com/%d8%b3%d8%b1%db%8c-%d8%a8%d8%af%d9%86-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d8%a2%db%8c%d9%84%db%8c%d9%86-%d8%af%d8%a7%d9%81-%d8%ad%d8%b4%d8%b1%db%8c-%d9%82%d8%b3%d9%85%d8%aa-4/",
+      "href": "https://luticlip.com/%d8%b3%d8%b1%db%8c-%d8%a8%d8%af%d9%86-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d8%a2%db%8c%d9%84%db%8c%d9%86-%d8%af%d8%a7%d9%81-%d8%ad%d8%b4%d8%b1%db%8c-%d9%82%d8%b3%d9%85%d8%aa-4/",
+      "area": 57240.5625,
+      "covered": true,
+      "text": "HD"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://t.me/+JuzqSeP5Je9kOGFl",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://luticlip.com/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://luticlip.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://luticlip.com/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 0.667,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "target": "https://xapi.juicyads.com/46bfe30a517bd9b0c062c8238916c6e5020ffd79.php?juicy_code=b4840303t424x2x2o2d453&u=http://www.juicyads.rocks&x=luticlip.com",
+        "initiator": "https://js.juicyads.com/jp.php?c=b4840303t424x2x2o2d453&u=http%3A%2F%2Fwww.juicyads.rocks"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://luticlip.com/%d8%a8%d8%af%d9%86-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d9%87%d9%84%d9%85%d8%a7-%d8%ac%d9%88%d9%86-%d8%a8%d9%87-%d8%b3%d8%a8%da%a9-%d8%a8%db%8c-%d8%af%db%8c-%d8%a7%d8%b3-%d8%a7%d9%85-%d9%82%d8%b3%d9%85/",
+      "href": "https://luticlip.com/%d8%a8%d8%af%d9%86-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d9%87%d9%84%d9%85%d8%a7-%d8%ac%d9%88%d9%86-%d8%a8%d9%87-%d8%b3%d8%a8%da%a9-%d8%a8%db%8c-%d8%af%db%8c-%d8%a7%d8%b3-%d8%a7%d9%85-%d9%82%d8%b3%d9%85/",
+      "area": 43647.83349609375,
+      "covered": true,
+      "text": "HD\n01:56\nبدن نمایی هلما جون به سبک بی دی"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://luticlip.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://luticlip.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       0
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://luticlip.com/%d8%a8%d8%af%d9%86-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d9%87%d9%84%d9%85%d8%a7-%d8%ac%d9%88%d9%86-%d8%a8%d9%87-%d8%b3%d8%a8%da%a9-%d8%a8%db%8c-%d8%af%db%8c-%d8%a7%d8%b3-%d8%a7%d9%85/",
+      "href": "https://luticlip.com/%d8%a8%d8%af%d9%86-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d9%87%d9%84%d9%85%d8%a7-%d8%ac%d9%88%d9%86-%d8%a8%d9%87-%d8%b3%d8%a8%da%a9-%d8%a8%db%8c-%d8%af%db%8c-%d8%a7%d8%b3-%d8%a7%d9%85/",
+      "area": 43647.83349609375,
+      "covered": true,
+      "text": "HD\n02:00\nبدن نمایی هلما جون به سبک بی دی"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://t.me/jbescortdirectory",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://luticlip.com/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://luticlip.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1562,
+   "domain": "xxxvideo.link",
+   "popNetworks": [
+    "tsyndicate.com",
+    "realsrv.com"
+   ],
+   "ok": true,
+   "home": "https://xxxvideo.link/xxxx/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/en/content/babe/",
+      "href": "https://xxxvideo.link/en/content/babe/",
+      "area": 35141.32421875,
+      "covered": false,
+      "text": "BABE 4695"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://crt.livesex.com/pu/play?ms_rnd=1796949350.41960&site=livesex&pstool=300_943&psid=ul_exorondtt2&utm_source=exo&category=girl&utm_medium=partner&origin=xxxvideo.link&mr=0",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://xxxvideo.link/xxxx/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xxxvideo.link/xxxx/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://xxxvideo.link/xxxx/",
+        "main": false,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://xxxvideo.link/en/content/babe/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - pop-up hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.667,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://112help.com/CXhTMh?sub_id_1=xxxvideo.link",
+        "initiator": "https://xxxvideo.link/xxxx/"
+       }
+      ],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/en/content/3some/",
+      "href": "https://xxxvideo.link/en/content/3some/",
+      "area": 35141.32421875,
+      "covered": false,
+      "text": "3SOME 1891"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.wherewindsmeetgame.com/ldysteam4/?channel=gamebassadorsteam&utm_source=gamebassador&utm_campaign=gamebassador-h-72-na-meetsocial-steam-my-install-conversion-event-pc-20260213&utm_medium=_5653180&gsid=1f1f4fadfe3f67688404afcf17d5af98&gsc=1",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://xxxvideo.link/xxxx/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xxxvideo.link/xxxx/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://xxxvideo.link/xxxx/",
+        "main": false,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://xxxvideo.link/en/content/3some/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - pop-up hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.667,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://112help.com/CXhTMh?sub_id_1=xxxvideo.link",
+        "initiator": "https://xxxvideo.link/xxxx/"
+       }
+      ],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/en/content/classic/",
+      "href": "https://xxxvideo.link/en/content/classic/",
+      "area": 35141.32421875,
+      "covered": false,
+      "text": "CLASSIC 1003"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://s8ey.com/afu.php?zoneid=12347303&var=12347303&rid=pMc7SiCiAu3qzaL1L6fLtA%3D%3D&rhd=false&ab2r=0&sf=1&os=windows&os_version=10.0&is_mobile=false&browser_version=159.0.8154.58",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://xxxvideo.link/xxxx/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xxxvideo.link/xxxx/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://xxxvideo.link/xxxx/",
+        "main": false,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://xxxvideo.link/en/content/classic/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - pop-up hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.667,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 0,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://112help.com/CXhTMh?sub_id_1=xxxvideo.link",
+        "initiator": "https://xxxvideo.link/xxxx/"
+       }
+      ],
+      "costs": [
+       3.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1585,
+   "domain": "xxxbule.com",
+   "popNetworks": [
+    "magsrv.com"
+   ],
+   "ok": true,
+   "home": "https://www.xxxbule.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/sex-clips/lovely-summer-cline-big-tits-blowjob-and-cowgirl-ride/",
+      "href": "https://www.xxxbule.com/sex-clips/lovely-summer-cline-big-tits-blowjob-and-cowgirl-ride/",
+      "area": 57340.625,
+      "covered": false,
+      "text": "15:30\nLovely Summer Cline big tits blowj"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xxxbule.com/sex-clips/lovely-summer-cline-big-tits-blowjob-and-cowgirl-ride/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xxxbule.com/sex-clips/lovely-summer-cline-big-tits-blowjob-and-cowgirl-ride/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/sex-clips/old-man-and-young-teen-outdoor-blowjob-in-the-park/",
+      "href": "https://www.xxxbule.com/sex-clips/old-man-and-young-teen-outdoor-blowjob-in-the-park/",
+      "area": 57340.625,
+      "covered": false,
+      "text": "7:00\nOld man and young teen outdoor blow"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xxxbule.com/sex-clips/old-man-and-young-teen-outdoor-blowjob-in-the-park/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xxxbule.com/sex-clips/old-man-and-young-teen-outdoor-blowjob-in-the-park/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/sex-clips/milf-sex-french-mature-woman-riding-cowgirl/",
+      "href": "https://www.xxxbule.com/sex-clips/milf-sex-french-mature-woman-riding-cowgirl/",
+      "area": 57340.625,
+      "covered": false,
+      "text": "8:00\nMilf sex French mature woman riding"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xxxbule.com/sex-clips/milf-sex-french-mature-woman-riding-cowgirl/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xxxbule.com/sex-clips/milf-sex-french-mature-woman-riding-cowgirl/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1614,
+   "domain": "okxxx1.com",
+   "popNetworks": [
+    "adtng.com",
+    "xlivrdr.com",
+    "magsrv.com",
+    "pemsrv.com"
+   ],
+   "ok": true,
+   "home": "https://okxxx1.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/video/812400/",
+      "href": "https://okxxx1.com/video/812400/",
+      "area": 57600,
+      "covered": false,
+      "text": "Squirting Compilation Eight"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://okxxx1.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://okxxx1.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/video/812788/",
+      "href": "https://okxxx1.com/video/812788/",
+      "area": 57600,
+      "covered": false,
+      "text": "Summer Kline rides beside her"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://okxxx1.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://okxxx1.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/video/813926/",
+      "href": "https://okxxx1.com/video/813926/",
+      "area": 57600,
+      "covered": false,
+      "text": "Curvy Rissa May Gives a Titty Fuck Then "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://okxxx1.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://okxxx1.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1651,
+   "domain": "taktube.net",
+   "popNetworks": [
+    "juicyads.com",
+    "jads.co"
+   ],
+   "ok": true,
+   "home": "https://www.taktube.net/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.taktube.net/2026/12/%d8%af%d9%84%d8%a8%d8%b1%db%8c-%d8%af%d8%ae%d8%aa%d8%b1-%d8%ae%d9%88%d8%b4%da%af%d9%84-%d9%88-%d8%b3%da%a9%d8%b3%db%8c-%d9%be%d8%a7%d8%b1%d8%aa-%d9%be%d9%86%d8%ac%d9%85/",
+      "href": "https://www.taktube.net/2026/12/%d8%af%d9%84%d8%a8%d8%b1%db%8c-%d8%af%d8%ae%d8%aa%d8%b1-%d8%ae%d9%88%d8%b4%da%af%d9%84-%d9%88-%d8%b3%da%a9%d8%b3%db%8c-%d9%be%d8%a7%d8%b1%d8%aa-%d9%be%d9%86%d8%ac%d9%85/",
+      "area": 36974.140625,
+      "covered": true,
+      "text": "HD\n00:39\nدلبری دختر خوشگل و سکسی پارت پن"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://t.me/jbescortdirectory",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.taktube.net/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.taktube.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       0
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.taktube.net/2026/12/%d9%85%d9%85%d9%87-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d9%88-%d9%be%d8%a7-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d8%af%d8%ae%d8%aa%d8%b1-%d8%b3%da%a9%d8%b3%db%8c-%d9%be%d8%a7%d8%b1%d8%aa-%da%86%d9%87%d8%a7%d8%b1/",
+      "href": "https://www.taktube.net/2026/12/%d9%85%d9%85%d9%87-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d9%88-%d9%be%d8%a7-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d8%af%d8%ae%d8%aa%d8%b1-%d8%b3%da%a9%d8%b3%db%8c-%d9%be%d8%a7%d8%b1%d8%aa-%da%86%d9%87%d8%a7%d8%b1/",
+      "area": 36974.140625,
+      "covered": true,
+      "text": "HD\n01:12\nممه نمایی و پا نمایی دختر سکسی "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.taktube.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.taktube.net/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.taktube.net/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 0.667,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "target": "https://xapi.juicyads.com/46bfe30a517bd9b0c062c8238916c6e5020ffd79.php?juicy_code=34b423u2x214u4q2w2b4339434&u=https://www.juicyads.rocks&x=www.taktube.net",
+        "initiator": "https://js.juicyads.com/jp.php?c=34b423u2x214u4q2w2b4339434&u=https%3A%2F%2Fwww.juicyads.rocks"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.taktube.net/2026/12/%d9%85%d9%85%d9%87-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d8%af%d8%ae%d8%aa%d8%b1-%d8%ae%d9%88%d8%b4%da%af%d9%84-%d9%88-%d8%b3%da%a9%d8%b3%db%8c-%d9%be%d8%a7%d8%b1%d8%aa-%d8%b3%d9%88%d9%85/",
+      "href": "https://www.taktube.net/2026/12/%d9%85%d9%85%d9%87-%d9%86%d9%85%d8%a7%db%8c%db%8c-%d8%af%d8%ae%d8%aa%d8%b1-%d8%ae%d9%88%d8%b4%da%af%d9%84-%d9%88-%d8%b3%da%a9%d8%b3%db%8c-%d9%be%d8%a7%d8%b1%d8%aa-%d8%b3%d9%88%d9%85/",
+      "area": 36974.140625,
+      "covered": true,
+      "text": "HD\n00:20\nممه نمایی دختر خوشگل و سکسی پار"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.taktube.net/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": false,
+        "kind": "blank"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.taktube.net/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.taktube.net/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 0.667,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "target": "https://xapi.juicyads.com/46bfe30a517bd9b0c062c8238916c6e5020ffd79.php?juicy_code=34b423u2x214u4q2w2b4339434&u=https://www.juicyads.rocks&x=www.taktube.net",
+        "initiator": "https://js.juicyads.com/jp.php?c=34b423u2x214u4q2w2b4339434&u=https%3A%2F%2Fwww.juicyads.rocks"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1653,
+   "domain": "kir2kos.net",
+   "popNetworks": [
+    "juicyads.com"
+   ],
+   "ok": true,
+   "home": "https://kir2kos.net/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://kir2kos.net/reels/?v=1043422&feed=latest&src=https%3A%2F%2Fdl.bokon.to%2Fad89a27c-bb66-57ba-88cc-c6619fa5de84%2Fplay_1280p.mp4",
+      "href": "https://kir2kos.net/reels/?v=1043422&feed=latest&src=https%3A%2F%2Fdl.bokon.to%2Fad89a27c-bb66-57ba-88cc-c6619fa5de84%2Fplay_1280p.mp4",
+      "area": 20166.09375,
+      "covered": true,
+      "text": "باز کردن همین ریلز در صفحه اختصاصی"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://kir2kos.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://kir2kos.net/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://kir2kos.net/reels/?v=1043422&feed=latest&src=https%3A%2F%2Fdl.bokon.to%2Fad89a27c-bb66-57ba-88cc-c6619fa5de84%2Fplay_1280p.mp4",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed",
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "target": "A#lkdx8"
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 0.5,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 0,
+         "suppresses_default": 0,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "target": "https://xapi.juicyads.com/46bfe30a517bd9b0c062c8238916c6e5020ffd79.php?juicy_code=34d413x2q274u4q2w2d433e494&u=https://kir2kos.net&x=kir2kos.net",
+        "initiator": "https://js.juicyads.com/jp.php?c=34d413x2q274u4q2w2d433e494&u=https%3A%2F%2Fkir2kos.net"
+       }
+      ],
+      "costs": [
+       60.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://kir2kos.net/reels/?v=1013932&feed=latest&src=https%3A%2F%2Fdl.bokon.to%2F220fde28-3f92-47c2-a4e9-f6d364ffa4b5%2Fplay_1280p.mp4",
+      "href": "https://kir2kos.net/reels/?v=1013932&feed=latest&src=https%3A%2F%2Fdl.bokon.to%2F220fde28-3f92-47c2-a4e9-f6d364ffa4b5%2Fplay_1280p.mp4",
+      "area": 20166.09375,
+      "covered": true,
+      "text": "باز کردن همین ریلز در صفحه اختصاصی"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://displayendpointstarring.com/",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://kir2kos.net/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://kir2kos.net/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://kir2kos.net/reels/?v=1013932&feed=latest&src=https%3A%2F%2Fdl.bokon.to%2F220fde28-3f92-47c2-a4e9-f6d364ffa4b5%2Fplay_1280p.mp4",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed",
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "target": "A#lkpiq"
+       },
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 0.5,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 0,
+         "suppresses_default": 0,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "target": "https://xapi.juicyads.com/46bfe30a517bd9b0c062c8238916c6e5020ffd79.php?juicy_code=34d413x2q274u4q2w2d433e494&u=https://kir2kos.net&x=kir2kos.net",
+        "initiator": "https://js.juicyads.com/jp.php?c=34d413x2q274u4q2w2d433e494&u=https%3A%2F%2Fkir2kos.net"
+       }
+      ],
+      "costs": [
+       65.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://kir2kos.net/reels/?v=1145765&feed=latest&src=https%3A%2F%2Fdl.bokon.to%2Fe7f01a27-4535-548b-918a-af99172ea69f%2Fplay_768p.mp4",
+      "href": "https://kir2kos.net/reels/?v=1145765&feed=latest&src=https%3A%2F%2Fdl.bokon.to%2Fe7f01a27-4535-548b-918a-af99172ea69f%2Fplay_768p.mp4",
+      "area": 20166.09375,
+      "covered": true,
+      "text": "باز کردن همین ریلز در صفحه اختصاصی"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://kir2kos.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://kir2kos.net/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://kir2kos.net/#",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [
+       {
+        "module": "H",
+        "src": "write",
+        "score": 0.765,
+        "decision": "neutralise",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 1,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "target": "https://nn125.com/link2?browser=Chrome&geo=MY&os=Windows&osversion=10.0&var=32238070&var_3=01a2628db67b702c871d6a3b2c858f70&ymid=1413283&z=10821850",
+        "initiator": "https://carwheelcn.com/14/9df1e684019f1d67de0e5c419c474782"
+       }
+      ],
+      "costs": [
+       0.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1660,
+   "domain": "pornhat.one",
+   "popNetworks": [
+    "adtng.com",
+    "xlivrdr.com",
+    "magsrv.com",
+    "pemsrv.com"
+   ],
+   "ok": true,
+   "home": "https://www.pornhat.one/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/video/ivy-lebelle-s-kinky-lesson/",
+      "href": "https://www.pornhat.one/video/ivy-lebelle-s-kinky-lesson/",
+      "area": 57600,
+      "covered": false,
+      "text": "Ivy Lebelle's Kinky Lesson"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.one/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.one/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/video/inka-sex-thanksgiving-special-has-a-sex-dater-taking-deep-throat-and-hard-anal/",
+      "href": "https://www.pornhat.one/video/inka-sex-thanksgiving-special-has-a-sex-dater-taking-deep-throat-and-hard-anal/",
+      "area": 57600,
+      "covered": false,
+      "text": "Inka Sex Thanksgiving Special Has a Sex "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.one/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.one/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/video/the-best-solo-moments-of-ersties-2022/",
+      "href": "https://www.pornhat.one/video/the-best-solo-moments-of-ersties-2022/",
+      "area": 57600,
+      "covered": false,
+      "text": "The Best Solo Moments of Ersties 2022"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.one/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.pornhat.one/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1666,
+   "domain": "xorgasmo.com",
+   "popNetworks": [
+    "pemsrv.com",
+    "magsrv.com",
+    "exdynsrv.com",
+    "opoxv.com"
+   ],
+   "ok": true,
+   "home": "https://xorgasmo.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xorgasmo.com/king-nasir-makes-his-debut-with-juicy-pandora/",
+      "href": "https://xorgasmo.com/king-nasir-makes-his-debut-with-juicy-pandora/",
+      "area": 32942.25,
+      "covered": false,
+      "text": "8:12"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xorgasmo.com/king-nasir-makes-his-debut-with-juicy-pandora/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://shopee.com.my/verify/traffic/error?home_url=https%3A%2F%2Fshopee.com.my&is_logged_in=false&next=https%3A%2F%2Fshopee.com.my%2Fshop%2F16532375%3Fmmp_pid%3Dan_12187750000%26uls_trackid%3D57bafrqo00dt%26utm_campaign%3D-%26utm_content%3Daff_net1-1155054146479724485-12347303%26utm_medium%3Daffiliates%26utm_source%3Dan_12187750000%26utm_term%3Dfz9qwrg81nt7&tracking_id=723c11572de-a932-4090-ad73-7265f8111254&type=4",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xorgasmo.com/king-nasir-makes-his-debut-with-juicy-pandora/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.833,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=3409349&type=8&p=https%3A%2F%2Fxorgasmo.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=836353931&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xorgasmo.com/la-puta-madre-lina-henao-se-coge-al-novio-de-su-hija/",
+      "href": "https://xorgasmo.com/la-puta-madre-lina-henao-se-coge-al-novio-de-su-hija/",
+      "area": 32942.25,
+      "covered": false,
+      "text": "ES\n22:16"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xorgasmo.com/la-puta-madre-lina-henao-se-coge-al-novio-de-su-hija/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://displayendpointstarring.com/",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xorgasmo.com/la-puta-madre-lina-henao-se-coge-al-novio-de-su-hija/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.833,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=3409349&type=8&p=https%3A%2F%2Fxorgasmo.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=332998087&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xorgasmo.com/amber-jade-homemade-hard-sex-onlyfans/",
+      "href": "https://xorgasmo.com/amber-jade-homemade-hard-sex-onlyfans/",
+      "area": 32942.25,
+      "covered": false,
+      "text": "32:35"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xorgasmo.com/amber-jade-homemade-hard-sex-onlyfans/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://displayendpointstarring.com/",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xorgasmo.com/amber-jade-homemade-hard-sex-onlyfans/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.833,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=3409349&type=8&p=https%3A%2F%2Fxorgasmo.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=614659022&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1687,
+   "domain": "arabx.cam",
+   "popNetworks": [
+    "holahupa.com"
+   ],
+   "ok": true,
+   "home": "https://www.arabx.cam/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.arabx.cam/سكس-مترجم-فيلم-السهرة-مع-الأمهات-سكس-تبادل-أمهات/",
+      "href": "https://www.arabx.cam/%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D8%B3%D9%87%D8%B1%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%87%D8%A7%D8%AA-%D8%B3%D9%83%D8%B3-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A3%D9%85%D9%87%D8%A7%D8%AA/",
+      "area": 87153.6630859375,
+      "covered": false,
+      "text": "HD\nسكس مترجم - فيلم السهرة مع الأمهات - "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.arabx.cam/%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D8%B3%D9%87%D8%B1%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%87%D8%A7%D8%AA-%D8%B3%D9%83%D8%B3-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A3%D9%85%D9%87%D8%A7%D8%AA/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://displayendpointstarring.com/",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.arabx.cam/%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D8%B3%D9%87%D8%B1%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%87%D8%A7%D8%AA-%D8%B3%D9%83%D8%B3-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A3%D9%85%D9%87%D8%A7%D8%AA/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.833,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://holahupa.com/css/a/nypd/1935723?psp=iWjlvYO0SzfaurtGgX2o_B_sunXiTGbiA7GyWnPaxFnGvdrzytNMt1IVEQSGSyA5kmhsECnlU7Zyj8ImwuhGZePrBNC2qpEhb-xBGQmIPOmiXDtDsVBnte-ok3QcMgImXhBYmaYJBz67a2v-uFbf8KN4uA6a0CMNF_MLkEd37Bc-EZ9V_NK90ZmG79aqKwVGNGAKb_oP5aByodVuYV0sBlm6-mwsfkSyXnr0umO9j6CCw9ohkRzsZOhUiyUIfSaSciVOn2nAe2ePblZWVlk-KcVtdeDD7RDaJwfzgsDzu8h3DkwCf4lcWPV66VbO&nojs=0&bavar=0&febuild=1.1.131&t=0&wcks=1&wgl=1&cnvs=1&os=-480&tz=Asia/Kuala_Lumpur&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=&pcs=2&plu=PDF%20Viewer::Chrome%20PDF%20Viewer::Chromium%20PDF%20Viewer::Microsoft%20Edge%20PDF%20Viewer::WebKit%20built-in%20PDF&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(NVIDIA)&vcn=ANGLE%20(NVIDIA,%20NVIDIA%20GeForce%20RTX%204060%20Laptop%20GPU%20(0x000028A0)%20Direct3D11%20vs_5_0%20ps_5_0,%20D3D11)&ix=0&x=1280&y=800&md=3&psu=6mugnKuaHR0cHM6Ly93d3cuYXJhYnguY2FtLw&mx=444&my=352&afid=680714870266116&dl=10&puid=16941213626807158885&tuid=7717841589941836076&eclog=0&snc=0&ssc=3&tp=0&vp=0&pkw=0&pload=2452&rlp=%5B0%2C1214.5999999996275%2C82.5%2C53.100000001490116%2C16607.100000007078%2C9107.00000000745%2C2794.5000000037253%2C8402.200000008568%2C1%5D&srw=1280&srh=800&im=0&cha=x86&chb=64&chbr=%22Google%20Chrome%22%3Bv%3D%22159%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%20%22Chromium%22%3Bv%3D%22159%22&chf=%22Google%20Chrome%22%3Bv%3D%22159.0.8154.58%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%20%22Chromium%22%3Bv%3D%22159.0.8154.58%22&chm=false&chmd=&chp=Windows&chv=10.0&cs=5&btl=1&apc=fbfbfb&freq=1&ot=1&ctt=2&ctp=1&adxs=3",
+        "initiator": "https://holahupa.com/aas/r45d/vki/1935723/ccbe4d66.js"
+       }
+      ],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.arabx.cam/جلسة-يوجا-خاصة-مع-سيري-اجمل-صدر-سكس-مترجم/",
+      "href": "https://www.arabx.cam/%D8%AC%D9%84%D8%B3%D8%A9-%D9%8A%D9%88%D8%AC%D8%A7-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D8%B9-%D8%B3%D9%8A%D8%B1%D9%8A-%D8%A7%D8%AC%D9%85%D9%84-%D8%B5%D8%AF%D8%B1-%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85/",
+      "area": 87153.6630859375,
+      "covered": false,
+      "text": "HD\nجلسة يوجا خاصة مع سيري اجمل صدر - سكس"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.arabx.cam/%D8%AC%D9%84%D8%B3%D8%A9-%D9%8A%D9%88%D8%AC%D8%A7-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D8%B9-%D8%B3%D9%8A%D8%B1%D9%8A-%D8%A7%D8%AC%D9%85%D9%84-%D8%B5%D8%AF%D8%B1-%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://displayendpointstarring.com/",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.arabx.cam/%D8%AC%D9%84%D8%B3%D8%A9-%D9%8A%D9%88%D8%AC%D8%A7-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D8%B9-%D8%B3%D9%8A%D8%B1%D9%8A-%D8%A7%D8%AC%D9%85%D9%84-%D8%B5%D8%AF%D8%B1-%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.833,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://holahupa.com/css/a/nypd/1935723?psp=3IdqpiCTUpY4wL4qvgINYL3iEKvn09-wP_u3ozMwiKySKAN6U9Ho47XjnevHon9bP9fRfFbY1k50JQ6VRa8Vd8rFg2E2u31eO4Q6-FHkDS8W9DT0hwjAIWRfLAYdhr-eHyAgrFcqepebLv64c8OCy9Co4CsV8xvIsrRuevL7y51YcOAJdt0iLaA0cerIcKxFnOcHOnIeiwFv0HGFVWa9pBOysQHiEXaa7lW_wEykhX0ZVZGA8M2ZAyvaslfSxVQqCzdofqOEjkg704ofBDg-kKBJxToREor1fg_J5HKcShLAYxEVg-QYkY3fK6kr&nojs=0&bavar=0&febuild=1.1.131&t=0&wcks=1&wgl=1&cnvs=1&os=-480&tz=Asia/Kuala_Lumpur&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=&pcs=2&plu=PDF%20Viewer::Chrome%20PDF%20Viewer::Chromium%20PDF%20Viewer::Microsoft%20Edge%20PDF%20Viewer::WebKit%20built-in%20PDF&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(NVIDIA)&vcn=ANGLE%20(NVIDIA,%20NVIDIA%20GeForce%20RTX%204060%20Laptop%20GPU%20(0x000028A0)%20Direct3D11%20vs_5_0%20ps_5_0,%20D3D11)&ix=0&x=1280&y=800&md=3&psu=HVkppqhaHR0cHM6Ly93d3cuYXJhYnguY2FtLw&mx=772&my=352&afid=7154639336024324&dl=10&puid=16941213716984737633&tuid=7717841680134052436&eclog=0&snc=0&ssc=3&tp=0&vp=0&pkw=0&pload=1791&rlp=%5B0%2C108.40000000037253%2C83.19999999925494%2C52.69999999925494%2C13688.400000004098%2C7178.500000007451%2C1895.1000000089407%2C6292.600000007078%2C1%5D&srw=1280&srh=800&im=0&cha=x86&chb=64&chbr=%22Google%20Chrome%22%3Bv%3D%22159%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%20%22Chromium%22%3Bv%3D%22159%22&chf=%22Google%20Chrome%22%3Bv%3D%22159.0.8154.58%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%20%22Chromium%22%3Bv%3D%22159.0.8154.58%22&chm=false&chmd=&chp=Windows&chv=10.0&cs=5&btl=1&apc=fbfbfb&freq=1&ot=1&ctt=2&ctp=1&adxs=3",
+        "initiator": "https://holahupa.com/aas/r45d/vki/1935723/ccbe4d66.js"
+       }
+      ],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.arabx.cam/نيك-طيز-الأم-لاول-مرة-سكس-مترجم-نيك-خلفي-محارم-أمهات/",
+      "href": "https://www.arabx.cam/%D9%86%D9%8A%D9%83-%D8%B7%D9%8A%D8%B2-%D8%A7%D9%84%D8%A3%D9%85-%D9%84%D8%A7%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%86%D9%8A%D9%83-%D8%AE%D9%84%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D8%B1%D9%85-%D8%A3%D9%85%D9%87%D8%A7%D8%AA/",
+      "area": 87153.6630859375,
+      "covered": false,
+      "text": "HD\nنيك طيز الأم لاول مرة - سكس مترجم | ن"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.arabx.cam/%D9%86%D9%8A%D9%83-%D8%B7%D9%8A%D8%B2-%D8%A7%D9%84%D8%A3%D9%85-%D9%84%D8%A7%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%86%D9%8A%D9%83-%D8%AE%D9%84%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D8%B1%D9%85-%D8%A3%D9%85%D9%87%D8%A7%D8%AA/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://displayendpointstarring.com/",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.arabx.cam/%D9%86%D9%8A%D9%83-%D8%B7%D9%8A%D8%B2-%D8%A7%D9%84%D8%A3%D9%85-%D9%84%D8%A7%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%86%D9%8A%D9%83-%D8%AE%D9%84%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D8%B1%D9%85-%D8%A3%D9%85%D9%87%D8%A7%D8%AA/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 0.833,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://holahupa.com/css/a/nypd/1935723?psp=T215CYIlV3R7hnNNKGuHREYiu9wGdxImXUS8kmYK_dPnJrPwhn32ox5gIUN22-2I9hbufirq_cJLgWAKLq7w0Wg1jm3OuyyWELsWQOXI3fpS_rJTCHxPLq8DdCfte6DaQHShSRqKL6wYAYoKVWc4iz2sWSG80BrBavenzEtlb1_PFsDFNTEAzsr05AEy3kn-UIBuZ17ehZOdBhAjSdn4jf0ZAXQBGj0dveyJk-ZiuM10PwsoHkNFLC5AN1timIWmPg6BgKcgIwBHEsltApXf_rW-DEcigXvfQ_3eNOGxNsex5K-ebTnVN8A5xkSXIw==&eucx=1&nojs=0&bavar=0&febuild=1.1.131&t=0&wcks=1&wgl=1&cnvs=1&os=-480&tz=Asia/Kuala_Lumpur&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=&pcs=2&plu=PDF%20Viewer::Chrome%20PDF%20Viewer::Chromium%20PDF%20Viewer::Microsoft%20Edge%20PDF%20Viewer::WebKit%20built-in%20PDF&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(NVIDIA)&vcn=ANGLE%20(NVIDIA,%20NVIDIA%20GeForce%20RTX%204060%20Laptop%20GPU%20(0x000028A0)%20Direct3D11%20vs_5_0%20ps_5_0,%20D3D11)&ix=0&x=1280&y=800&md=3&psu=zv4BAIPaHR0cHM6Ly93d3cuYXJhYnguY2FtLw&mx=1100&my=352&afid=399239896330500&dl=10&puid=16941213802896623796&tuid=7717841766052272544&eclog=1&snc=0&ssc=4&tp=0&vp=0&pkw=0&pload=1271&rlp=%5B0%2C120.30000000074506%2C88.79999999888241%2C59.399999998509884%2C9465.000000001863%2C6134.199999999255%2C1372.199999999255%2C5838.0999999996275%2C1%5D&srw=1280&srh=800&im=0&cha=x86&chb=64&chbr=%22Google%20Chrome%22%3Bv%3D%22159%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%20%22Chromium%22%3Bv%3D%22159%22&chf=%22Google%20Chrome%22%3Bv%3D%22159.0.8154.58%22%2C%20%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%20%22Chromium%22%3Bv%3D%22159.0.8154.58%22&chm=false&chmd=&chp=Windows&chv=10.0&cs=5&btl=1&apc=fbfbfb&freq=1&ot=1&ctt=2&ctp=1&adxs=3",
+        "initiator": "https://holahupa.com/aas/r45d/vki/1935723/ccbe4d66.js"
+       }
+      ],
+      "costs": [
+       1.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1691,
+   "domain": "leakgallery.com",
+   "popNetworks": [
+    "tsyndicate.com"
+   ],
+   "ok": true,
+   "home": "https://leakgallery.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/welcome-to-leakgallery",
+      "href": "https://leakgallery.com/welcome-to-leakgallery",
+      "area": 7820,
+      "covered": false,
+      "text": "Welcome"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://leakgallery.com/welcome-to-leakgallery",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://leakgallery.com/welcome-to-leakgallery",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/about-leakgallery",
+      "href": "https://leakgallery.com/about-leakgallery",
+      "area": 7820,
+      "covered": false,
+      "text": "What is LeakGallery.com"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://leakgallery.com/about-leakgallery",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://leakgallery.com/about-leakgallery",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/search",
+      "href": "https://leakgallery.com/search",
+      "area": 7820,
+      "covered": false,
+      "text": "Search"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://leakgallery.com/search",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://leakgallery.com/search",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1696,
+   "domain": "arabxn.sex",
+   "popNetworks": [
+    "pemsrv.com"
+   ],
+   "ok": true,
+   "home": "https://arabxn.sex/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://arabxn.sex/video/1713/بدوية-من-زمن-تاني-اكتشف-سحر-السكس-العربي-سكس/",
+      "href": "https://arabxn.sex/video/1713/%D8%A8%D8%AF%D9%88%D9%8A%D8%A9-%D9%85%D9%86-%D8%B2%D9%85%D9%86-%D8%AA%D8%A7%D9%86%D9%8A-%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%B3%D8%AD%D8%B1-%D8%A7%D9%84%D8%B3%D9%83%D8%B3-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D9%83%D8%B3/",
+      "area": 87153.6630859375,
+      "covered": false,
+      "text": "HD\nبدوية من زمن تاني - اكتشف سحر السكس ا"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://arabxn.sex/video/1713/%D8%A8%D8%AF%D9%88%D9%8A%D8%A9-%D9%85%D9%86-%D8%B2%D9%85%D9%86-%D8%AA%D8%A7%D9%86%D9%8A-%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%B3%D8%AD%D8%B1-%D8%A7%D9%84%D8%B3%D9%83%D8%B3-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D9%83%D8%B3/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://arabxn.sex/video/1713/%D8%A8%D8%AF%D9%88%D9%8A%D8%A9-%D9%85%D9%86-%D8%B2%D9%85%D9%86-%D8%AA%D8%A7%D9%86%D9%8A-%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%B3%D8%AD%D8%B1-%D8%A7%D9%84%D8%B3%D9%83%D8%B3-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D9%83%D8%B3/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://arabxn.sex/video/71/الموضوع-أهي-مضغوط-في-عيونك-مش-هتصدق-اللي-هيحصل-بعدين-سكس/",
+      "href": "https://arabxn.sex/video/71/%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A3%D9%87%D9%8A-%D9%85%D8%B6%D8%BA%D9%88%D8%B7-%D9%81%D9%8A-%D8%B9%D9%8A%D9%88%D9%86%D9%83-%D9%85%D8%B4-%D9%87%D8%AA%D8%B5%D8%AF%D9%82-%D8%A7%D9%84%D9%84%D9%8A-%D9%87%D9%8A%D8%AD%D8%B5%D9%84-%D8%A8%D8%B9%D8%AF%D9%8A%D9%86-%D8%B3%D9%83%D8%B3/",
+      "area": 87153.6630859375,
+      "covered": false,
+      "text": "الموضوع أهي مضغوط في عيونك!! مش هتصدق ال"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://arabxn.sex/video/71/%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A3%D9%87%D9%8A-%D9%85%D8%B6%D8%BA%D9%88%D8%B7-%D9%81%D9%8A-%D8%B9%D9%8A%D9%88%D9%86%D9%83-%D9%85%D8%B4-%D9%87%D8%AA%D8%B5%D8%AF%D9%82-%D8%A7%D9%84%D9%84%D9%8A-%D9%87%D9%8A%D8%AD%D8%B5%D9%84-%D8%A8%D8%B9%D8%AF%D9%8A%D9%86-%D8%B3%D9%83%D8%B3/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://arabxn.sex/video/71/%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A3%D9%87%D9%8A-%D9%85%D8%B6%D8%BA%D9%88%D8%B7-%D9%81%D9%8A-%D8%B9%D9%8A%D9%88%D9%86%D9%83-%D9%85%D8%B4-%D9%87%D8%AA%D8%B5%D8%AF%D9%82-%D8%A7%D9%84%D9%84%D9%8A-%D9%87%D9%8A%D8%AD%D8%B5%D9%84-%D8%A8%D8%B9%D8%AF%D9%8A%D9%86-%D8%B3%D9%83%D8%B3/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://arabxn.sex/video/214/جنس-عربي-مترجم-واحدة-بتجرب-تجربة-بغير-المتوقعة-مع-ابنة-زوجتها-عشان-تبعد-عن-العادة-جنس/",
+      "href": "https://arabxn.sex/video/214/%D8%AC%D9%86%D8%B3-%D8%B9%D8%B1%D8%A8%D9%8A-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D8%A8%D8%AA%D8%AC%D8%B1%D8%A8-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A8%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%85%D8%B9-%D8%A7%D8%A8%D9%86%D8%A9-%D8%B2%D9%88%D8%AC%D8%AA%D9%87%D8%A7-%D8%B9%D8%B4%D8%A7%D9%86-%D8%AA%D8%A8%D8%B9%D8%AF-%D8%B9%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D9%86%D8%B3/",
+      "area": 87153.6630859375,
+      "covered": false,
+      "text": "جنس عربي مترجم: واحدة بتجرب تجربة بغير ا"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://arabxn.sex/video/214/%D8%AC%D9%86%D8%B3-%D8%B9%D8%B1%D8%A8%D9%8A-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D8%A8%D8%AA%D8%AC%D8%B1%D8%A8-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A8%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%85%D8%B9-%D8%A7%D8%A8%D9%86%D8%A9-%D8%B2%D9%88%D8%AC%D8%AA%D9%87%D8%A7-%D8%B9%D8%B4%D8%A7%D9%86-%D8%AA%D8%A8%D8%B9%D8%AF-%D8%B9%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D9%86%D8%B3/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://arabxn.sex/video/214/%D8%AC%D9%86%D8%B3-%D8%B9%D8%B1%D8%A8%D9%8A-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D8%A8%D8%AA%D8%AC%D8%B1%D8%A8-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A8%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%85%D8%B9-%D8%A7%D8%A8%D9%86%D8%A9-%D8%B2%D9%88%D8%AC%D8%AA%D9%87%D8%A7-%D8%B9%D8%B4%D8%A7%D9%86-%D8%AA%D8%A8%D8%B9%D8%AF-%D8%B9%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D9%86%D8%B3/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1714,
+   "domain": "tamilsexzone.com",
+   "popNetworks": [
+    "tsyndicate.com"
+   ],
+   "ok": true,
+   "home": "https://www.tamilsexzone.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.tamilsexzone.com/step-sister-cowgirl-sex/",
+      "href": "https://www.tamilsexzone.com/step-sister-cowgirl-sex/",
+      "area": 35329,
+      "covered": false,
+      "text": "13:18\nStep-sister cowgirl position sex i"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://faphouse4k.com/tour?keywords=Adult&referrer=https%3A%2F%2Fwww.tamilsexzone.com%2F&s1=dcdkhkibaons739q2ohg&utm_campaign=dXY&utm_term=pndr&utm_medium=fapcash&utm_source=tamilsexzone",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.tamilsexzone.com/step-sister-cowgirl-sex/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.tamilsexzone.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.tamilsexzone.com/step-sister-cowgirl-sex/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/dd2192a5f5c74668856c8567f5809f67?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=2025%20fresh%20Tamil%20sex%20videos%2Cxxx%20blue%20films%20and%20homemade%20sex%20clips%20on%20tamilsexzone.%20We%20bring%20you%20the%20top%20quality%20south%20Indian%20porn%20daily.%2CTamil%20Sex%20Videos%20%7C%20Daily%20South%20Indian%20videos%20%26%20HD%20XXX%20Clips",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.tamilsexzone.com/vellore-kozhunthan-licks-pussy/",
+      "href": "https://www.tamilsexzone.com/vellore-kozhunthan-licks-pussy/",
+      "area": 35329,
+      "covered": false,
+      "text": "HD\n02:26\nVellore kozhunthan licking scan"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://faphouse2.com/?keywords=&referrer=https%3A%2F%2Fwww.tamilsexzone.com%2F&s1=dcdkhpibaons739q63i0&utm_campaign=dXY&utm_term=pndr&utm_medium=fapcash&utm_source=tamilsexzone",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.tamilsexzone.com/vellore-kozhunthan-licks-pussy/?asgtbndr=1",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.tamilsexzone.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.tamilsexzone.com/vellore-kozhunthan-licks-pussy/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/dd2192a5f5c74668856c8567f5809f67?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=2025%20fresh%20Tamil%20sex%20videos%2Cxxx%20blue%20films%20and%20homemade%20sex%20clips%20on%20tamilsexzone.%20We%20bring%20you%20the%20top%20quality%20south%20Indian%20porn%20daily.%2CTamil%20Sex%20Videos%20%7C%20Daily%20South%20Indian%20videos%20%26%20HD%20XXX%20Clips",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.tamilsexzone.com/village-girls-wet-pussy-sex/",
+      "href": "https://www.tamilsexzone.com/village-girls-wet-pussy-sex/",
+      "area": 35329,
+      "covered": false,
+      "text": "HD\n05:29\nVillage girl’s wet pussy filled"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/Jara_210?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GC_11&campaignType=smartpop&modelId=285976068&modelName=Jara_210&p1=5219311&referrer=https%3A%2F%2Fwww.tamilsexzone.com%2F&smartpopBucketId=93&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.tamilsexzone.com/village-girls-wet-pussy-sex/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.tamilsexzone.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.tamilsexzone.com/village-girls-wet-pussy-sex/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/dd2192a5f5c74668856c8567f5809f67?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=2025%20fresh%20Tamil%20sex%20videos%2Cxxx%20blue%20films%20and%20homemade%20sex%20clips%20on%20tamilsexzone.%20We%20bring%20you%20the%20top%20quality%20south%20Indian%20porn%20daily.%2CTamil%20Sex%20Videos%20%7C%20Daily%20South%20Indian%20videos%20%26%20HD%20XXX%20Clips",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1746,
+   "domain": "bhojpurisex.site",
+   "popNetworks": [
+    "tsyndicate.com"
+   ],
+   "ok": true,
+   "home": "https://www.bhojpurisex.site/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.bhojpurisex.site/beautiful-college-girl-aapan-bf-ke-lund-chusat-baari/",
+      "href": "https://www.bhojpurisex.site/beautiful-college-girl-aapan-bf-ke-lund-chusat-baari/",
+      "area": 27123.25927734375,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/Jara_210?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_131&campaignType=smartpop&modelId=285976068&modelName=Jara_210&p1=5219320&referrer=https%3A%2F%2Fwww.bhojpurisex.site%2F&smartpopBucketId=27&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.bhojpurisex.site/beautiful-college-girl-aapan-bf-ke-lund-chusat-baari/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bhojpurisex.site/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.bhojpurisex.site/beautiful-college-girl-aapan-bf-ke-lund-chusat-baari/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/076e5aec5d95415b8eaf1f4652409d7e?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=Hot%20bhojpuri%20chudai%20ke%20sex%20videos%20dekhe.%20Bihar%20ki%20sexy%20ladkiyon%2Cbhabhiyo%20aur%20aunties%20ki%20ghapa%20ghap%20chudai%20ki%20sexy%20xxx%20bf%20videos.%2CBhojpuri%20sex%20videos%20-%20%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%AD%E0%A5%8B%E0%A4%9C%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%80%20%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.bhojpurisex.site/badi-gaand-wali-biwi-ke-doggy-style-chudai/",
+      "href": "https://www.bhojpurisex.site/badi-gaand-wali-biwi-ke-doggy-style-chudai/",
+      "area": 27123.25927734375,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/Jara_210?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GD_56&campaignType=smartpop&modelId=285976068&modelName=Jara_210&p1=5219320&referrer=https%3A%2F%2Fwww.bhojpurisex.site%2F&smartpopBucketId=37&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.bhojpurisex.site/badi-gaand-wali-biwi-ke-doggy-style-chudai/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bhojpurisex.site/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.bhojpurisex.site/badi-gaand-wali-biwi-ke-doggy-style-chudai/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/076e5aec5d95415b8eaf1f4652409d7e?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=Hot%20bhojpuri%20chudai%20ke%20sex%20videos%20dekhe.%20Bihar%20ki%20sexy%20ladkiyon%2Cbhabhiyo%20aur%20aunties%20ki%20ghapa%20ghap%20chudai%20ki%20sexy%20xxx%20bf%20videos.%2CBhojpuri%20sex%20videos%20-%20%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%AD%E0%A5%8B%E0%A4%9C%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%80%20%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.bhojpurisex.site/bade-lund-se-chodwa-leli-pyasi-bhabhi/",
+      "href": "https://www.bhojpurisex.site/bade-lund-se-chodwa-leli-pyasi-bhabhi/",
+      "area": 27123.25927734375,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/Jara_210?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_159&campaignType=smartpop&modelId=285976068&modelName=Jara_210&p1=5219320&referrer=https%3A%2F%2Fwww.bhojpurisex.site%2F&smartpopBucketId=84&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.bhojpurisex.site/bade-lund-se-chodwa-leli-pyasi-bhabhi/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bhojpurisex.site/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.bhojpurisex.site/bade-lund-se-chodwa-leli-pyasi-bhabhi/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/076e5aec5d95415b8eaf1f4652409d7e?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=Hot%20bhojpuri%20chudai%20ke%20sex%20videos%20dekhe.%20Bihar%20ki%20sexy%20ladkiyon%2Cbhabhiyo%20aur%20aunties%20ki%20ghapa%20ghap%20chudai%20ki%20sexy%20xxx%20bf%20videos.%2CBhojpuri%20sex%20videos%20-%20%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%AD%E0%A5%8B%E0%A4%9C%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%80%20%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1757,
+   "domain": "sexvid1.com",
+   "popNetworks": [
+    "magsrv.com",
+    "exoclick.com"
+   ],
+   "ok": true,
+   "home": "https://www.sexvid1.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.sexvid1.com/hot-video-with-the-busty-arabian-porn-slut-mia-khalifa.html",
+      "href": "https://www.sexvid1.com/hot-video-with-the-busty-arabian-porn-slut-mia-khalifa.html",
+      "area": 58834.5556640625,
+      "covered": false,
+      "text": "Hot video with the busty Arabian porn sl"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.sexvid1.com/hot-video-with-the-busty-arabian-porn-slut-mia-khalifa.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.sexvid1.com/hot-video-with-the-busty-arabian-porn-slut-mia-khalifa.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.sexvid1.com/prada-xxx-giving-nice-head-and-getting-harshly-smacked.html",
+      "href": "https://www.sexvid1.com/prada-xxx-giving-nice-head-and-getting-harshly-smacked.html",
+      "area": 58834.5556640625,
+      "covered": false,
+      "text": "Prada XXX giving nice head and getting h"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.sexvid1.com/prada-xxx-giving-nice-head-and-getting-harshly-smacked.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.sexvid1.com/prada-xxx-giving-nice-head-and-getting-harshly-smacked.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.sexvid1.com/kelsey-jones-having-intense-hardcore-with-some-very-gifted-hunk.html",
+      "href": "https://www.sexvid1.com/kelsey-jones-having-intense-hardcore-with-some-very-gifted-hunk.html",
+      "area": 58834.5556640625,
+      "covered": false,
+      "text": "Kelsey Jones having intense hardcore wit"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.sexvid1.com/kelsey-jones-having-intense-hardcore-with-some-very-gifted-hunk.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.sexvid1.com/kelsey-jones-having-intense-hardcore-with-some-very-gifted-hunk.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1814,
+   "domain": "p4455.com",
+   "popNetworks": [
+    "magsrv.com",
+    "pemsrv.com",
+    "exdynsrv.com",
+    "exosrv.com",
+    "exoclick.com",
+    "opoxv.com"
+   ],
+   "ok": true,
+   "home": "https://p4455.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://p4455.com/old-man-getting-massage-and-fucking-young-parlour-girl/",
+      "href": "https://p4455.com/old-man-getting-massage-and-fucking-young-parlour-girl/",
+      "area": 34317.5625,
+      "covered": false,
+      "text": "360p"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://crt.livesex.com/pu/play?ms_rnd=1796950542.16248&site=livesex&pstool=300_943&psid=ul_exorondtt2&utm_source=exo&category=girl&utm_medium=partner&origin=p4455.com&mr=0",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://p4455.com/old-man-getting-massage-and-fucking-young-parlour-girl/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://p4455.com/old-man-getting-massage-and-fucking-young-parlour-girl/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://p4455.com/old-man-getting-massage-and-fucking-young-parlour-girl/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 1
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5788532&type=8&p=https%3A%2F%2Fp4455.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=908320460&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       2.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://p4455.com/18-ke-hote-hi-school-kids-ne-oyo-jana-chalu-kar-diya-1st-chudai-recorded-for-memory/",
+      "href": "https://p4455.com/18-ke-hote-hi-school-kids-ne-oyo-jana-chalu-kar-diya-1st-chudai-recorded-for-memory/",
+      "area": 34317.5625,
+      "covered": false,
+      "text": "848p"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://spinreward.click/ms-my/?conversions_tracking=otdNPNHNPNHVZHNNO79ZXVWW21UTumpmnnmsnndRLXPTK511jqZnTupldK6d1tjprJnTWUUS01umsoqmrmdK6Z0rpXSuldM6V0rpnWxW22aa25110VW2S7azcU03Tb507aT111XOm341q242mlszqq4rq1zszosp0pqol00ndK4VNNVUeof3OdNK6V0rpXSuldK6V0rprLq7qpaq53OdK6V0rpXSuldK6V0rpXTOldK4sYt_ykRHqH9znO_XtuXueMG5nUuldFM6V2d1M9UtnFE_E.tF01s1FdltNO.dMu1VVNukut01VUtOtOest1M2um2.ts02dEs.c7g.wA--&zone_id=5788532",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://p4455.com/18-ke-hote-hi-school-kids-ne-oyo-jana-chalu-kar-diya-1st-chudai-recorded-for-memory/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://p4455.com/18-ke-hote-hi-school-kids-ne-oyo-jana-chalu-kar-diya-1st-chudai-recorded-for-memory/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://p4455.com/18-ke-hote-hi-school-kids-ne-oyo-jana-chalu-kar-diya-1st-chudai-recorded-for-memory/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 1
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5788532&type=8&p=https%3A%2F%2Fp4455.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=92964392&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://p4455.com/hot-milf-big-ass-huge-boobs-arab-stepmom-shower-sex-in-bathroom/",
+      "href": "https://p4455.com/hot-milf-big-ass-huge-boobs-arab-stepmom-shower-sex-in-bathroom/",
+      "area": 34317.5625,
+      "covered": false,
+      "text": "1920p"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://crt.livesex.com/pu/play?ms_rnd=1796950585.2564&site=livesex&pstool=300_943&psid=ul_exorondtt2&utm_source=exo&category=girl&utm_medium=partner&origin=p4455.com&mr=0",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://p4455.com/hot-milf-big-ass-huge-boobs-arab-stepmom-shower-sex-in-bathroom/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://p4455.com/hot-milf-big-ass-huge-boobs-arab-stepmom-shower-sex-in-bathroom/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://p4455.com/hot-milf-big-ass-huge-boobs-arab-stepmom-shower-sex-in-bathroom/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 1
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5788532&type=8&p=https%3A%2F%2Fp4455.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=717786975&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1820,
+   "domain": "kamareels2.com",
+   "popNetworks": [
+    "pemsrv.com"
+   ],
+   "ok": true,
+   "home": "https://kamareels2.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://kamareels2.com/video/9830/newly-married-bhabhi-ki-bathroom-mein-chudai/",
+      "href": "https://kamareels2.com/video/9830/newly-married-bhabhi-ki-bathroom-mein-chudai/",
+      "area": 50172.5,
+      "covered": false,
+      "text": "0:38\nNewly married bhabhi ki bathroom me"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/julia_joy?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_pfs100GB_12&campaignType=smartpop&dpm=20&modelId=80727713&modelName=julia_joy&p1=5219316&referrer=https%3A%2F%2Fkamareels2.com%2F&smartpopBucketId=85&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://kamareels2.com/video/9830/newly-married-bhabhi-ki-bathroom-mein-chudai/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://kamareels2.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://kamareels2.com/video/9830/newly-married-bhabhi-ki-bathroom-mein-chudai/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/1313dd327a9d41108fca0d15d1ce7776",
+        "initiator": "https://a.videobaba.xyz/plugins/poptab-prod.v3.js"
+       }
+      ],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://kamareels2.com/video/9781/two-desi-sisters-ne-lesbian-sex-ka-maza-liya/",
+      "href": "https://kamareels2.com/video/9781/two-desi-sisters-ne-lesbian-sex-ka-maza-liya/",
+      "area": 50172.5,
+      "covered": false,
+      "text": "HD\n1:00\nTwo desi sisters ne lesbian sex "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/savita97567?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_pfs100GB_2&campaignType=smartpop&dpm=20&modelId=261386281&modelName=savita97567&p1=5219316&referrer=https%3A%2F%2Fkamareels2.com%2F&smartpopBucketId=96&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://kamareels2.com/video/9781/two-desi-sisters-ne-lesbian-sex-ka-maza-liya/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://kamareels2.com/video/9781/two-desi-sisters-ne-lesbian-sex-ka-maza-liya/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://kamareels2.com/video/9781/two-desi-sisters-ne-lesbian-sex-ka-maza-liya/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 1
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=6050310&type=8&p=https%3A%2F%2Fkamareels2.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=290796625&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       3.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://kamareels2.com/video/9392/beautiful-gf-aur-uski-best-friend-ke-sath-mein-sex/",
+      "href": "https://kamareels2.com/video/9392/beautiful-gf-aur-uski-best-friend-ke-sath-mein-sex/",
+      "area": 50172.5,
+      "covered": false,
+      "text": "HD\n0:57\nBeautiful gf aur uski best frien"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/SexyNaira_?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_pfs100GB_35&campaignType=smartpop&dpm=20&modelId=280326831&modelName=SexyNaira_&p1=5219316&referrer=https%3A%2F%2Fkamareels2.com%2F&smartpopBucketId=72&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://kamareels2.com/video/9392/beautiful-gf-aur-uski-best-friend-ke-sath-mein-sex/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://kamareels2.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://kamareels2.com/video/9392/beautiful-gf-aur-uski-best-friend-ke-sath-mein-sex/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/1313dd327a9d41108fca0d15d1ce7776?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=Indian%20xxx%20reals%20-%20Watch%20thousands%20of%20Indian%2CTamil%20sex%20reels%2Cdesi%20girls%20sex%20reals%20and%20bhabhi%20xxx%20videos.%20Create%20your%20own%20collection%20and%20share%20the%20hottest%20xxx%20reels%20with%20friends.%2CIndian%20sex%20reels%20-%203sex.com%20-%20Kama%20Reels",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1864,
+   "domain": "zbporn.tv",
+   "popNetworks": [
+    "magsrv.com",
+    "exoclick.com"
+   ],
+   "ok": true,
+   "home": "https://zbporn.tv/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://zbporn.tv/videos/606293/young-indian-couples-swap-partners-for-swinger-sex/",
+      "href": "https://zbporn.tv/videos/606293/young-indian-couples-swap-partners-for-swinger-sex/",
+      "area": 7424,
+      "covered": false,
+      "text": "Young Indian couples swap partners for s"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://zbporn.tv/videos/606293/young-indian-couples-swap-partners-for-swinger-sex/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://zbporn.tv/videos/606293/young-indian-couples-swap-partners-for-swinger-sex/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://zbporn.tv/videos/666370/brunette-with-a-cute-face-is-going-to-suck-his-hairy-dick-too/",
+      "href": "https://zbporn.tv/videos/666370/brunette-with-a-cute-face-is-going-to-suck-his-hairy-dick-too/",
+      "area": 7424,
+      "covered": false,
+      "text": "Brunette with a cute face is going to su"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://zbporn.tv/videos/666370/brunette-with-a-cute-face-is-going-to-suck-his-hairy-dick-too/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://zbporn.tv/videos/666370/brunette-with-a-cute-face-is-going-to-suck-his-hairy-dick-too/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.5
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://zbporn.tv/videos/678425/busty-stepmom-gets-fucked-in-the-bedroom-it-s-intense/",
+      "href": "https://zbporn.tv/videos/678425/busty-stepmom-gets-fucked-in-the-bedroom-it-s-intense/",
+      "area": 7424,
+      "covered": false,
+      "text": "Busty stepmom gets fucked in the bedroom"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://zbporn.tv/videos/678425/busty-stepmom-gets-fucked-in-the-bedroom-it-s-intense/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://zbporn.tv/videos/678425/busty-stepmom-gets-fucked-in-the-bedroom-it-s-intense/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1884,
+   "domain": "freesexkahani.com",
+   "popNetworks": [
+    "tsyndicate.com"
+   ],
+   "ok": true,
+   "home": "https://www.freesexkahani.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.freesexkahani.com/group-sex-stories/nude-in-bathroom-mmf-sex-kahani/",
+      "href": "https://www.freesexkahani.com/group-sex-stories/nude-in-bathroom-mmf-sex-kahani/",
+      "area": 17887.5,
+      "covered": false,
+      "text": "मेरी वाइफ की दोहरी चुदाई मेरे सामने- 1"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/KARISHMA-STRIP?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GD_48&campaignType=smartpop&modelId=210187257&modelName=KARISHMA-STRIP&p1=5219327&referrer=https%3A%2F%2Fwww.freesexkahani.com%2F&smartpopBucketId=62&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.freesexkahani.com/group-sex-stories/nude-in-bathroom-mmf-sex-kahani/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.freesexkahani.com/group-sex-stories/nude-in-bathroom-mmf-sex-kahani/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.freesexkahani.com/family-sex-stories/maderchod-sex-kahani/",
+      "href": "https://www.freesexkahani.com/family-sex-stories/maderchod-sex-kahani/",
+      "area": 14285,
+      "covered": false,
+      "text": "मम्मी की चुदाई की कमी पूरी की"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/KARISHMA-STRIP?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_157&campaignType=smartpop&modelId=210187257&modelName=KARISHMA-STRIP&p1=5219327&referrer=https%3A%2F%2Fwww.freesexkahani.com%2F&smartpopBucketId=89&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.freesexkahani.com/family-sex-stories/maderchod-sex-kahani/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.freesexkahani.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.freesexkahani.com/family-sex-stories/maderchod-sex-kahani/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/24b0c18e08704a3aa98d788b66c30075?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=New%20best%20Hindi%20Sex%20Stories%20for%20free%2CIndian%20sexy%20stories%20daily%20of%20hot%20girls%2Cbhabhi%20and%20aunties.%20%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E0%A4%AA%E0%A4%B0%20%E0%A4%85%E0%A4%B8%E0%A4%B2%E0%A5%80%20%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BE%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%9C%E0%A4%BE%20%E0%A4%B2%E0%A5%87%E0%A4%82.%2CAntarvasna%20Hindi%20sex%20stories%20-%20Free%20Sex%20kahani",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.freesexkahani.com/videos/",
+      "href": "https://www.freesexkahani.com/videos/",
+      "area": 6798.75,
+      "covered": false,
+      "text": "XXX videos"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/KARISHMA-STRIP?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_99&campaignType=smartpop&modelId=210187257&modelName=KARISHMA-STRIP&p1=5219327&referrer=https%3A%2F%2Fwww.freesexkahani.com%2F&smartpopBucketId=48&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.freesexkahani.com/videos/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.freesexkahani.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.freesexkahani.com/videos/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/24b0c18e08704a3aa98d788b66c30075?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=New%20best%20Hindi%20Sex%20Stories%20for%20free%2CIndian%20sexy%20stories%20daily%20of%20hot%20girls%2Cbhabhi%20and%20aunties.%20%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E0%A4%AA%E0%A4%B0%20%E0%A4%85%E0%A4%B8%E0%A4%B2%E0%A5%80%20%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BE%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%9C%E0%A4%BE%20%E0%A4%B2%E0%A5%87%E0%A4%82.%2CAntarvasna%20Hindi%20sex%20stories%20-%20Free%20Sex%20kahani",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 5627,
+   "domain": "bfvideo.site",
+   "popNetworks": [
+    "tsyndicate.com"
+   ],
+   "ok": true,
+   "home": "https://www.bfvideo.site/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.bfvideo.site/girlfriend-ki-chut-se-kiya-khush/",
+      "href": "https://www.bfvideo.site/girlfriend-ki-chut-se-kiya-khush/",
+      "area": 27123.25927734375,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bfvideo.site/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bfvideo.site/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.bfvideo.site/girlfriend-ki-chut-se-kiya-khush/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/d51f9143845d419d9099612aa7cd94f6?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=Indian%20BF%20video%20site.%20Largest%20collection%20of%20Hindi%2CTamil%2CTelugu%2CGujarati%2CKannada%2CMarathi%2COdia%2CPunjabi%2CBhojpuri%20blue%20films.%2CBF%20Video%20-%20Indian%20XXX%20Blue%20films%20-",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.bfvideo.site/didi-ke-devar-ne-gand-faad-di/",
+      "href": "https://www.bfvideo.site/didi-ke-devar-ne-gand-faad-di/",
+      "area": 27123.25927734375,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/kavyadesi?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_78&campaignType=smartpop&modelId=292571462&modelName=kavyadesi&p1=5219341&referrer=https%3A%2F%2Fwww.bfvideo.site%2F&smartpopBucketId=1&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.bfvideo.site/didi-ke-devar-ne-gand-faad-di/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bfvideo.site/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.bfvideo.site/didi-ke-devar-ne-gand-faad-di/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/d51f9143845d419d9099612aa7cd94f6?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=Indian%20BF%20video%20site.%20Largest%20collection%20of%20Hindi%2CTamil%2CTelugu%2CGujarati%2CKannada%2CMarathi%2COdia%2CPunjabi%2CBhojpuri%20blue%20films.%2CBF%20Video%20-%20Indian%20XXX%20Blue%20films%20-",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.bfvideo.site/devrani-jethani-ke-sath-threesome/",
+      "href": "https://www.bfvideo.site/devrani-jethani-ke-sath-threesome/",
+      "area": 27123.25927734375,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/KARISHMA-STRIP?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GD_7&campaignType=smartpop&modelId=210187257&modelName=KARISHMA-STRIP&p1=5219341&referrer=https%3A%2F%2Fwww.bfvideo.site%2F&smartpopBucketId=55&sound=off&sourceId=1679768",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://www.bfvideo.site/devrani-jethani-ke-sath-threesome/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bfvideo.site/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.bfvideo.site/devrani-jethani-ke-sath-threesome/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://tsyndicate.com/api/v1/direct/d51f9143845d419d9099612aa7cd94f6?param3=p.js&xu=c06e6405e8ee4073&w=1280&h=800&tz=-480&categories=Indian%20BF%20video%20site.%20Largest%20collection%20of%20Hindi%2CTamil%2CTelugu%2CGujarati%2CKannada%2CMarathi%2COdia%2CPunjabi%2CBhojpuri%20blue%20films.%2CBF%20Video%20-%20Indian%20XXX%20Blue%20films%20-",
+        "initiator": "https://cdn.tsyndicate.com/sdk/v1/engine.js"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 5641,
+   "domain": "xgroovy.com",
+   "popNetworks": [
+    "tsyndicate.com"
+   ],
+   "ok": true,
+   "home": "https://xgroovy.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xgroovy.com/videos/255525/while-stepfather-is-reading-the-newspaper-a-japanese-teen-rides-a-cock-of-her-step-uncle/",
+      "href": "https://xgroovy.com/videos/255525/while-stepfather-is-reading-the-newspaper-a-japanese-teen-rides-a-cock-of-her-step-uncle/",
+      "area": 64639.640625,
+      "covered": false,
+      "text": "1080p\nWhile stepfather is reading the ne"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/freshasian1?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_pfs100GB_79&campaignType=smartpop&dpm=20&modelId=292767855&modelName=freshasian1&noc=1&p1=8079638&referrer=https%3A%2F%2Fxgroovy.com%2F&smartpopBucketId=29&sound=off&sourceId=8079638_5836710_MYS",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://xgroovy.com/videos/255525/while-stepfather-is-reading-the-newspaper-a-japanese-teen-rides-a-cock-of-her-step-uncle/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xgroovy.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://xgroovy.com/videos/255525/while-stepfather-is-reading-the-newspaper-a-japanese-teen-rides-a-cock-of-her-step-uncle/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://rtb-6.xgroovy.com/bid?spot_id[]=104&d=xgroovy.com&page=https%3A%2F%2Fxgroovy.com%2F&ref=&tags=straight%2C",
+        "initiator": "https://static.xgroovy.com/adm/pjs.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xgroovy.com/videos/792868/chinese-girl-generated-by-ai-happily-accepts-long-cocks/",
+      "href": "https://xgroovy.com/videos/792868/chinese-girl-generated-by-ai-happily-accepts-long-cocks/",
+      "area": 64639.640625,
+      "covered": false,
+      "text": "1080p\nChinese girl generated by AI happi"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/anan_2121?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_105&campaignType=smartpop&modelId=248371422&modelName=anan_2121&noc=1&p1=8079638&referrer=https%3A%2F%2Fxgroovy.com%2F&smartpopBucketId=12&sound=off&sourceId=8079638_5836710_MYS",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://xgroovy.com/videos/792868/chinese-girl-generated-by-ai-happily-accepts-long-cocks/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xgroovy.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://xgroovy.com/videos/792868/chinese-girl-generated-by-ai-happily-accepts-long-cocks/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://rtb-6.xgroovy.com/bid?spot_id[]=104&d=xgroovy.com&page=https%3A%2F%2Fxgroovy.com%2F&ref=&tags=straight%2C",
+        "initiator": "https://static.xgroovy.com/adm/pjs.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xgroovy.com/videos/640397/i-fucked-my-titty-asian-slut-into-her-lovely-pussy-and-cummed-into-her-mouth/",
+      "href": "https://xgroovy.com/videos/640397/i-fucked-my-titty-asian-slut-into-her-lovely-pussy-and-cummed-into-her-mouth/",
+      "area": 64639.640625,
+      "covered": false,
+      "text": "60 fps 1080p\nI fucked my titty Asian slu"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://stripchat.com/kawaii_mia?abTest=gototheroom_adsrankChpD20261112&abTestVariant=gototheroom_adsrankChpD20261112_ar1GE_114&campaignType=smartpop&modelId=89857943&modelName=kawaii_mia&noc=1&p1=8079638&referrer=https%3A%2F%2Fxgroovy.com%2F&smartpopBucketId=80&sound=off&sourceId=8079638_5836710_MYS",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://xgroovy.com/videos/640397/i-fucked-my-titty-asian-slut-into-her-lovely-pussy-and-cummed-into-her-mouth/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xgroovy.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://xgroovy.com/videos/640397/i-fucked-my-titty-asian-slut-into-her-lovely-pussy-and-cummed-into-her-mouth/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - tab-under blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "tabunder",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "tab_under": 1
+        },
+        "target": "https://rtb-6.xgroovy.com/bid?spot_id[]=104&d=xgroovy.com&page=https%3A%2F%2Fxgroovy.com%2F&ref=&tags=straight%2C",
+        "initiator": "https://static.xgroovy.com/adm/pjs.js"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  }
+ ],
+ "unusable": [
+  {
+   "rank": 964,
+   "domain": "xhamster46.desi",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhamster46.desi/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhamster46.desi/videos/men-enzo-muller-gets-double-pleasured-as-he-fucks-nicki-hunters-pussy-while-getting-his-ass-pounded-by-chuck-hunter-xhhZrU9",
+      "href": "https://xhamster46.desi/videos/men-enzo-muller-gets-double-pleasured-as-he-fucks-nicki-hunters-pussy-while-getting-his-ass-pounded-by-chuck-hunter-xhhZrU9",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "10:05"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster46.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster46.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhamster46.desi/videos/i-want-my-pussy-filled-with-cum-every-day-so-use-my-body-when-were-alone-at-home-xhvZlEl",
+      "href": "https://xhamster46.desi/videos/i-want-my-pussy-filled-with-cum-every-day-so-use-my-body-when-were-alone-at-home-xhvZlEl",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "07:13"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster46.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster46.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhamster46.desi/videos/my-girlfriends-stepmom-came-home-earlier-than-expected-xhtLSE8",
+      "href": "https://xhamster46.desi/videos/my-girlfriends-stepmom-came-home-earlier-than-expected-xhtLSE8",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "01:32"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster46.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster46.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1182,
+   "domain": "xhaccess.com",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhaccess.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhaccess.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b42317a5b42.1813078201c&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A2%7D%2C%222707%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22g%22%2C%22version%22%3A2%7D%7D",
+      "href": "https://xhaccess.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b42317a5b42.1813078201c&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A2%7D%2C%222707%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22g%22%2C%22version%22%3A2%7D%7D",
+      "area": 50600,
+      "covered": true,
+      "text": "SEX VIDEO CHAT\n🫦 Start FREE. Get 40% OF"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhaccess.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhaccess.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhaccess.com/videos/bunny-freedom-lets-stepdaddy-with-a-big-black-cock-fuck-her-tight-pussy-xhE2WGP",
+      "href": "https://xhaccess.com/videos/bunny-freedom-lets-stepdaddy-with-a-big-black-cock-fuck-her-tight-pussy-xhE2WGP",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "19:29"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhaccess.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhaccess.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhaccess.com/videos/two-of-a-kind-xhpirKyf",
+      "href": "https://xhaccess.com/videos/two-of-a-kind-xhpirKyf",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "07:28"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhaccess.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhaccess.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1316,
+   "domain": "xhamster19.com",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhamster19.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhamster19.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b42684d6ed1.456518992fa&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A2%7D%2C%222707%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22i%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22g%22%2C%22version%22%3A2%7D%7D",
+      "href": "https://xhamster19.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b42684d6ed1.456518992fa&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A2%7D%2C%222707%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22i%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22g%22%2C%22version%22%3A2%7D%7D",
+      "area": 50600,
+      "covered": true,
+      "text": "SEX VIDEO CHAT\n🫦 Start FREE. Get 40% OF"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster19.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster19.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhamster19.com/videos/my-delicious-morning-anal-xhoLM2b",
+      "href": "https://xhamster19.com/videos/my-delicious-morning-anal-xhoLM2b",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "05:33"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster19.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster19.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhamster19.com/videos/coco-lovelock-stepmom-kenzie-taylor-get-face-fucked-by-porn-star-stepdad-xhI9JRT",
+      "href": "https://xhamster19.com/videos/coco-lovelock-stepmom-kenzie-taylor-get-face-fucked-by-porn-star-stepdad-xhI9JRT",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "47:27"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster19.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster19.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1324,
+   "domain": "xhspot.com",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhspot.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhspot.com/videos/vip4k-he-gave-her-money-and-fucked-her-in-front-of-her-boyfriend-xhf3rC3",
+      "href": "https://xhspot.com/videos/vip4k-he-gave-her-money-and-fucked-her-in-front-of-her-boyfriend-xhf3rC3",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "15:24"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhspot.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhspot.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhspot.com/videos/spunky-blonde-xh5QmSx",
+      "href": "https://xhspot.com/videos/spunky-blonde-xh5QmSx",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "05:12"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhspot.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhspot.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhspot.com/videos/real-couple-having-tender-sex-in-the-morning-creampie-xhs6nHx",
+      "href": "https://xhspot.com/videos/real-couple-having-tender-sex-in-the-morning-creampie-xhs6nHx",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "20:53"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhspot.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhspot.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1330,
+   "domain": "xhamster1.desi",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhamster1.desi/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhamster1.desi/videos/hijab-motorcycle-taxi-driver-online-hijab-woman-in-anal-sex-and-in-pass-fucking-pussy-xhVpqUq",
+      "href": "https://xhamster1.desi/videos/hijab-motorcycle-taxi-driver-online-hijab-woman-in-anal-sex-and-in-pass-fucking-pussy-xhVpqUq",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "23:20"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster1.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster1.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhamster1.desi/videos/gvg-186-shes-been-blacked-ryo-arimori-english-subtitles-by-erojapanese-xhKoLcS",
+      "href": "https://xhamster1.desi/videos/gvg-186-shes-been-blacked-ryo-arimori-english-subtitles-by-erojapanese-xhKoLcS",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "02:10:27"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster1.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster1.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhamster1.desi/videos/please-dont-cum-inside-im-only-20-years-old-vol3-xhlSX7B",
+      "href": "https://xhamster1.desi/videos/please-dont-cum-inside-im-only-20-years-old-vol3-xhlSX7B",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "13:06"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster1.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhamster1.desi/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1350,
+   "domain": "xhsocial.com",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhsocial.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhsocial.com/videos/nerd-guy-has-no-idea-his-gym-crush-wants-to-fuck-him-watch-how-it-ends-ai-xhEx0V9",
+      "href": "https://xhsocial.com/videos/nerd-guy-has-no-idea-his-gym-crush-wants-to-fuck-him-watch-how-it-ends-ai-xhEx0V9",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "12:13"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhsocial.com/videos/fuck-my-best-friend-after-party-last-night-xhoBxKN",
+      "href": "https://xhsocial.com/videos/fuck-my-best-friend-after-party-last-night-xhoBxKN",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "29:35"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhsocial.com/videos/adult-lactation-and-sex-xhiyUdo",
+      "href": "https://xhsocial.com/videos/adult-lactation-and-sex-xhiyUdo",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "07:12"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1419,
+   "domain": "f95zone.to",
+   "popNetworks": [
+    "adglare.net"
+   ],
+   "ok": true,
+   "home": "https://f95zone.to/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://f95zone.to/sam/latest_alpha/",
+      "href": "https://f95zone.to/sam/latest_alpha/",
+      "area": 8702,
+      "covered": false,
+      "text": "Latest Updates"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://f95zone.to/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://f95zone.to/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://f95zone.to/link-forums/AIPrnmenulink.139",
+      "href": "https://f95zone.to/link-forums/AIPrnmenulink.139",
+      "area": 8702,
+      "covered": false,
+      "text": "AI Porn"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://f95zone.to/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://f95zone.to/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://f95zone.to/link-forums/aijerkofftablink.140",
+      "href": "https://f95zone.to/link-forums/aijerkofftablink.140",
+      "area": 8702,
+      "covered": false,
+      "text": "AI Jerk Off"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://f95zone.to/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://f95zone.to/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1595,
+   "domain": "xhopen.com",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhopen.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhopen.com/videos/part-2-they-will-all-fuck-because-it-is-the-desire-and-the-need-for-good-sex-that-each-one-has-so-said-the-fortune-teller-xhTrroO",
+      "href": "https://xhopen.com/videos/part-2-they-will-all-fuck-because-it-is-the-desire-and-the-need-for-good-sex-that-each-one-has-so-said-the-fortune-teller-xhTrroO",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "20:01"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhopen.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhopen.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhopen.com/videos/gta-6-parody-valeria-fucks-all-over-the-map-can-you-count-them-all-ai-xhjQX6l",
+      "href": "https://xhopen.com/videos/gta-6-parody-valeria-fucks-all-over-the-map-can-you-count-them-all-ai-xhjQX6l",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "12:22"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhopen.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhopen.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhopen.com/videos/morning-service-diary-rough-start-routine-tight-asahina-creampie-finish-black-milk-xhZkpJd",
+      "href": "https://xhopen.com/videos/morning-service-diary-rough-start-routine-tight-asahina-creampie-finish-black-milk-xhZkpJd",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "01:42"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhopen.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhopen.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1679,
+   "domain": "xhname.com",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhname.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhname.com/videos/i-fuck-my-bitchy-stepsister-while-my-stepmother-rests-angel-owenx-celeste-alba-y-alicia-milf-xhGA7PA",
+      "href": "https://xhname.com/videos/i-fuck-my-bitchy-stepsister-while-my-stepmother-rests-angel-owenx-celeste-alba-y-alicia-milf-xhGA7PA",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "12:23"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhname.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhname.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhname.com/videos/melayu-milf-badan-sedap-sex-xh3pSc1",
+      "href": "https://xhname.com/videos/melayu-milf-badan-sedap-sex-xh3pSc1",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "06:15"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhname.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhname.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhname.com/videos/pickup-club-naughty-vixi-rafi-chooses-long-dick-xhCxbA4",
+      "href": "https://xhname.com/videos/pickup-club-naughty-vixi-rafi-chooses-long-dick-xhCxbA4",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "15:05"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhname.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhname.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1744,
+   "domain": "antarvasna3.com",
+   "popNetworks": [
+    "tsyndicate.com"
+   ],
+   "ok": true,
+   "home": "https://www.antarvasna3.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/videos/",
+      "href": "https://www.antarvasna3.com/videos/",
+      "area": 5802.5,
+      "covered": true,
+      "text": "Hindi XXX Videos"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.antarvasna3.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.antarvasna3.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/tag/best-popular-stories/",
+      "href": "https://www.antarvasna3.com/tag/best-popular-stories/",
+      "area": 4251.875,
+      "covered": true,
+      "text": "बेस्ट कहानियाँ"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.antarvasna3.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.antarvasna3.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/archives/",
+      "href": "https://www.antarvasna3.com/archives/",
+      "area": 3903.125,
+      "covered": true,
+      "text": "कहानी संग्रह"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.antarvasna3.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.antarvasna3.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1800,
+   "domain": "xhfuck.com",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhfuck.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhfuck.com/videos/he-came-back-home-earlier-and-fucked-me-but-he-had-no-idea-i-cheated-on-him-only-5-min-before-xhlmLox",
+      "href": "https://xhfuck.com/videos/he-came-back-home-earlier-and-fucked-me-but-he-had-no-idea-i-cheated-on-him-only-5-min-before-xhlmLox",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "20:24"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfuck.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfuck.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhfuck.com/videos/pink-pussy-licking-msbreewc-xhJNFtD",
+      "href": "https://xhfuck.com/videos/pink-pussy-licking-msbreewc-xhJNFtD",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "03:55"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfuck.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfuck.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhfuck.com/videos/if-you-dont-have-a-husband-the-heat-of-your-has-increased-xhc0ZY1",
+      "href": "https://xhfuck.com/videos/if-you-dont-have-a-husband-the-heat-of-your-has-increased-xhc0ZY1",
+      "area": 33215.0625,
+      "covered": true,
+      "text": "05:08"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfuck.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfuck.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1831,
+   "domain": "xhfanclub.com",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhfanclub.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhfanclub.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b4a8e89a8d6.98211144516&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%222707%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22e%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22g%22%2C%22version%22%3A2%7D%7D",
+      "href": "https://xhfanclub.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b4a8e89a8d6.98211144516&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%222707%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22e%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22g%22%2C%22version%22%3A2%7D%7D",
+      "area": 50600,
+      "covered": true,
+      "text": "SEX VIDEO CHAT\n🫦 Start FREE. Get 40% OF"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfanclub.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfanclub.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhfanclub.com/videos/he-thrust-me-from-behind-making-it-hard-to-stand-xh0TH5i",
+      "href": "https://xhfanclub.com/videos/he-thrust-me-from-behind-making-it-hard-to-stand-xh0TH5i",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "11:18"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfanclub.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xhfanclub.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhfanclub.com/videos/barely-fit-his-monster-cock-stretched-my-asian-pussy-full-version-4k-hd-tim-team-xhWDLR1",
+      "href": "https://xhfanclub.com/videos/barely-fit-his-monster-cock-stretched-my-asian-pussy-full-version-4k-hd-tim-team-xhWDLR1",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "18:59"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfanclub.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhfanclub.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1969,
+   "domain": "mobilexh.live",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhsocial.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhsocial.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b4b77a1e5f6.38599661e57&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%222051%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%222707%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22d%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22i%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22d%22%2C%22version%22%3A2%7D%7D",
+      "href": "https://xhsocial.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b4b77a1e5f6.38599661e57&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%222051%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%222707%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22d%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22i%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22d%22%2C%22version%22%3A2%7D%7D",
+      "area": 50600,
+      "covered": true,
+      "text": "SEX VIDEO CHAT\n🫦 Start FREE. Get 40% OF"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhsocial.com/videos/eps-6-the-malaysian-flight-attendant-allowed-me-to-masturbate-after-work-the-hijab-battle-is-fierce-xhu2xTh",
+      "href": "https://xhsocial.com/videos/eps-6-the-malaysian-flight-attendant-allowed-me-to-masturbate-after-work-the-hijab-battle-is-fierce-xhu2xTh",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "17:42"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhsocial.com/videos/amiga-rica-14405735",
+      "href": "https://xhsocial.com/videos/amiga-rica-14405735",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "14:39"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 1973,
+   "domain": "xhco.live",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhsocial.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhsocial.com/videos/bunny-freedom-lets-stepdaddy-with-a-big-black-cock-fuck-her-tight-pussy-xhE2WGP",
+      "href": "https://xhsocial.com/videos/bunny-freedom-lets-stepdaddy-with-a-big-black-cock-fuck-her-tight-pussy-xhE2WGP",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "19:29"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhsocial.com/videos/publicagent-lost-tourist-redhead-brit-fucked-pov-in-hotel-xhtrE70",
+      "href": "https://xhsocial.com/videos/publicagent-lost-tourist-redhead-brit-fucked-pov-in-hotel-xhtrE70",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "11:48"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhsocial.com/videos/mommys-girl-milf-lexi-luna-raw-strap-on-fucks-stepdaughter-bella-nova-when-social-worker-knocks-xhCOB7Ut",
+      "href": "https://xhsocial.com/videos/mommys-girl-milf-lexi-luna-raw-strap-on-fucks-stepdaughter-bella-nova-when-social-worker-knocks-xhCOB7Ut",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "16:11"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xhsocial.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 5303,
+   "domain": "xhwide.com",
+   "popNetworks": [
+    "trafficstars.com"
+   ],
+   "ok": true,
+   "home": "https://xhwide.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://xhwide.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b4bfecb27a9.74750449ad8&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%222707%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22d%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%7D",
+      "href": "https://xhwide.com/ff/out?path=&utm_source=xhamster&utm_medium=headline&utm_content=mainPage&utm_campaign=guest&utm_term=5345&orientation=straight&xhStatsUid=6b1b4bfecb27a9.74750449ad8&xhExp=%7B%22117%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A3%7D%2C%22174%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%222707%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%223002%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A28%7D%2C%223010%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A16%7D%2C%223011%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A7%7D%2C%223013%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A5%7D%2C%223015%22%3A%7B%22group%22%3A%22d%22%2C%22version%22%3A13%7D%2C%225018%22%3A%7B%22group%22%3A%22b%22%2C%22version%22%3A13%7D%2C%226911%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%226913%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A2%7D%2C%226914%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A1%7D%2C%228016%22%3A%7B%22group%22%3A%22a%22%2C%22version%22%3A5%7D%2C%228031%22%3A%7B%22group%22%3A%22c%22%2C%22version%22%3A2%7D%7D",
+      "area": 50600,
+      "covered": true,
+      "text": "SEX VIDEO CHAT\n🫦 Start FREE. Get 40% OF"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhwide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhwide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhwide.com/videos/cute-cute-teen-wants-to-harden-your-penis-hijab-malaysia-sex-xh8bvWA",
+      "href": "https://xhwide.com/videos/cute-cute-teen-wants-to-harden-your-penis-hijab-malaysia-sex-xh8bvWA",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "11:12"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhwide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhwide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://xhwide.com/videos/wild-home-sex-with-pegging-orgasm-xhkZsF9",
+      "href": "https://xhwide.com/videos/wild-home-sex-with-pegging-orgasm-xhkZsF9",
+      "area": 32874.22265625,
+      "covered": true,
+      "text": "06:05"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://xhwide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://xhwide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -116,8 +116,9 @@ async function main() {
   const ua = `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${browser.version()} Safari/537.36`;
   // --resume: keep the sites already in OUT and continue after them
   const sites = 'resume' in args && fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).sites : [];
-  const done = new Set(sites.map((x) => x.domain));
-  const write = () => fs.writeFileSync(OUT, JSON.stringify({ tranco_list: '382KL', version: 'v3', chrome: browser.version(), date: new Date().toISOString(), selection: fs.readFileSync(LIST, 'utf8').split('\n')[0], k: K, sites }, null, 1));
+  const unusable = 'resume' in args && fs.existsSync(OUT) ? (JSON.parse(fs.readFileSync(OUT, 'utf8')).unusable || []) : [];
+  const done = new Set([...sites, ...unusable].map((x) => x.domain));
+  const write = () => fs.writeFileSync(OUT, JSON.stringify({ tranco_list: '382KL', version: 'v3', chrome: browser.version(), date: new Date().toISOString(), selection: fs.readFileSync(LIST, 'utf8').split('\n')[0], k: K, group: args.group || null, sites, unusable }, null, 1));
   // retry: antivirus scanning can lock the file for a moment (EBUSY / UNKNOWN on Windows)
   const save = () => { for (let i = 0; ; i++) { try { return write(); } catch (e) { if (i >= 9) throw e; const t = Date.now() + 1000; while (Date.now() < t); } } };
   for (const r of rows) {
@@ -142,6 +143,9 @@ async function main() {
         clicks.push({ link, none, cig });
       }
       Object.assign(rec, { ok: true, home, clicks });
+      // a site counts only when at least one link was clicked in BOTH runs (otherwise there is nothing to compare,
+      // e.g. an age gate or consent layer moved the link between visits); others are kept in "unusable"
+      if (!clicks.some((c) => c.none.clicked && c.cig.clicked)) { unusable.push(rec); process.stdout.write(`unusable ${r.rank} ${r.domain} (no link clicked in both runs)\n`); save(); continue; }
       sites.push(rec);
       const s = (m) => clicks.map((c) => `${c[m].unwanted}${c[m].reached ? 'R' : '-'}`).join(' ');
       process.stdout.write(`site ${sites.length}/${N} ${r.rank} ${r.domain} none[${s('none')}] cig[${s('cig')}] decisions=${clicks.reduce((n, c) => n + (c.cig.cig || []).length, 0)}\n`);
