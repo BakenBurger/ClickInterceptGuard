@@ -442,7 +442,13 @@
       const col = kind === 'neutralise' ? '#c62828' : '#ef8f00';
       const box = document.createElement('div');
       box.style.cssText = `font:13px/1.35 system-ui,Segoe UI,Arial,sans-serif;background:#fff;color:#222;border-left:6px solid ${col};box-shadow:0 4px 18px rgba(0,0,0,.25);border-radius:8px;padding:10px 12px;margin-bottom:8px;width:330px;`;
-      box.innerHTML = `<div style="font-weight:700;color:${col};margin-bottom:4px">&#128737; Click Intent Guard - ${title}</div><div style="white-space:pre-line">${detail}</div>`;
+      box.innerHTML = `<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:4px"><div style="flex:1;font-weight:700;color:${col}">&#128737; Click Intent Guard - ${title}</div></div><div style="white-space:pre-line">${detail}</div>`;
+      // close button (x): only removes this message, so a scripted click by the page can do no harm
+      const x = document.createElement('button');
+      x.textContent = '\u00d7'; x.title = 'Close'; x.setAttribute('aria-label', 'Close');
+      x.style.cssText = 'all:unset;cursor:pointer;font:18px/1 system-ui,Arial,sans-serif;color:#777;padding:0 2px;margin:-2px -2px 0 0';
+      N.addEL.call(x, 'click', (e) => { N.stopProp.call(e); box.remove(); });
+      box.firstChild.appendChild(x);
       if (actions) {
         const row = document.createElement('div'); row.style.cssText = 'margin-top:8px;display:flex;gap:8px';
         for (const [label, fn] of actions) {
