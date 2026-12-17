@@ -1,3 +1,10 @@
+// IN SIMPLE WORDS: this script does the manual click test automatically, using a robot-controlled Chrome
+// (Playwright). For each link it clicks the link TWICE in fresh browsers: once WITHOUT TruthClick (to see what
+// the page really does = the "truth") and once WITH TruthClick (to see what TruthClick decided). Comparing the
+// two gives TP / FP / FN / TN for every click, and then precision, recall, F1, FPR and FNR.
+//   TP = real hijack and TruthClick blocked it      FN = real hijack but TruthClick missed it
+//   FP = no hijack but TruthClick blocked anyway    TN = no hijack and TruthClick let it through
+// The detailed technical description follows.
 // TruthClick - automated click-truth check (the automated version of the manual check).
 //
 // For every link click it records, with evidence an examiner can re-check:
@@ -34,6 +41,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
+// Read the command-line options (--list, --bench, --k, ...) into the 'args' object.
 const args = {};
 for (let i = 0; i < argv.length; i++) if (argv[i].startsWith('--')) { const k = argv[i].slice(2); const v = argv[i + 1]; if (v === undefined || v.startsWith('--')) args[k] = true; else { args[k] = v; i++; } }
 const BENCH = args.bench ? String(args.bench) : null;
@@ -49,10 +57,14 @@ const CHROME = process.env.CHROME || (process.platform === 'win32' ? 'C:/Program
 const PORT = Number(args.port || 8080);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Build the exact code that the extension would put into every page: the settings (as config.js would set them)
+// followed by extension/hook.js. It is injected into the test browser below, so the test runs the real extension code.
 const cfg = { ...JSON.parse(fs.readFileSync(CONFIG, 'utf8')), mode: 'enforce' };
 const HOOK = `self.__CIG_CFG = ${JSON.stringify(cfg)};\n` + fs.readFileSync(path.join(ROOT, 'extension', 'hook.js'), 'utf8');
 
 // ---------------------------------------------------------------- party rule (same as hook.js)
+// The same "which website does this URL belong to?" rule as hook.js, so the truth label and TruthClick agree on
+// what counts as "another party".
 const MULTI = new Set(['co.uk', 'org.uk', 'ac.uk', 'gov.uk', 'com.au', 'net.au', 'org.au', 'co.jp', 'ne.jp', 'com.br', 'com.cn', 'com.hk', 'co.in', 'co.kr', 'com.my', 'com.sg', 'co.nz', 'com.tr', 'com.mx', 'co.za', 'com.tw', 'co.id', 'com.ar', 'com.vn', 'com.ph', 'com.pk', 'com.sa', 'edu.my', 'gov.my']);
 const ENTITIES = {
   microsoft: ['microsoft.com', 'cloud.microsoft', 'microsoft365.com', 'office.com', 'office.net', 'office365.com', 'live.com', 'sharepoint.com', 'onedrive.com', 'microsoftonline.com', 'msauth.net', 'msftauth.net', 'msocdn.com', 'outlook.com', 'onenote.com', 'onenote.net', 'skype.com', 'bing.com', 'msn.com', 'microsoftstream.com', 'sway.com', 'sfx.ms', 'gfx.ms'],
@@ -85,12 +97,14 @@ function classify(u, link, home) {
 }
 
 // ---------------------------------------------------------------- known ad domains (optional, EasyList)
+// Optional list of known ad domains (EasyList). Only used to explain results, never to decide what TruthClick blocks.
 const AD = new Set();
 const EL = path.join(ROOT, 'data', 'easylist.txt');
 if (fs.existsSync(EL)) for (const line of fs.readFileSync(EL, 'utf8').split('\n')) { const m = line.trim().match(/^\|\|([a-z0-9.-]+)\^(?:\$(.*))?$/i); if (m && !(m[2] || '').includes('domain=')) AD.add(m[1].toLowerCase()); }
 const isAd = (u) => { let h = ''; try { h = new URL(u).hostname.toLowerCase(); } catch (_) { return false; } const p = h.split('.'); for (let i = 0; i < p.length - 1; i++) if (AD.has(p.slice(i).join('.'))) return true; return false; };
 
 // The user's rule: no adult sites in any run.
+// Safety filter: any site whose address matches this pattern is refused and never opened.
 const ADULT = /(porn|xxx|sex|adult|hentai|nsfw|xvideo|xhamster|redtube|youporn|onlyfans|camgirl|milf|erotic|nude|jav)/i;
 
 // ---------------------------------------------------------------- page-side recorder (runs BEFORE hook.js)
@@ -157,6 +171,7 @@ const RECORDER = `(() => {
 })();`;
 
 // ---------------------------------------------------------------- scoring explained (same formula as hook.js)
+// explain: write the score calculation out in words for the report, e.g. "(1*1 + 2*0 + ...) / 10 = 0.300".
 function explain(module, features) {
   const w = (cfg[module] || {}).w || {};
   let num = 0, den = 0; const parts = [];
@@ -165,6 +180,8 @@ function explain(module, features) {
 }
 
 // ---------------------------------------------------------------- one visit + one click
+// newCtx: open a brand-new, empty browser profile (no cookies, no history), so ad networks behave as if this were
+// a first-time visitor. The "recorder" is always added; TruthClick's code only when withExt is true.
 async function newCtx(browser, ua, withExt) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, userAgent: ua, locale: 'en-US', acceptDownloads: false, permissions: [] });
   await ctx.addInitScript({ content: RECORDER });            // first: sees the native DOM APIs
@@ -172,6 +189,8 @@ async function newCtx(browser, ua, withExt) {
   return ctx;
 }
 
+// trial: ONE visit + ONE click. Opens the site, finds the link, clicks it with a real mouse click, waits, and
+// records every tab that opened and every URL each tab passed through (including redirects). Saves a screenshot.
 async function trial(browser, ua, target, withExt, shotBase) {
   const ctx = await newCtx(browser, ua, withExt);
   const run = withExt ? 'with' : 'without';
@@ -249,6 +268,11 @@ async function trial(browser, ua, target, withExt, shotBase) {
 // ---------------------------------------------------------------- truth label + prediction for one click
 const RANK = { allow: 0, warn: 1, neutralise: 2 };
 const skipped = []; // links that could not be clicked in both visits, with the reason (written to not-clicked.csv)
+// judge: compare the run WITHOUT TruthClick (none) and the run WITH it (wit) for the same link.
+//   truth     = was it a hijack? Yes if, without TruthClick, some tab ended on ANOTHER website than the link.
+//   predicted = did TruthClick neutralise anything during the click?
+//   outcome   = TP / FP / FN / TN from those two.
+//   restored  = hijack blocked AND the user still reached the link they clicked.
 function judge(none, wit) {
   const evs = wit.events || [];
   const neut = evs.filter((e) => e.decision === 'neutralise');
@@ -284,6 +308,7 @@ const COLS = ['site', 'group', 'click_id', 'designed_label', 'link_text', 'origi
   'outcome', 'outcome_strict', 'protected', 'restored', 'evidence_file'];
 const csvCell = (v) => { const s = v == null ? '' : typeof v === 'boolean' ? (v ? '1' : '0') : String(v); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
 
+// row: turn one judged click into one line of clicks.csv.
 function row(site, group, id, designed, target, none, wit, j, evidence) {
   const top = ['H', 'E', 'V'].map((m) => j.best[m]).filter(Boolean).sort((a, b) => RANK[b.decision] - RANK[a.decision] || b.score - a.score)[0];
   const r = {
@@ -311,6 +336,7 @@ function row(site, group, id, designed, target, none, wit, j, evidence) {
   return r;
 }
 
+// metrics: count TP/FP/FN/TN over all rows and compute precision, recall, F1, FPR, FNR.
 function metrics(rows, key) {
   let tp = 0, fp = 0, fn = 0, tn = 0;
   for (const r of rows) { const o = r[key]; if (o === 'TP') tp++; else if (o === 'FP') fp++; else if (o === 'FN') fn++; else tn++; }
@@ -318,6 +344,7 @@ function metrics(rows, key) {
   return { n: rows.length, tp, fp, fn, tn, P, R, F, FPR: fp + tn ? fp / (fp + tn) : NaN, FNR: tp + fn ? fn / (tp + fn) : NaN };
 }
 const f3 = (x) => (Number.isNaN(x) ? '-' : x.toFixed(3));
+// summary: write SUMMARY.md (the tables a person reads) from all the rows.
 function summary(rows) {
   const L = [`# Automated click-truth check: ${NAME}`, '', `Generated ${new Date().toISOString()} by \`eval/clicktruth.mjs\`, config \`${path.relative(ROOT, CONFIG)}\`, wait ${WAIT} ms after each click.`, ''];
   L.push('## Detection (one row per link click)', '', '| Set | Clicks | Hijacks | TP | FP | FN | TN | Precision | Recall | F1 | FPR | FNR |', '|---|---|---|---|---|---|---|---|---|---|---|---|');
@@ -351,6 +378,7 @@ function summary(rows) {
 }
 
 // ---------------------------------------------------------------- targets
+// readSites: read the list of websites (or fixed links) to test from a CSV file.
 function readSites(file) {
   const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#'));
   const head = lines[0].toLowerCase().split(',').map((s) => s.trim());
@@ -382,6 +410,10 @@ function readCsv(file) {
   return body.filter((r) => r.length > 1).map((r) => Object.fromEntries(h.map((k, i) => [k, bool.has(k) ? r[i] === '1' : num.has(k) && r[i] !== '' ? Number(r[i]) : r[i]])));
 }
 
+// main: the overall plan.
+//   1. --merge: just join the results of several runs.
+//   2. otherwise: for each site (or each generated page) pick the links, then for each link run trial() without
+//      and with TruthClick, judge() them, save the evidence, and finally write clicks.csv + SUMMARY.md.
 async function main() {
   if (args.merge) {
     // --merge dirA,dirB,... --out dir : join parallel runs (CSV rows and evidence folders) and rebuild SUMMARY.md

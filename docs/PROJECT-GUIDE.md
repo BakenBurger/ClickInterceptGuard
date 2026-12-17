@@ -1,8 +1,8 @@
 # TruthClick: a guide to your own project
 
 This guide explains what is in the `prototype` folder, how the extension works from start to end,
-which functions do the work, and how to present it. Line numbers match the files on your PC on
-11 Dec 2026. In VS Code, press **Ctrl+G** and type the line number to jump there.
+which functions do the work, and how to present it. Line numbers match the files in the repository
+after the beginner comments were added (17 Dec 2026). In VS Code, press **Ctrl+G** and type the line number to jump there.
 
 > Name note: the extension is called **TruthClick** (manifest name and toast title). Internal code
 > identifiers still use the old working name's initials, **CIG** (`__CIG_CFG`, `cig-toast`, `[CIG]` log
@@ -176,72 +176,72 @@ real websites never influence the weights.
 
 | Function / code | Line | What it does |
 |---|---|---|
-| `N = {…}` | `hook.js:27` | Saves the browser's real functions (addEventListener, window.open, …) before the page can replace them, so the page cannot trick our own calls. |
-| `siteOfHost()`, `siteOf()` | `hook.js:51`, `:61` | Turns a URL into its registrable domain (`news.bbc.co.uk` → `bbc.co.uk`). |
-| `ENTITIES`, `partyOf()`, `isThirdParty()` | `hook.js:70`, `:90`, `:92` | Groups domains of the same organisation (e.g. Microsoft + SharePoint) and decides if a URL is "third party". |
-| `normalise()` | `hook.js:96` | Removes tracking parameters (utm_*, gclid, …) so adding them does not count as a change. |
-| `callerScript()` | `hook.js:105` | Finds **which script** is doing something, by reading the call stack (`new Error().stack`). |
+| `N = {…}` | `hook.js:81` | Saves the browser's real functions (addEventListener, window.open, …) before the page can replace them, so the page cannot trick our own calls. |
+| `siteOfHost()`, `siteOf()` | `hook.js:108`, `:118` | Turns a URL into its registrable domain (`news.bbc.co.uk` → `bbc.co.uk`). |
+| `ENTITIES`, `partyOf()`, `isThirdParty()` | `hook.js:130`, `:153`, `:155` | Groups domains of the same organisation (e.g. Microsoft + SharePoint) and decides if a URL is "third party". |
+| `normalise()` | `hook.js:161` | Removes tracking parameters (utm_*, gclid, …) so adding them does not count as a change. |
+| `callerScript()` | `hook.js:175` | Finds **which script** is doing something, by reading the call stack (`new Error().stack`). |
 
 **(1) Observe**
 
 | Function / code | Line | What it does |
 |---|---|---|
-| `BASE`, `WRITES`, `INSERT`, `LISTENERS` | `hook.js:122–125` | The memory: original link address, who changed each link, who inserted each element, who listens for clicks. |
-| `recordAnchor()`, `scanAnchors()` | `hook.js:133`, `:139` | Store a link's original address the first time we see it. |
-| `MutationObserver` | `hook.js:145` | Watches the page for new links; detects **element swap** (same text, new address). |
-| `noteHrefWrite()` + `href` / `setAttribute` hooks | `hook.js:186`, `:205`, `:210` | Every time a script changes a link's address, record when and which script. |
-| `tagInsert()` | `hook.js:218` | Records which script inserted an element (used for overlays and swapped links). |
-| `wrapListener()` + `addEventListener` / `onclick` hooks | `hook.js:246`, `:254`, `:269` | Records every click listener, its target element and its script; lets us switch a listener off later. |
-| `noteSuppress()` | `hook.js:285` | Records when a script calls `preventDefault` / `stopPropagation` during a click. |
+| `BASE`, `WRITES`, `INSERT`, `LISTENERS` | `hook.js:202–205` | The memory: original link address, who changed each link, who inserted each element, who listens for clicks. |
+| `recordAnchor()`, `scanAnchors()` | `hook.js:215`, `:222` | Store a link's original address the first time we see it. |
+| `MutationObserver` | `hook.js:228` | Watches the page for new links; detects **element swap** (same text, new address). |
+| `noteHrefWrite()` + `href` / `setAttribute` hooks | `hook.js:279`, `:300`, `:305` | Every time a script changes a link's address, record when and which script. |
+| `tagInsert()` | `hook.js:316` | Records which script inserted an element (used for overlays and swapped links). |
+| `wrapListener()` + `addEventListener` / `onclick` hooks | `hook.js:348`, `:356`, `:371` | Records every click listener, its target element and its script; lets us switch a listener off later. |
+| `noteSuppress()` | `hook.js:390` | Records when a script calls `preventDefault` / `stopPropagation` during a click. |
 
 **(2)+(3) Extract and score**
 
 | Function | Line | What it does |
 |---|---|---|
-| **`score(module, x)`** | **`hook.js:293`** | **The formula** S = Σwᵢxᵢ / Σwᵢ, then compares S with `warn` and `act` → `allow` / `warn` / `neutralise`. |
-| `emit()` | `hook.js:302` | Prints `[CIG] {json}` to the console (read by the test scripts) and tells `bridge.js` about blocks. |
-| `hFeatures()`, `evalH()` | `hook.js:311`, `:327` | The 7 H indicators for one link, then its score. |
-| `eGated()`, `evalE()` | `hook.js:338`, `:343` | E gate (ignore same-site / blank pop-ups), then the 6 E indicators and score. |
-| `effOpacity()`, `hasVisibleContent()`, `isInteractive()` | `hook.js:364`, `:374`, `:384` | Helpers for V: real opacity (multiplied up the parents), "can the user see anything?", "is this clickable?". |
-| `vScore()`, `vFeatures()` | `hook.js:396`, `:401` | V gates (invisible + covering), then the 6 V indicators. |
+| **`score(module, x)`** | **`hook.js:404`** | **The formula** S = Σwᵢxᵢ / Σwᵢ, then compares S with `warn` and `act` → `allow` / `warn` / `neutralise`. |
+| `emit()` | `hook.js:416` | Prints `[CIG] {json}` to the console (read by the test scripts) and tells `bridge.js` about blocks. |
+| `hFeatures()`, `evalH()` | `hook.js:435`, `:452` | The 7 H indicators for one link, then its score. |
+| `eGated()`, `evalE()` | `hook.js:468`, `:482` | E gate (ignore same-site / blank pop-ups), then the 6 E indicators and score. |
+| `effOpacity()`, `hasVisibleContent()`, `isInteractive()` | `hook.js:506`, `:519`, `:530` | Helpers for V: real opacity (multiplied up the parents), "can the user see anything?", "is this clickable?". |
+| `vScore()`, `vFeatures()` | `hook.js:546`, `:559` | V gates (invisible + covering), then the 6 V indicators. |
 
 **(4)+(5) Decide and restore**
 
 | Function / code | Line | What it does |
 |---|---|---|
-| `toast()` | `hook.js:438` | The orange/red notice box (in a shadow DOM, so the page cannot style or press it). |
-| `proceed()`, `selfNavigate()` | `hook.js:474`, `:478` | "Proceed anyway" button, and going to the original link ourselves. |
-| `window.open` wrapper | `hook.js:491` | E check for pop-ups within 1.5 s of a click; blocks if neutralise. Also step 1 of the tab-under rule. |
-| `navigation.addEventListener('navigate')` | `hook.js:507` | E check for redirects of the current tab; cancels them. Also the H check when the browser follows a changed link, and the **tab-under rule** (a fixed rule, not scored). |
-| `blockedBy()` | `hook.js:543` | After an E block: switches off that script's click listeners and shows the toast. |
-| `restoreE()` | `hook.js:557` | E restore: go to the original link, or click the original target again. |
-| `neutraliseOverlay()` | `hook.js:573` | V restore: set `pointer-events:none` on the invisible layer(s) and click the real element underneath. |
-| `vOnAction()` | `hook.js:602` | V check delayed to the moment the click actually goes to another site (for inline ad code). |
-| **`onPointerDown()`** | **`hook.js:614`** | **Start of every click**: saves the click context, runs V on the element stack (`elementsFromPoint`). |
-| `swallowIfOverlay()` | `hook.js:645` | Stops the rest of the mouse events from reaching a blocked overlay. |
-| click listener | `hook.js:652` | H check at click; restores the original address; then runs `restoreE` after the page's own handlers. |
-| hover tooltip (`assess()`) | `hook.js:687`, `:734` | Hold **Alt** over a link to see its H/V score "so far" (needs `hover: true`). Good for a live demo. |
-| `scanFrames()` | `hook.js:799` | Looks for invisible cross-site iframes on top of the page and disables them before any click. |
+| `toast()` | `hook.js:600` | The orange/red notice box (in a shadow DOM, so the page cannot style or press it). |
+| `proceed()`, `selfNavigate()` | `hook.js:637`, `:643` | "Proceed anyway" button, and going to the original link ourselves. |
+| `window.open` wrapper | `hook.js:659` | E check for pop-ups within 1.5 s of a click; blocks if neutralise. Also step 1 of the tab-under rule. |
+| `navigation.addEventListener('navigate')` | `hook.js:683` | E check for redirects of the current tab; cancels them. Also the H check when the browser follows a changed link, and the **tab-under rule** (a fixed rule, not scored). |
+| `blockedBy()` | `hook.js:722` | After an E block: switches off that script's click listeners and shows the toast. |
+| `restoreE()` | `hook.js:740` | E restore: go to the original link, or click the original target again. |
+| `neutraliseOverlay()` | `hook.js:759` | V restore: set `pointer-events:none` on the invisible layer(s) and click the real element underneath. |
+| `vOnAction()` | `hook.js:791` | V check delayed to the moment the click actually goes to another site (for inline ad code). |
+| **`onPointerDown()`** | **`hook.js:809`** | **Start of every click**: saves the click context, runs V on the element stack (`elementsFromPoint`). |
+| `swallowIfOverlay()` | `hook.js:841` | Stops the rest of the mouse events from reaching a blocked overlay. |
+| click listener | `hook.js:856` | H check at click; restores the original address; then runs `restoreE` after the page's own handlers. |
+| hover tooltip (`assess()`) | `hook.js:891`, `:940` | Hold **Alt** over a link to see its H/V score "so far" (needs `hover: true`). Good for a live demo. |
+| `scanFrames()` | `hook.js:1009` | Looks for invisible cross-site iframes on top of the page and disables them before any click. |
 
 ### 3.2 `eval/calibrate.py` (grid search)
 
 | Function | Line | What it does |
 |---|---|---|
-| `FEATS`, `TAUS`, `FPR_CAP` | `calibrate.py:17`, `:22`, `:23` | The indicator names; thresholds tried 0.30–0.95 in steps of 0.05; max 5 % false positives. |
-| `event_matrix()` | `calibrate.py:46` | Reads the logged indicators of each page into a 0/1 matrix (applies the same gates as `hook.js`). |
-| `page_scores()` | `calibrate.py:60` | Score of a page = highest S of its events (same formula as `score()`). |
-| `metrics()` | `calibrate.py:68` | TP, FP, FN, TN, precision, recall, F1, FPR, FNR, accuracy. |
-| **`grid_search()`** | **`calibrate.py:86`** | Tries **every** weight combination in {0,1,2,3} × every threshold; keeps best F1 with FPR ≤ 5 %; ties → wider score gap, then more indicators in use. |
-| `warn_threshold()` | `calibrate.py:116` | Picks the lower "warn" threshold. |
-| `overall()` | `calibrate.py:128` | Metrics for all modules together, plus AUC. |
-| `main()` | `calibrate.py:153` | Runs the search per module, writes `config.json`; on validation: ablation (equal weights, single best indicator, leave-one-out) and sensitivity. |
+| `FEATS`, `TAUS`, `FPR_CAP` | `calibrate.py:28`, `:33`, `:34` | The indicator names; thresholds tried 0.30–0.95 in steps of 0.05; max 5 % false positives. |
+| `event_matrix()` | `calibrate.py:59` | Reads the logged indicators of each page into a 0/1 matrix (applies the same gates as `hook.js`). |
+| `page_scores()` | `calibrate.py:75` | Score of a page = highest S of its events (same formula as `score()`). |
+| `metrics()` | `calibrate.py:84` | TP, FP, FN, TN, precision, recall, F1, FPR, FNR, accuracy. |
+| **`grid_search()`** | **`calibrate.py:103`** | Tries **every** weight combination in {0,1,2,3} × every threshold; keeps best F1 with FPR ≤ 5 %; ties → wider score gap, then more indicators in use. |
+| `warn_threshold()` | `calibrate.py:134` | Picks the lower "warn" threshold. |
+| `overall()` | `calibrate.py:147` | Metrics for all modules together, plus AUC. |
+| `main()` | `calibrate.py:174` | Runs the search per module, writes `config.json`; on validation: ablation (equal weights, single best indicator, leave-one-out) and sensitivity. |
 
 ### 3.3 `eval/run-bench.mjs`
 
 | Function | Line | What it does |
 |---|---|---|
-| `runCase()` | `run-bench.mjs:80` | Opens one generated page, real mouse click on `#goal`, records every navigation and pop-up, checks if the ad page was reached and if the intended page was reached. |
-| `main()` | `run-bench.mjs:135` | Runs all pages of a split in one mode and writes the JSON. |
+| `runCase()` | `run-bench.mjs:95` | Opens one generated page, real mouse click on `#goal`, records every navigation and pop-up, checks if the ad page was reached and if the intended page was reached. |
+| `main()` | `run-bench.mjs:151` | Runs all pages of a split in one mode and writes the JSON. |
 
 ### 3.4 `eval/adsites.mjs` (real ad-heavy sites)
 
@@ -255,8 +255,8 @@ real websites never influence the weights.
 ### 3.5 `eval/clicktruth.mjs` and `compare_manual.py`
 
 Full table with every line is in **`docs/CLICK-TRUTH-METHOD.md`, section 10**. The most important:
-`classify()` `:79`, `trial()` `:175` (the real mouse click at `:218`), **`judge()` `:252`** (truth label:
-"hijack" = a tab ended on another party **without** the extension; it never uses TruthClick's score), `metrics()` `:314`, `main()` `:385`.
+`classify()` `:91`, `trial()` `:194` (the real mouse click at `:237`), **`judge()` `:276`** (truth label:
+"hijack" = a tab ended on another party **without** the extension; it never uses TruthClick's score), `metrics()` `:340`, `main()` `:417`.
 `compare_manual.py` reads your xlsx and the `clicks.csv` and prints agreement and Cohen's kappa.
 
 ---

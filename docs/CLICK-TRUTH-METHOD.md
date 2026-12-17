@@ -469,55 +469,55 @@ Because every indicator is a column, the grid search can also be re-run on real-
 
 ## 10. Code reference: the exact functions
 
-Line numbers refer to the versions on the PC dated 11 Dec 2026 (`eval/clicktruth.mjs`,
+Line numbers refer to the versions with beginner comments, 17 Dec 2026 (`eval/clicktruth.mjs`,
 `extension/hook.js`). In VS Code, press Ctrl+G and type the line number to jump there.
 
 ### 10.1 The automated check (`eval/clicktruth.mjs`)
 
 | Step | Function (file:line) | What it does |
 |---|---|---|
-| Refuse adult sites | `ADULT` regex, `eval/clicktruth.mjs:94`, used at `:425` | Skips any domain matching an adult keyword before it is opened |
-| Open a fresh browser profile | `newCtx()`, `eval/clicktruth.mjs:168` | New Playwright context (no cookies); injects `RECORDER` first, then TruthClick's `hook.js` (only in the WITH run) |
-| **Record the original link** | `RECORDER` → `note()` / `scan()`, `eval/clicktruth.mjs:99–104` | At `DOMContentLoaded` stores every `<a href>`'s href in a `WeakMap` called `ORIG` |
-| Links added later / swapped | `MutationObserver`, `eval/clicktruth.mjs:108` | Records links inserted after load; a link that replaces another inherits its original href |
-| **Choose links** (probe visit) | `__ctRec.candidates(k, home)`, `eval/clicktruth.mjs:117`, called at `:464` | Visible (≥ 30×15 px), same-site, not login/download, largest first, top *k* |
-| **Find the link again** in each visit | `__ctRec.locate(orig, text, sel)`, `eval/clicktruth.mjs:135` | Finds the element by original href → same URL (normalised) → same text; `scrollIntoView` (`:148`); returns its box, `hrefAtLoad`, `hrefAtClick` |
-| One visit + **the click** | `trial()`, `eval/clicktruth.mjs:175` | Opens the home page, waits 3.5 s, locates the link, **`page.mouse.move` (`:215`) and `page.mouse.click(x, y)` (`:218`)** at the link's centre, then waits 6 s (`:220`) |
-| **Same-tab navigation and redirects** | `ctx.on('request')`, `eval/clicktruth.mjs:191`, and `p.on('framenavigated')`, `:187` | Every main-frame navigation request after the click (each redirect hop is a new request) is appended to that tab's `chain` |
-| **New tabs / pop-ups** | `ctx.on('page')`, `eval/clicktruth.mjs:200` → `watch(p, true)` `:182` | Every tab opened after the click is tracked as a pop-up with its own `chain` |
-| TruthClick's log | `p.on('console')`, `eval/clicktruth.mjs:186` | Collects each `[CIG] {json}` line (module, indicators, score, decision) |
-| Where each tab ended | loop at `eval/clicktruth.mjs:224–228` → `classify()` `:79` | Final URL of each tab → `intended` / `stayed` / `same-site-other` / **`unwanted`** / `blank` |
-| Party rule | `siteOfHost()` `:67`, `partyOf()` `:69` | Registrable domain (handles `co.uk`, `com.my`, …) plus organisation groups (same rule as `hook.js`) |
-| **Truth label and outcome** | `judge(none, wit)`, `eval/clicktruth.mjs:252` | `truthStrict` = an `unwanted` tab WITHOUT the extension (`:256`); `truth` adds "got through WITH it" or "blocked an EasyList ad domain" (`:257`); `predicted` = TruthClick neutralised (`:263`); TP/FP/FN/TN (`:269`) |
-| Known ad domain | `isAd()`, `eval/clicktruth.mjs:91` | Domain rules (`||domain^`) from `data/easylist.txt` |
-| Score shown with numbers | `explain()`, `eval/clicktruth.mjs:160` | Rebuilds `(w1*x1 + …) / Σw = S` from the config, for the `tc_score_calc` column |
-| One CSV row | `row()`, `eval/clicktruth.mjs:287` | Flattens both visits, the label, the decision and every indicator into one row |
-| Metrics | `metrics()`, `eval/clicktruth.mjs:314` | Precision, recall, F1, FPR, FNR from the outcomes |
-| Main loop | `main()`, `eval/clicktruth.mjs:385`; the two visits at `:475–476`; label at `:484`; evidence JSON at `:486` | For each site and link: visit WITHOUT, visit WITH, judge, save |
+| Refuse adult sites | `ADULT` regex, `eval/clicktruth.mjs:108`, used at `:457` | Skips any domain matching an adult keyword before it is opened |
+| Open a fresh browser profile | `newCtx()`, `eval/clicktruth.mjs:185` | New Playwright context (no cookies); injects `RECORDER` first, then TruthClick's `hook.js` (only in the WITH run) |
+| **Record the original link** | `RECORDER` → `note()` / `scan()`, `eval/clicktruth.mjs:113–118` | At `DOMContentLoaded` stores every `<a href>`'s href in a `WeakMap` called `ORIG` |
+| Links added later / swapped | `MutationObserver`, `eval/clicktruth.mjs:122` | Records links inserted after load; a link that replaces another inherits its original href |
+| **Choose links** (probe visit) | `__ctRec.candidates(k, home)`, `eval/clicktruth.mjs:131`, called at `:496` | Visible (≥ 30×15 px), same-site, not login/download, largest first, top *k* |
+| **Find the link again** in each visit | `__ctRec.locate(orig, text, sel)`, `eval/clicktruth.mjs:149` | Finds the element by original href → same URL (normalised) → same text; `scrollIntoView` (`:162`); returns its box, `hrefAtLoad`, `hrefAtClick` |
+| One visit + **the click** | `trial()`, `eval/clicktruth.mjs:194` | Opens the home page, waits 3.5 s, locates the link, **`page.mouse.move` (`:234`) and `page.mouse.click(x, y)` (`:237`)** at the link's centre, then waits 6 s (`:239`) |
+| **Same-tab navigation and redirects** | `ctx.on('request')`, `eval/clicktruth.mjs:210`, and `p.on('framenavigated')`, `:206` | Every main-frame navigation request after the click (each redirect hop is a new request) is appended to that tab's `chain` |
+| **New tabs / pop-ups** | `ctx.on('page')`, `eval/clicktruth.mjs:219` → `watch(p, true)` `:201` | Every tab opened after the click is tracked as a pop-up with its own `chain` |
+| TruthClick's log | `p.on('console')`, `eval/clicktruth.mjs:205` | Collects each `[CIG] {json}` line (module, indicators, score, decision) |
+| Where each tab ended | loop at `eval/clicktruth.mjs:243–247` → `classify()` `:91` | Final URL of each tab → `intended` / `stayed` / `same-site-other` / **`unwanted`** / `blank` |
+| Party rule | `siteOfHost()` `:79`, `partyOf()` `:81` | Registrable domain (handles `co.uk`, `com.my`, …) plus organisation groups (same rule as `hook.js`) |
+| **Truth label and outcome** | `judge(none, wit)`, `eval/clicktruth.mjs:276` | `truthStrict` = an `unwanted` tab WITHOUT the extension (`:280`); `truth` adds "got through WITH it" or "blocked an EasyList ad domain" (`:281`); `predicted` = TruthClick neutralised (`:287`); TP/FP/FN/TN (`:293`) |
+| Known ad domain | `isAd()`, `eval/clicktruth.mjs:104` | Domain rules (`||domain^`) from `data/easylist.txt` |
+| Score shown with numbers | `explain()`, `eval/clicktruth.mjs:175` | Rebuilds `(w1*x1 + …) / Σw = S` from the config, for the `tc_score_calc` column |
+| One CSV row | `row()`, `eval/clicktruth.mjs:312` | Flattens both visits, the label, the decision and every indicator into one row |
+| Metrics | `metrics()`, `eval/clicktruth.mjs:340` | Precision, recall, F1, FPR, FNR from the outcomes |
+| Main loop | `main()`, `eval/clicktruth.mjs:417`; the two visits at `:507–508`; label at `:516`; evidence JSON at `:518` | For each site and link: visit WITHOUT, visit WITH, judge, save |
 
 The key lines:
 
 ```js
-// eval/clicktruth.mjs:102-104 — original href of every link, captured when the HTML is parsed
+// eval/clicktruth.mjs:116-118 — original href of every link, captured when the HTML is parsed
 const note = (a) => { if (a instanceof HTMLAnchorElement && !ORIG.has(a) && a.getAttribute('href') != null) ORIG.set(a, a.href); };
 const scan = (r) => { ... r.querySelectorAll('a[href]').forEach(note); };
 document.addEventListener('DOMContentLoaded', () => scan(document), true);
 
-// eval/clicktruth.mjs:215-220 — the click: a real, trusted mouse event at the centre of the link
+// eval/clicktruth.mjs:234-239 — the click: a real, trusted mouse event at the centre of the link
 await page.mouse.move(x - 3, y);
 mark = logs.length; clicked = true;
 await page.mouse.click(x, y);
 await sleep(WAIT);                       // 6000 ms on real sites
 
-// eval/clicktruth.mjs:191-194 — every navigation of every tab after the click (redirect hops included)
+// eval/clicktruth.mjs:210-213 — every navigation of every tab after the click (redirect hops included)
 ctx.on('request', (req) => {
   if (!clicked || !req.isNavigationRequest() || req.frame().parentFrame()) return;
   const t = tabs.find((x) => x.page === req.frame().page()); if (t && t.chain.at(-1) !== req.url()) t.chain.push(req.url());
 });
-// eval/clicktruth.mjs:200 — every new tab / pop-up opened after the click
+// eval/clicktruth.mjs:219 — every new tab / pop-up opened after the click
 ctx.on('page', (p) => { if (!tabs.some((t) => t.page === p)) watch(p, true); });
 
-// eval/clicktruth.mjs:79-85 — compare where a tab ended with the clicked link
+// eval/clicktruth.mjs:91-97 — compare where a tab ended with the clicked link
 function classify(u, link, home) {
   if (!u || /^(about:|chrome-error:|data:|blob:|chrome:)/.test(u)) return 'blank';
   if (link && partyOf(u) === partyOf(link) && (pathOf(u) === pathOf(link) || ...)) return 'intended';
@@ -526,7 +526,7 @@ function classify(u, link, home) {
   return 'unwanted';                     // another party: a third-party page the user did not ask for
 }
 
-// eval/clicktruth.mjs:256-257 — the truth label (never uses TruthClick's score)
+// eval/clicktruth.mjs:280-281 — the truth label (never uses TruthClick's score)
 const truthStrict = none.unwanted.length > 0;
 const truth = truthStrict || wit.unwanted.length > 0 || adBlock;
 ```
@@ -535,20 +535,20 @@ const truth = truthStrict || wit.unwanted.length > 0 || adBlock;
 
 | Step | Function (file:line) | What it does |
 |---|---|---|
-| Original href of each link | `recordAnchor()` `hook.js:133`, `scanAnchors()` `:139` | Stores the first-seen href of every link in `BASE` |
-| Who changed a link | `noteHrefWrite()` `hook.js:186`, `href` setter `:205`, `setAttribute` `:210` | Every write to a link's href is recorded with the script that made it (`callerScript()` `:105`, from the JavaScript call stack) and the time |
-| Element swap | `MutationObserver` callback, `hook.js:156–176` | A new link that replaces a removed one with the same text keeps the old href as baseline (`swap: true`) |
-| Who listens for clicks | `EventTarget.prototype.addEventListener` wrapper, `hook.js:254` | Records target (window/document/body = broad scope), type and script of every click listener |
-| The click | `onPointerDown()` `hook.js:614`, registered at `:650` | Notes the clicked link and its original href, the element stack under the mouse, and scores V |
-| H indicators | `hFeatures()` `hook.js:311`, `evalH()` `:327` | The 7 H indicators (section 4) and the H score |
-| E indicators | `evalE()` `hook.js:343` (gate `eGated()` `:338`) | Called from the `window.open` wrapper (`:487`) and the Navigation API `navigate` listener (`:508`) within 1.5 s of a click |
-| V indicators | `vFeatures()` `hook.js:401`, `vScore()` `:396` | Opacity, visible content, covered element, positioning, third party; gate on invisible layers |
-| **Score and decision** | `score(module, x)`, `hook.js:293` | `S = Σ w·x / Σ w`; `neutralise` if S ≥ τ_act, `warn` if S ≥ τ_warn |
-| Log line | `emit()`, `hook.js:302` | Writes `[CIG] {json}` to the console (read by the evaluation script) |
-| Neutralise and restore | `blockedBy()` `hook.js:543`, `neutraliseOverlay()` `:573`, `selfNavigate()` `:478` | Cancels the pop-up or redirect, detaches the hijacking listeners, makes the overlay click-through, sends the user to the original link |
+| Original href of each link | `recordAnchor()` `hook.js:215`, `scanAnchors()` `:222` | Stores the first-seen href of every link in `BASE` |
+| Who changed a link | `noteHrefWrite()` `hook.js:279`, `href` setter `:300`, `setAttribute` `:305` | Every write to a link's href is recorded with the script that made it (`callerScript()` `:175`, from the JavaScript call stack) and the time |
+| Element swap | `MutationObserver` callback, `hook.js:245–265` | A new link that replaces a removed one with the same text keeps the old href as baseline (`swap: true`) |
+| Who listens for clicks | `EventTarget.prototype.addEventListener` wrapper, `hook.js:356` | Records target (window/document/body = broad scope), type and script of every click listener |
+| The click | `onPointerDown()` `hook.js:809`, registered at `:848` | Notes the clicked link and its original href, the element stack under the mouse, and scores V |
+| H indicators | `hFeatures()` `hook.js:435`, `evalH()` `:452` | The 7 H indicators (section 4) and the H score |
+| E indicators | `evalE()` `hook.js:482` (gate `eGated()` `:468`) | Called from the `window.open` wrapper (`:655`) and the Navigation API `navigate` listener (`:684`) within 1.5 s of a click |
+| V indicators | `vFeatures()` `hook.js:559`, `vScore()` `:546` | Opacity, visible content, covered element, positioning, third party; gate on invisible layers |
+| **Score and decision** | `score(module, x)`, `hook.js:404` | `S = Σ w·x / Σ w`; `neutralise` if S ≥ τ_act, `warn` if S ≥ τ_warn |
+| Log line | `emit()`, `hook.js:416` | Writes `[CIG] {json}` to the console (read by the evaluation script) |
+| Neutralise and restore | `blockedBy()` `hook.js:722`, `neutraliseOverlay()` `:759`, `selfNavigate()` `:643` | Cancels the pop-up or redirect, detaches the hijacking listeners, makes the overlay click-through, sends the user to the original link |
 
 ```js
-// extension/hook.js:293-300 — the score used for every decision
+// extension/hook.js:404-411 — the score used for every decision
 function score(module, x) {
   const w = (CFG[module] || {}).w || {};
   let num = 0, den = 0;

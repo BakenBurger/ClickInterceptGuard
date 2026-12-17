@@ -21,7 +21,7 @@ A Manifest V3 Chromium extension that detects three kinds of click interception
 | `eval/clicktruth.mjs`, `eval/compare_manual.py` | Automated click-truth check (the automated version of the manual test) and the manual-vs-automated comparison. Method: `docs/CLICK-TRUTH-METHOD.md`. |
 | `eval/fpsites.mjs`, `eval/report_fp.py` | False-alarm stress test on normal sites (`results/FALSEALARM-V32.md`). |
 | `manual-test/` | Manual test kit (sheet, `score.py`). |
-| `docs/` | `CLICK-TRUTH-METHOD.md` (final-report write-up), `PROJECT-GUIDE.md` (presentation/viva guide). |
+| `docs/` | `HOW-THE-CODE-WORKS.md` (plain-English walkthrough of one click, and `manifest.json` explained line by line, since JSON cannot hold comments), `CLICK-TRUTH-METHOD.md` (final-report write-up), `PROJECT-GUIDE.md` (presentation/viva guide). |
 | `eval/realsites.mjs` | Tranco top-site run: false positives, breakage (with vs without), page-load and memory overhead. |
 | `eval/demo-shots.mjs`, `eval/panel.py` | Screenshots of the extension acting on pages, and the poster figure. |
 | `eval/report.py` | Builds `results/RESULTS.md` and the figures from the measured JSON files. |
@@ -29,6 +29,9 @@ A Manifest V3 Chromium extension that detects three kinds of click interception
 | `results/` | All measured outputs (JSON), tables and figures. **Current results:** `results/split73/` (7:3 weights: `SPLIT73-RESULTS.md` for generated pages, `REALWORLD-S73.md` for 64 ad-heavy + 50 normal real sites) and `results/clicktruth/` (automated click-truth check). Older files in `results/` (top level, `v1/`) used the pre-7:3 weights. |
 
 ## How it works (maps to the poster pipeline)
+
+New to the code? Start with `docs/HOW-THE-CODE-WORKS.md`, then read the "In simple words" comments at the top of
+`extension/hook.js`. The technical summary:
 
 1. **Observe** (`hook.js`, `world: "MAIN"`, `run_at: document_start`)
    - records every link's original `href` when it enters the page (MutationObserver), and every later rewrite through `href`/`setAttribute`, with the script that did it (from `new Error().stack`);
