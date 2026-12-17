@@ -1,0 +1,18 @@
+keep 17480 politika.rs -> ocmhood.com
+(ignored uncaught: The expression evaluated to a falsy value:
+
+  assert(!this.paused)
+)
+... checked 1000 (rank 19926), html 516, kept 1, dropped 181
+... checked 2000 (rank 20926), html 1034, kept 1, dropped 313
+... checked 3000 (rank 21926), html 1614, kept 1, dropped 418
+... checked 4000 (rank 22926), html 2111, kept 1, dropped 558
+keep 23787 emailsys1a.net -> adcell.com [cat]
+... checked 5000 (rank 23926), html 2624, kept 2, dropped 727
+... checked 6000 (rank 24926), html 3119, kept 2, dropped 828
+... checked 7000 (rank 25926), html 3621, kept 2, dropped 943
+... checked 8000 (rank 26926), html 4132, kept 2, dropped 1076
+... checked 9000 (rank 27926), html 4652, kept 2, dropped 1159
+... checked 10000 (rank 28926), html 5166, kept 2, dropped 1251
+keep 29612 theyeshivaworld.com -> advertserve.com
+... checked 11000 (rank 29926), html 5646, kept 3, dropped 1332

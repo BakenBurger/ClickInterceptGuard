@@ -20,8 +20,8 @@ Block success = deceptive pages where the unwanted (ad) page was never reached. 
 | Tool | Block success | Restoration success | Breakage (benign) | H block / restore | E block / restore | V block / restore |
 |---|---|---|---|---|---|---|
 | No extension | 0.0% | 0.0% | 0.0% | 0% / 0% | 0% / 0% | 0% / 0% |
-| Click Intent Guard (proposed, v2) | 94.7% | 94.7% | 9.5% | 83% / 83% | 100% / 100% | 100% / 100% |
-| Click Intent Guard v1 | 94.7% | 94.7% | 9.5% | 83% / 83% | 100% / 100% | 100% / 100% |
+| TruthClick (proposed, v2) | 94.7% | 94.7% | 9.5% | 83% / 83% | 100% / 100% | 100% / 100% |
+| TruthClick v1 | 94.7% | 94.7% | 9.5% | 83% / 83% | 100% / 100% | 100% / 100% |
 | uBlock Origin Lite | 0.0% | 0.0% | 0.0% | 0% / 0% | 0% / 0% | 0% / 0% |
 | PopupGuard | 31.6% | 5.3% | 14.3% | 0% / 0% | 71% / 14% | 17% / 0% |
 | Popup Blocker (strict) | 36.8% | 21.1% | 14.3% | 17% / 0% | 71% / 57% | 17% / 0% |
@@ -30,7 +30,7 @@ Block success = deceptive pages where the unwanted (ad) page was never reached. 
 
 Pages: 76 deceptive, 84 benign (test split).
 
-## Detection accuracy of Click Intent Guard v2 (test split, live run, calibrated weights)
+## Detection accuracy of TruthClick v2 (test split, live run, calibrated weights)
 
 A page counts as detected when any module reached the neutralise threshold (tau_act).
 

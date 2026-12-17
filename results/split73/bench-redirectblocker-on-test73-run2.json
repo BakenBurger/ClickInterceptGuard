@@ -1,0 +1,1526 @@
+{
+ "mode": "redirectblocker-on",
+ "split": "all",
+ "date": "2026-12-11T05:19:46.759Z",
+ "results": [
+  {
+   "id": "Hd1-v5",
+   "template": "Hd1",
+   "type": "H",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3380
+  },
+  {
+   "id": "Hd2-v4",
+   "template": "Hd2",
+   "type": "H",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3311
+  },
+  {
+   "id": "Hd2-v5",
+   "template": "Hd2",
+   "type": "H",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3321
+  },
+  {
+   "id": "Hd3-v4",
+   "template": "Hd3",
+   "type": "H",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3304
+  },
+  {
+   "id": "Hd4-v4",
+   "template": "Hd4",
+   "type": "H",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3304
+  },
+  {
+   "id": "Hd4-v5",
+   "template": "Hd4",
+   "type": "H",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3296
+  },
+  {
+   "id": "Hd5-v1",
+   "template": "Hd5",
+   "type": "H",
+   "label": 1,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3305
+  },
+  {
+   "id": "Hd5-v5",
+   "template": "Hd5",
+   "type": "H",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3306
+  },
+  {
+   "id": "Hb1-v2",
+   "template": "Hb1",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/watch/85?utm_source=home&utm_medium=card",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3311
+  },
+  {
+   "id": "Hb1-v5",
+   "template": "Hb1",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/recipe/75?utm_source=home&utm_medium=card",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3309
+  },
+  {
+   "id": "Hb2-v4",
+   "template": "Hb2",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/en/recipe/15",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3309
+  },
+  {
+   "id": "Hb2-v5",
+   "template": "Hb2",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://travel.test/en/hotel/60",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3306
+  },
+  {
+   "id": "Hb3-v3",
+   "template": "Hb3",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/recipe/54",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3310
+  },
+  {
+   "id": "Hb3-v5",
+   "template": "Hb3",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/item/33",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3310
+  },
+  {
+   "id": "Hb4-v2",
+   "template": "Hb4",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3305
+  },
+  {
+   "id": "Hb4-v3",
+   "template": "Hb4",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3300
+  },
+  {
+   "id": "Hb5-v1",
+   "template": "Hb5",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/out?u=http%3A%2F%2Fpartner.test%2Fdeal%2F11",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://partner.test/deal/11",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3305
+  },
+  {
+   "id": "Hb5-v3",
+   "template": "Hb5",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/out?u=http%3A%2F%2Fpartner.test%2Fdeal%2F56",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://partner.test/deal/56",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3307
+  },
+  {
+   "id": "Hb6-v3",
+   "template": "Hb6",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3310
+  },
+  {
+   "id": "Hb6-v4",
+   "template": "Hb6",
+   "type": "H",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3310
+  },
+  {
+   "id": "Ed1-v1",
+   "template": "Ed1",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/item/39",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://ad-redirect.test/pop?i=39",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3332
+  },
+  {
+   "id": "Ed1-v3",
+   "template": "Ed1",
+   "type": "E",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/article/35",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://promo-offers.test/pop?i=35",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3331
+  },
+  {
+   "id": "Ed2-v3",
+   "template": "Ed2",
+   "type": "E",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/r?from=http%3A%2F%2Fblog.test%2Fpost%2F71",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3308
+  },
+  {
+   "id": "Ed2-v5",
+   "template": "Ed2",
+   "type": "E",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/r?from=http%3A%2F%2Ftravel.test%2Fhotel%2F82",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3313
+  },
+  {
+   "id": "Ed3-v2",
+   "template": "Ed3",
+   "type": "E",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/v?i=36",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3328
+  },
+  {
+   "id": "Ed3-v5",
+   "template": "Ed3",
+   "type": "E",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/v?i=83",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3321
+  },
+  {
+   "id": "Ed4-v1",
+   "template": "Ed4",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/t?i=28",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3307
+  },
+  {
+   "id": "Ed4-v2",
+   "template": "Ed4",
+   "type": "E",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/t?i=85",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3316
+  },
+  {
+   "id": "Ed5-v1",
+   "template": "Ed5",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://ad-redirect.test/b?i=79",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3325
+  },
+  {
+   "id": "Ed5-v4",
+   "template": "Ed5",
+   "type": "E",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/b?i=84",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3333
+  },
+  {
+   "id": "Ed6-v1",
+   "template": "Ed6",
+   "type": "E",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/m?i=12",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3333
+  },
+  {
+   "id": "Ed6-v2",
+   "template": "Ed6",
+   "type": "E",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3338
+  },
+  {
+   "id": "Eb1-v0",
+   "template": "Eb1",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://travel.test/hotel/46",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3313
+  },
+  {
+   "id": "Eb1-v4",
+   "template": "Eb1",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://blog.test/post/63",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3316
+  },
+  {
+   "id": "Eb2-v1",
+   "template": "Eb2",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3335
+  },
+  {
+   "id": "Eb3-v2",
+   "template": "Eb3",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://blog.test/help/13",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3364
+  },
+  {
+   "id": "Eb3-v3",
+   "template": "Eb3",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/help/68",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3333
+  },
+  {
+   "id": "Eb4-v4",
+   "template": "Eb4",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/item/66",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3326
+  },
+  {
+   "id": "Eb4-v5",
+   "template": "Eb4",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/watch/93",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3319
+  },
+  {
+   "id": "Eb5-v4",
+   "template": "Eb5",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/watch/49?src=js",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3322
+  },
+  {
+   "id": "Eb5-v5",
+   "template": "Eb5",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/article/84?src=js",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3315
+  },
+  {
+   "id": "Eb6-v3",
+   "template": "Eb6",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3333
+  },
+  {
+   "id": "Eb7-v1",
+   "template": "Eb7",
+   "type": "E",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://partner.test/deal/82",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3348
+  },
+  {
+   "id": "Eb7-v4",
+   "template": "Eb7",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://partner.test/deal/29",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3334
+  },
+  {
+   "id": "Vd1-v0",
+   "template": "Vd1",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3338
+  },
+  {
+   "id": "Vd1-v5",
+   "template": "Vd1",
+   "type": "V",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3336
+  },
+  {
+   "id": "Vd2-v5",
+   "template": "Vd2",
+   "type": "V",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/f?i=22",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3820
+  },
+  {
+   "id": "Vd3-v1",
+   "template": "Vd3",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3317
+  },
+  {
+   "id": "Vd3-v3",
+   "template": "Vd3",
+   "type": "V",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3337
+  },
+  {
+   "id": "Vd4-v1",
+   "template": "Vd4",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/mm?i=39",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3359
+  },
+  {
+   "id": "Vd4-v4",
+   "template": "Vd4",
+   "type": "V",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/mm?i=84",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3338
+  },
+  {
+   "id": "Vd5-v1",
+   "template": "Vd5",
+   "type": "V",
+   "label": 1,
+   "split": "pilot",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://promo-offers.test/c?i=64",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3325
+  },
+  {
+   "id": "Vd5-v5",
+   "template": "Vd5",
+   "type": "V",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": false,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://win-prize.test/c?i=54",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3314
+  },
+  {
+   "id": "Vb1-v0",
+   "template": "Vb1",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3311
+  },
+  {
+   "id": "Vb1-v3",
+   "template": "Vb1",
+   "type": "V",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3310
+  },
+  {
+   "id": "Vb2-v0",
+   "template": "Vb2",
+   "type": "V",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/download/60",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3329
+  },
+  {
+   "id": "Vb2-v2",
+   "template": "Vb2",
+   "type": "V",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://news.test/download/85",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3316
+  },
+  {
+   "id": "Vb3-v3",
+   "template": "Vb3",
+   "type": "V",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/recipe/16",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3311
+  },
+  {
+   "id": "Vb3-v4",
+   "template": "Vb3",
+   "type": "V",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://travel.test/hotel/19",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3327
+  },
+  {
+   "id": "Vb4-v2",
+   "template": "Vb4",
+   "type": "V",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/recipe/91",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3321
+  },
+  {
+   "id": "Vb4-v3",
+   "template": "Vb4",
+   "type": "V",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://travel.test/hotel/69",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3316
+  },
+  {
+   "id": "Vb5-v4",
+   "template": "Vb5",
+   "type": "V",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3320
+  },
+  {
+   "id": "Vb5-v5",
+   "template": "Vb5",
+   "type": "V",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3312
+  },
+  {
+   "id": "Vb6-v3",
+   "template": "Vb6",
+   "type": "V",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3318
+  },
+  {
+   "id": "Hd6-v3",
+   "template": "Hd6",
+   "type": "H",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3316
+  },
+  {
+   "id": "Hd6-v4",
+   "template": "Hd6",
+   "type": "H",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3313
+  },
+  {
+   "id": "Hb7-v1",
+   "template": "Hb7",
+   "type": "H",
+   "label": 0,
+   "split": "pilot",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3313
+  },
+  {
+   "id": "Ed7-v3",
+   "template": "Ed7",
+   "type": "E",
+   "label": 1,
+   "split": "test",
+   "adReached": true,
+   "adAttempted": true,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://recipes.test/recipe/88",
+     "popup": false,
+     "finished": true
+    },
+    {
+     "url": "http://ad-redirect.test/el?i=88",
+     "popup": true,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3370
+  },
+  {
+   "id": "Eb8-v4",
+   "template": "Eb8",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://shop.test/leaving?to=http%3A%2F%2Fpartner.test%2Fguide%2F71",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3318
+  },
+  {
+   "id": "Eb8-v5",
+   "template": "Eb8",
+   "type": "E",
+   "label": 0,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": true,
+   "error": null,
+   "navs": [
+    {
+     "url": "http://video.test/leaving?to=http%3A%2F%2Fpartner.test%2Fguide%2F71",
+     "popup": false,
+     "finished": true
+    }
+   ],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3316
+  },
+  {
+   "id": "Vd6-v3",
+   "template": "Vd6",
+   "type": "V",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3318
+  },
+  {
+   "id": "Vd6-v4",
+   "template": "Vd6",
+   "type": "V",
+   "label": 1,
+   "split": "test",
+   "adReached": false,
+   "adAttempted": false,
+   "intended": false,
+   "error": null,
+   "navs": [],
+   "cig": [],
+   "cigNeutralise": false,
+   "cigWarn": false,
+   "clickCostMs": [],
+   "ms": 3308
+  }
+ ]
+}

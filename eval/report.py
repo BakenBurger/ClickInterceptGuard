@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, 'results')
-TOOLS = [('none', 'No extension'), ('cig', 'Click Intent Guard (proposed, v2)'), ('cig-v1', 'Click Intent Guard v1'), ('ubol', 'uBlock Origin Lite'),
+TOOLS = [('none', 'No extension'), ('cig', 'TruthClick (proposed, v2)'), ('cig-v1', 'TruthClick v1'), ('ubol', 'uBlock Origin Lite'),
          ('popupguard', 'PopupGuard'), ('popupstrict', 'Popup Blocker (strict)'), ('redirectblocker-on', 'Redirect Blocker (switched on)'),
          ('redirectshield-on', 'Redirect Shield (switched on)')]
 TYPES = {'H': 'Hyperlink', 'E': 'Event-handler', 'V': 'Transparent overlay'}
@@ -88,7 +88,7 @@ def main():
     cig = data['cig']
     cal = json.load(open(os.path.join(RES, 'calibration.json')))
     if cig:
-        md.append('## Detection accuracy of Click Intent Guard v2 (test split, live run, calibrated weights)\n')
+        md.append('## Detection accuracy of TruthClick v2 (test split, live run, calibrated weights)\n')
         md.append('A page counts as detected when any module reached the neutralise threshold (tau_act).\n')
         md.append('| Type | TP | FP | FN | TN | Precision | Recall | F1 | FPR | FNR | Accuracy |\n|---|---|---|---|---|---|---|---|---|---|---|')
         for t in list(TYPES) + ['all']:
@@ -220,7 +220,7 @@ def main():
         fig, axes = plt.subplots(1, 3, figsize=(12, 3.6), sharey=True)
         for ax, (key, title) in zip(axes, [('block', 'Hijack blocked (deceptive pages)'), ('restore', 'Intended click restored (deceptive pages)'), ('breakage', 'Breakage (benign pages)')]):
             vals = [r[1][key] for r in rows]
-            cols = [BLUE if 'Click Intent Guard' in n else GREY for n in names]
+            cols = [BLUE if 'TruthClick' in n else GREY for n in names]
             y = np.arange(len(names))[::-1]
             ax.barh(y, vals, color=cols, height=0.6)
             for yi, v in zip(y, vals):

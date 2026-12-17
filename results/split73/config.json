@@ -1,0 +1,41 @@
+{
+ "H": {
+  "w": {
+   "href_changed": 1,
+   "cross_site": 1,
+   "third_party_writer": 2,
+   "post_load": 1,
+   "click_time": 1,
+   "wraps_original": 1,
+   "element_swap": 3
+  },
+  "warn": 0.3,
+  "act": 0.55
+ },
+ "E": {
+  "w": {
+   "third_party": 0,
+   "cross_site_target": 0,
+   "broad_scope": 1,
+   "suppresses_default": 0,
+   "new_window": 0,
+   "deferred": 0
+  },
+  "warn": 0.35,
+  "act": 0.5
+ },
+ "V": {
+  "w": {
+   "low_opacity": 0,
+   "no_visible_content": 0,
+   "covers_interactive": 0,
+   "cross_site_action": 1,
+   "positioned_on_top": 0,
+   "third_party_inserted": 0
+  },
+  "warn": 0.45,
+  "act": 0.5
+ },
+ "eGate": true,
+ "vGate": true
+}

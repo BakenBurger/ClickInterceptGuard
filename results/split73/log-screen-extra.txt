@@ -1,0 +1,56 @@
+keep 17480 politika.rs -> ocmhood.com
+... checked 1000 (rank 33750), html 535, kept 1, dropped 187
+keep 41995 katfile.com -> cpm20.com exdynsrv.com [cat]
+... checked 2000 (rank 51135), html 1062, kept 2, dropped 282
+keep 54331 filmvandaag.nl -> adtraction.com [cat]
+keep 60767 katfile.co -> cpm20.com exdynsrv.com [cat]
+keep 67273 srbijasport.net -> adskeeper.com [cat]
+... checked 3000 (rank 68081), html 1643, kept 5, dropped 405
+keep 75483 animesdigital.org -> trafficbass.com [cat]
+keep 77344 dsport.bg -> gml-grp.com [cat]
+... checked 4000 (rank 80867), html 2213, kept 7, dropped 558
+keep 83367 animeallstar30.com -> popcash.net [cat]
+keep 84630 hdmp4mania2.com -> omg10.com obqj2.com [cat]
+keep 85950 mtl-novel.com -> adskeeper.com [cat]
+keep 85939 burningseries.ac -> achcdn.com [cat]
+keep 88737 instamod.app -> becorsolaom.com [cat]
+keep 89085 instmod.com -> becorsolaom.com [cat]
+... checked 5000 (rank 93380), html 2809, kept 13, dropped 730
+keep 97879 lelscan.net -> adskeeper.co.uk [cat]
+... checked 6000 (rank 106338), html 3428, kept 14, dropped 868
+keep 106391 klmanga.chat -> sowve.com [cat]
+keep 106393 klmanga.toys -> brightadnetwork.com [cat]
+keep 106392 klmanga.pink -> sowve.com [cat]
+keep 106394 klmanga.works -> sowve.com [cat]
+... checked 7000 (rank 123473), html 3992, kept 18, dropped 968
+keep 123121 streamruby.com -> magsrv.com pemsrv.com [cat]
+... checked 8000 (rank 141725), html 4532, kept 19, dropped 1066
+keep 152280 juragan.film -> yukclick.me [cat]
+keep 156907 katfile.biz -> cpm20.com exdynsrv.com [cat]
+keep 158750 apksum.com -> rtmark.net otieu.com [cat]
+... checked 9000 (rank 161002), html 5057, kept 22, dropped 1162
+keep 176538 arrowfilms.com -> zenaps.com [cat]
+... checked 10000 (rank 179027), html 5624, kept 23, dropped 1249
+keep 185769 mangayi.com -> magsrv.com pemsrv.com [cat]
+keep 190734 novelguide.com -> pvclouds.com [cat]
+keep 191318 klmanga.plus -> sowve.com [cat]
+... checked 11000 (rank 196685), html 6236, kept 26, dropped 1349
+keep 199430 smartpelis.tv -> sowve.com [cat]
+keep 202575 todaytvseries.one -> popcash.net hai8g.com [cat]
+keep 208029 planetcinema.co.il -> advertserve.com [cat]
+keep 210182 cinemacity.bg -> advertserve.com [cat]
+... checked 12000 (rank 213562), html 6859, kept 30, dropped 1455
+keep 215110 episodebd.com -> popcash.net pemsrv.com exdynsrv.com exosrv.com exoclick.com opoxv.com [cat]
+keep 216633 paglu-game.in -> asiafilm.org [cat]
+keep 219220 ahdaf-kooora.net -> adcash.com [cat]
+keep 219864 animeotk.com -> realsrv.com [cat]
+keep 219921 devilnovels.com -> adskeeper.com [cat]
+keep 226227 torrentkitty.tv -> trmobc.com [cat]
+... checked 13000 (rank 227957), html 7461, kept 36, dropped 1594
+keep 234897 filmyhit.com -> brightadnetwork.com [cat]
+keep 236063 ridomovies.org -> adskeeper.com [cat]
+... checked 14000 (rank 242659), html 8005, kept 38, dropped 1711
+... checked 15000 (rank 259890), html 8536, kept 38, dropped 1821
+... checked 16000 (rank 278559), html 9068, kept 38, dropped 1910
+keep 278559 filespace.com -> zedo.com [cat]
+keep 292232 torrentkitty.net -> trmobc.com [cat]

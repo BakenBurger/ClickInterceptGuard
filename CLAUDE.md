@@ -1,0 +1,29 @@
+# Project state (read this first)
+
+Shared notes so every Claude working on this folder (VS Code, claude.ai project) stays in sync. Last updated 2026-12-11 by the claude.ai project. Update this file when you change something below.
+
+## Current settings (do not change without the user)
+- **Weights in use: 7:3 pilot/test split**, from `results/split73/config.json`. `extension/config.js` must hold the same H/E/V weights.
+- `extension/config.js` must also keep `"mode": "enforce"`, `"eGate": true`, `"vGate": true` and **`"hover": true`** (this setting turns on the Alt-key info tooltip). Don't regenerate config.js from config.json without adding these back.
+- Old weights are backed up in `results/split73/config-old-weights.js`. `results/config.json` is the OLD (pre-7:3) config; don't use it for new runs.
+- **No adult sites in any run**, automated or manual (user's rule). Gambling/betting sites are avoided too.
+
+## Current real-world results (the only ones the poster uses)
+- Source: `results/split73/` (adsites-s73-adheavy.json, adsites-s73-adheavy-extra.json, realsites-s73-normal.json). Site list: `results/split73/sites-114.csv`.
+- 114 sites (64 ad-heavy + 50 normal), 276 clicks, 13 hijacked on 9 sites. Blocked 6/13, restored 6/13, breakage 1/154, false alarms 0/109 on normal sites.
+- Precision 0.800, recall 0.632, F1 0.706, FPR 0.012, FNR 0.368 (a block of a known EasyList ad domain counts as a hijack). Strict: F1 0.429, FPR 0.034, FNR 0.538.
+- The older v3.1 numbers (v3.1: 41/42, F1 0.956; removed from the repo) are **superseded**. Don't use them.
+
+## Manual test
+- Sheet: `..\..\manual-test-30-v2.xlsx` (30 ad-heavy sites, one link each; "Metrics" tab computes manual vs automated).
+- First pass was done with the OLD weights by mistake. The user is redoing the "WITH ext" columns with the 7:3 weights (2026-12-11 evening). Previous answers are saved in the claude.ai project.
+
+## Poster
+- SPARK poster is due 2026-12-11, 11:59 PM MYT. The extension is called TruthClick on the poster. Table 1 was removed. Table 2 = the real-world results above; a manual vs automated table is being added.
+
+## Automated click-truth check (added 2026-12-11 evening, for the final report)
+- `eval/clicktruth.mjs` = automated version of the manual check (supervisor's request). Per click: original href (recorded at DOMContentLoaded), every URL reached without / with TruthClick (same tab, redirect hops, new tabs), truth label (hijack = a tab ends on another party than the clicked link), TruthClick indicators + score + decision. Output `results/clicktruth/<name>/clicks.csv`, `SUMMARY.md`, `evidence/` (JSON + screenshots per click). Uses `results/split73/config.json` by default and refuses adult domains.
+- Modes: `--list results/split73/sites-114.csv`, `--list data/manual30-links.csv --name manual30` (same 30 links as the manual test), `--bench all|pilot|test` (generated pages), `--merge a,b --out c` (join parallel runs). `eval/compare_manual.py <filled xlsx> <clicks.csv>` = manual vs automated, row by row.
+- Self-check on all 240 generated pages (`results/clicktruth/bench-all/`, evidence zipped as evidence-H/E/V.zip in that folder): automatic truth label agrees with the designed label 222/240; 114/114 hijacks found; the 18 disagreements are benign cross-domain pages (Eb6 share widget, Eb7 partner button, Hb7 regional store). The same run reproduces validation F1 0.903 (TP28 FP0 FN6 TN38) and training F1 0.873 exactly.
+- Write-up for the final report: `docs/CLICK-TRUTH-METHOD.md` (+ `docs/fig-clicktruth-pipeline.png`).
+- 2026-12-11 ~10 PM MYT: the user's first `manual30` run on the PC clicked only 2 of 30 links (old script gave no reason). Fixed: looser link matching, `not-clicked.csv` + screenshot with the reason, and a stand-in link (column `substituted_for`) when the sheet's link has rolled off the home page. A cloud run of the fixed script is in `results/clicktruth/manual30-cloud/` (29 clicks; vs the filled manual sheet: truth agreement 21/26, kappa 0.50, manual F1 0.824 vs automated 0.800). The PC run (`--name manual30`) should be redone with the fixed script.
