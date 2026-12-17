@@ -1,0 +1,2990 @@
+{
+ "tranco_list": "382KL",
+ "version": "v3.2",
+ "chrome": "159.0.8154.58",
+ "date": "2026-12-11T03:32:17.029Z",
+ "list": "fpsites-a.csv",
+ "k": 3,
+ "sites": [
+  {
+   "rank": 2042,
+   "domain": "hostpoint.ch",
+   "home": "https://www.hostpoint.ch/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.file-express.com/de/",
+      "href": "https://www.file-express.com/de/",
+      "text": "File Express",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.hostpoint.ch/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://file-express.com/de",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.hostpoint.ch/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://file-express.com/de",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://wa.me/41844040404",
+      "href": "https://wa.me/41844040404",
+      "text": "WhatsApp Mo–So, 8–18 Uhr",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.hostpoint.ch/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.hostpoint.ch/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/hostpoint/",
+      "href": "https://www.instagram.com/hostpoint/",
+      "text": "Instagram",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.hostpoint.ch/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.hostpoint.ch/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2045,
+   "domain": "intentiq.com",
+   "home": "https://www.intentiq.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "share",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/intent-iq/",
+      "href": "https://www.linkedin.com/company/intent-iq/",
+      "text": "Linkedin",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.intentiq.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.intentiq.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       0.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://exchangewire.secure-platform.com/2026/page/shortlist-2026",
+      "href": "https://exchangewire.secure-platform.com/2026/page/shortlist-2026",
+      "text": "",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.intentiq.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.intentiq.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       0.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://digiday.com/media/polyai-taboola-contentful-and-docusign-are-2026-digiday-technology-awards-winners/",
+      "href": "https://digiday.com/media/polyai-taboola-contentful-and-docusign-are-2026-digiday-technology-awards-winners/",
+      "text": "Intent IQ wins Best Sell-Side Programmatic Platform at the 2",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.intentiq.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.intentiq.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2047,
+   "domain": "railway.app",
+   "home": "https://railway.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://twitter.com/Railway",
+      "href": "https://twitter.com/Railway",
+      "text": "X",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://railway.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/Railway",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://railway.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/Railway",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://github.com/railwayapp",
+      "href": "https://github.com/railwayapp",
+      "text": "GitHub",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://railway.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://github.com/railwayapp",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://railway.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://github.com/railwayapp",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2049,
+   "domain": "ninjarmm.com",
+   "home": "https://www.ninjaone.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://app.ninjarmm.com/apidocs/",
+      "href": "https://app.ninjarmm.com/apidocs/",
+      "text": "Developer API",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://app.ninjarmm.com/apidocs/?__utma=61512243.466384876.1796958741.1796958742.1796958742.1&__utmb=61512243.0.10.1796958742&__utmc=61512243&__utmx=-&__utmz=61512243.1796958742.1.1.utmcsr&__utmv=-&__utmk=62087147&links.active=core",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://app.ninjarmm.com/apidocs/?__utma=61512243.1460173333.1796958751.1796958752.1796958752.1&__utmb=61512243.0.10.1796958752&__utmc=61512243&__utmx=-&__utmz=61512243.1796958752.1.1.utmcsr&__utmv=-&__utmk=66786281&links.active=core",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/ninjaone",
+      "href": "https://www.linkedin.com/company/ninjaone",
+      "text": "Linkedin-in",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ninjaone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/ninjaone",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ninjaone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/ninjaone",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.youtube.com/@NinjaOne",
+      "href": "https://www.youtube.com/@NinjaOne",
+      "text": "Youtube",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ninjaone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.youtube.com/@NinjaOne",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ninjaone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.youtube.com/@NinjaOne",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2050,
+   "domain": "segment.io",
+   "home": "https://www.twilio.com/en-us/segment",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://chatgpt.com/?q=Give%20me%20an%20easy-to-understand%20breakdown%20of%20this%20page%20https://www.twilio.com/en-us/segment.%20Explain%20its%20main%20purpose,%20key%20offerings,%20and%20most%20important%20takeaways.%20Use%20https://www.twilio.com/en-us/segment%20as%20the%20primary%20source.",
+      "href": "https://chatgpt.com/?q=Give%20me%20an%20easy-to-understand%20breakdown%20of%20this%20page%20https://www.twilio.com/en-us/segment.%20Explain%20its%20main%20purpose,%20key%20offerings,%20and%20most%20important%20takeaways.%20Use%20https://www.twilio.com/en-us/segment%20as%20the%20primary%20source.",
+      "text": "Get a summary from ChatGPT",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.twilio.com/en-us/segment",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://chatgpt.com/uc/6b1b6a62-2f60-83ea-a9a4-1fdbcea280ff",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.twilio.com/en-us/segment",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://chatgpt.com/uc/6b1b6a6e-5d18-83ea-b129-288dc7bd64e3",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://github.com/segmentio",
+      "href": "https://github.com/segmentio",
+      "text": "GitHub",
+      "target": "_self"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/segmentio",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/segmentio",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.google.com/search?udm=50&aep=11&q=Give%20me%20an%20easy-to-understand%20breakdown%20of%20this%20page%20https://www.twilio.com/en-us/segment.%20Explain%20its%20main%20purpose,%20key%20offerings,%20and%20most%20important%20takeaways.%20Use%20https://www.twilio.com/en-us/segment%20as%20the%20primary%20source.",
+      "href": "https://www.google.com/search?udm=50&aep=11&q=Give%20me%20an%20easy-to-understand%20breakdown%20of%20this%20page%20https://www.twilio.com/en-us/segment.%20Explain%20its%20main%20purpose,%20key%20offerings,%20and%20most%20important%20takeaways.%20Use%20https://www.twilio.com/en-us/segment%20as%20the%20primary%20source.",
+      "text": "Get a summary from Gemini",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.twilio.com/en-us/segment",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fudm%3D50%26aep%3D11%26q%3DGive%2520me%2520an%2520easy-to-understand%2520breakdown%2520of%2520this%2520page%2520https://www.twilio.com/en-us/segment.%2520Explain%2520its%2520main%2520purpose,%2520key%2520offerings,%2520and%2520most%2520important%2520takeaways.%2520Use%2520https://www.twilio.com/en-us/segment%2520as%2520the%2520primary%2520source.%26sei%3DjGoba8zZNbuqhvcP-_ScwQY&q=EhAgAQ0IAMLeUOE4xIfIi0XCGI3V7dgGIjAH--H4jMMV7i9MJ0N5lrHphh0JHBG2BdCRLpJvwR3JHE3wvNs2F-WfHGsPo2tgtqIyAVJaAUNgubjUjce62MNQ",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.twilio.com/en-us/segment",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fudm%3D50%26aep%3D11%26q%3DGive%2520me%2520an%2520easy-to-understand%2520breakdown%2520of%2520this%2520page%2520https://www.twilio.com/en-us/segment.%2520Explain%2520its%2520main%2520purpose,%2520key%2520offerings,%2520and%2520most%2520important%2520takeaways.%2520Use%2520https://www.twilio.com/en-us/segment%2520as%2520the%2520primary%2520source.%26sei%3Dl2oba8KmGbmehvcP48C6wQk&q=EhAgAQ0IAMLeUOE4xIfIi0XCGJfV7dgGIjDX3Ap769nwrHsdjBTBDJ8oPIuKR83FDMMuqXE5BIt0IH_VFL00n68fkHVVNrcVPhgyAVJaAUNg3sHqhpaL7LN-",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2051,
+   "domain": "crowdstrike.com",
+   "home": "https://www.crowdstrike.com/en-us/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "share",
+      "tag": "a",
+      "raw": "https://x.com/intent/follow?screen_name=CrowdStrike",
+      "href": "https://x.com/intent/follow?screen_name=CrowdStrike",
+      "text": "cmp-social-links__link",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.crowdstrike.com/en-us/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/CrowdStrike?_intent=follow",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.crowdstrike.com/en-us/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/CrowdStrike?_intent=follow",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/crowdstrike",
+      "href": "https://www.linkedin.com/company/crowdstrike",
+      "text": "cmp-social-links__link",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.crowdstrike.com/en-us/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/crowdstrike",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.crowdstrike.com/en-us/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/crowdstrike",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       4.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/crowdstrike/?hl=en",
+      "href": "https://www.instagram.com/crowdstrike/?hl=en",
+      "text": "cmp-social-links__link",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.crowdstrike.com/en-us/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.instagram.com/crowdstrike/?hl=en",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.crowdstrike.com/en-us/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.instagram.com/crowdstrike/?hl=en",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2055,
+   "domain": "xinhuanet.com",
+   "home": "https://www.xinhuanet.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "//www.news.cn/xinhuashe/",
+      "href": "https://www.news.cn/xinhuashe/",
+      "text": "关于新华社",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xinhuanet.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.news.cn/xinhuashe/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xinhuanet.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.news.cn/xinhuashe/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.12377.cn/",
+      "href": "https://www.12377.cn/",
+      "text": "网络举报专区",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xinhuanet.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.12377.cn/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xinhuanet.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.12377.cn/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.xinhuayudian.cn/",
+      "href": "https://www.xinhuayudian.cn/",
+      "text": "新华语典",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xinhuanet.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.xinhuayudian.cn/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.xinhuanet.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.xinhuayudian.cn/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2057,
+   "domain": "meetup.com",
+   "home": "https://www.meetup.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://bndspn.com/join-meetup",
+      "href": "https://bndspn.com/join-meetup",
+      "text": "Careers",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.meetup.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.meetup.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/meetup/",
+      "href": "https://www.facebook.com/meetup/",
+      "text": "Meetup on Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.meetup.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/meetup/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.meetup.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/meetup/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://x.com/Meetup/",
+      "href": "https://x.com/Meetup/",
+      "text": "Meetup on X",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.meetup.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/Meetup",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.meetup.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/Meetup",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       5.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2061,
+   "domain": "google.it",
+   "home": "https://www.google.com/?zx=1796959179748",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.google.com.my/intl/en/about/products",
+      "href": "https://www.google.com.my/intl/en/about/products",
+      "text": "Google apps",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.google.com/?zx=1796959183762",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.google.com/?zx=1796959193601",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       2.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://about.google/?utm_source=google-MY&utm_medium=referral&utm_campaign=hp-footer&fg=1",
+      "href": "https://about.google/?utm_source=google-MY&utm_medium=referral&utm_campaign=hp-footer&fg=1",
+      "text": "About",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://about.google/?utm_source=google-MY&utm_medium=referral&utm_campaign=hp-footer&fg=1",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://about.google/?utm_source=google-MY&utm_medium=referral&utm_campaign=hp-footer&fg=1",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2062,
+   "domain": "mongodb.com",
+   "home": "https://www.mongodb.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://vercel.com/home",
+      "href": "https://vercel.com/home",
+      "text": "Vercel logo",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.mongodb.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.mongodb.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://github.com/mongodb",
+      "href": "https://github.com/mongodb",
+      "text": "GitHub",
+      "target": "_self"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/mongodb",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/mongodb",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.ibm.com/us-en",
+      "href": "https://www.ibm.com/us-en",
+      "text": "IBM logo",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.mongodb.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.mongodb.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2063,
+   "domain": "scientificamerican.com",
+   "home": "https://www.scientificamerican.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.labxmediagroup.com",
+      "href": "https://www.labxmediagroup.com/",
+      "text": "www.labxmediagroup.com",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.scientificamerican.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.labxmediagroup.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.scientificamerican.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.labxmediagroup.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/ScientificAmerican",
+      "href": "https://www.facebook.com/ScientificAmerican",
+      "text": "Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.scientificamerican.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/ScientificAmerican",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.scientificamerican.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/ScientificAmerican",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/scientific_american/?hl=en",
+      "href": "https://www.instagram.com/scientific_american/?hl=en",
+      "text": "Instagram",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.scientificamerican.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.instagram.com/scientific_american/?hl=en",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.scientificamerican.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.instagram.com/scientific_american/?hl=en",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2065,
+   "domain": "vice.com",
+   "home": "https://www.vice.com/en/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.instagram.com/vice",
+      "href": "https://www.instagram.com/vice",
+      "text": "Instagram",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.instagram.com/vice",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.instagram.com/vice",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.tiktok.com/@vice",
+      "href": "https://www.tiktok.com/@vice",
+      "text": "TikTok",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.tiktok.com/@vice",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.tiktok.com/@vice",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.youtube.com/user/vice",
+      "href": "https://www.youtube.com/user/vice",
+      "text": "YouTube",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.youtube.com/user/vice",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.youtube.com/user/vice",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2066,
+   "domain": "ssl.com",
+   "home": "https://www.ssl.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/ssl-com/",
+      "href": "https://www.linkedin.com/company/ssl-com/",
+      "text": "Visit us on LinkedIn (Opens in new window)",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ssl.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/ssl-com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ssl.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/ssl-com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.postman.com/sslcom",
+      "href": "https://www.postman.com/sslcom",
+      "text": "Postman API",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.postman.com/sslcom",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.postman.com/sslcom",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       4.1
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://x.com/sslcorp",
+      "href": "https://x.com/sslcorp",
+      "text": "Visit us on X (Opens in new window)",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ssl.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ssl.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2067,
+   "domain": "loopia.se",
+   "home": "https://www.loopia.se/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://secareers.team.blue/",
+      "href": "https://secareers.team.blue/",
+      "text": "Jobba på Loopia",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.loopia.se/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://secareers.team.blue/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.loopia.se/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://secareers.team.blue/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.loopia.no",
+      "href": "https://www.loopia.no/",
+      "text": "",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.loopia.no/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.loopia.no/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.driftbloggen.se",
+      "href": "https://www.driftbloggen.se/",
+      "text": "Driftstatus",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.loopia.se/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.loopia.se/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2069,
+   "domain": "npmjs.com",
+   "home": "https://www.npmjs.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://github.com/npm",
+      "href": "https://github.com/npm",
+      "text": "Visit npm GitHub page",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.npmjs.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://github.com/npm",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.npmjs.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://github.com/npm",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.1
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "http://status.npmjs.org/",
+      "href": "http://status.npmjs.org/",
+      "text": "Status",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://status.npmjs.org/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://status.npmjs.org/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://github.blog/tag/npm/",
+      "href": "https://github.blog/tag/npm/",
+      "text": "Blog",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://blog.github.com/tag/npm/",
+        "main": true,
+        "kind": "other"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://blog.github.com/tag/npm/",
+        "main": true,
+        "kind": "other"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2070,
+   "domain": "iqiyi.com",
+   "home": "https://www.iqiyi.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "//beian.miit.gov.cn/",
+      "href": "https://beian.miit.gov.cn/",
+      "text": "京ICP备11032965号",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.iqiyi.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://beian.miit.gov.cn/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.iqiyi.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://beian.miit.gov.cn/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "//pic1.iqiyipic.com/lequ/common/lego/20241017/22687cf434364db09a32a05d568de2e0.jpg",
+      "href": "https://pic1.iqiyipic.com/lequ/common/lego/20241017/22687cf434364db09a32a05d568de2e0.jpg",
+      "text": "信息网络传播视听节目许可证",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.iqiyi.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://pic1.iqiyipic.com/lequ/common/lego/20241017/22687cf434364db09a32a05d568de2e0.jpg",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.iqiyi.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://pic1.iqiyipic.com/lequ/common/lego/20241017/22687cf434364db09a32a05d568de2e0.jpg",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2073,
+   "domain": "oreilly.com",
+   "home": "https://www.oreilly.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://oreillyradar.substack.com/",
+      "href": "https://oreillyradar.substack.com/",
+      "text": "Substack",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.oreilly.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://oreillyradar.substack.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.oreilly.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://oreillyradar.substack.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.oreilly.co.jp/index.shtml",
+      "href": "https://www.oreilly.co.jp/index.shtml",
+      "text": "Japan",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.oreilly.co.jp/index.shtml",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.oreilly.co.jp/index.shtml",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/in/addyosmani/",
+      "href": "https://www.linkedin.com/in/addyosmani/",
+      "text": "Addy Osmani on LinkedIn",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.oreilly.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/in/addyosmani",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.oreilly.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/in/addyosmani",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2075,
+   "domain": "stripe.network",
+   "home": "https://stripe.com/en-my",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://github.com/stripe",
+      "href": "https://github.com/stripe",
+      "text": "View Stripe's GitHub",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/stripe",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/stripe",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.youtube.com/watch?v=eMSqlQMk480",
+      "href": "https://www.youtube.com/watch?v=eMSqlQMk480",
+      "text": "Watch Tobi Lütke and John Collison conversation",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://stripe.com/en-my",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://stripe.com/en-my",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://worksinprogress.co/",
+      "href": "https://worksinprogress.co/",
+      "text": "Works in Progress",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://worksinprogress.co/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://worksinprogress.co/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "unusable": [
+  {
+   "rank": 2041,
+   "domain": "julydns.com",
+   "why": "no cross-site link or share button"
+  },
+  {
+   "rank": 2043,
+   "domain": "dhl.com",
+   "home": "https://www.dhl.com/my-en/home.html?locale=true",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://dhlexpresscommerce.com",
+      "href": "https://dhlexpresscommerce.com/",
+      "text": "DHL Express Commerce Solution",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.dhl.com/my-en/home.html?locale=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.dhl.com/my-en/home.html?locale=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://vantage.dhlecs.com/",
+      "href": "https://vantage.dhlecs.com/",
+      "text": "cmp-list__item-link cmp-list__item-link--external",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.dhl.com/my-en/home.html?locale=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.dhl.com/my-en/home.html?locale=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://amer1.ax4.com/ax4/index.jsp?ID=1856172",
+      "href": "https://amer1.ax4.com/ax4/index.jsp?ID=1856172",
+      "text": "cmp-list__item-link cmp-list__item-link--external",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.dhl.com/my-en/home.html?locale=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.dhl.com/my-en/home.html?locale=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2053,
+   "domain": "semanticscholar.org",
+   "home": "https://www.semanticscholar.org/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://allenai.org/privacy-policy/2025-02-19?__hstc=132950225.cf56adb47441e834721f738232488f7b.1796958970476.1796958970476.1796958970476.1&__hssc=132950225.1.1796958970476&__hsfp=029dea843fdc27fc14e784795ba9c34a",
+      "href": "https://allenai.org/privacy-policy/2025-02-19?__hstc=132950225.cf56adb47441e834721f738232488f7b.1796958970476.1796958970476.1796958970476.1&__hssc=132950225.1.1796958970476&__hsfp=029dea843fdc27fc14e784795ba9c34a",
+      "text": "Privacy Policy",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.semanticscholar.org/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.semanticscholar.org/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2058,
+   "domain": "lego.com",
+   "home": "https://www.lego.com/en-my?age-gate=grown_up&consent-modal=show",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/LEGO/",
+      "href": "https://www.facebook.com/LEGO/",
+      "text": "",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.lego.com/en-my?age-gate=grown_up&consent-modal=show",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.lego.com/en-my?age-gate=grown_up&consent-modal=show",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://learningthroughplay.com/",
+      "href": "https://learningthroughplay.com/",
+      "text": "LEGO Foundation",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.lego.com/en-my?age-gate=grown_up&consent-modal=show",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.lego.com/en-my?age-gate=grown_up&consent-modal=show",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/lego",
+      "href": "https://www.instagram.com/lego",
+      "text": "",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.lego.com/en-my?age-gate=grown_up&consent-modal=show",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.lego.com/en-my?age-gate=grown_up&consent-modal=show",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2060,
+   "domain": "acrobat.com",
+   "why": "no cross-site link or share button"
+  },
+  {
+   "rank": 2071,
+   "domain": "adswizz.com",
+   "home": "https://www.adswizz.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/adswizz-com/",
+      "href": "https://www.linkedin.com/company/adswizz-com/",
+      "text": "AdsWizz on Linkedin",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.adswizz.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.adswizz.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://privacyportal.onetrust.com/webform/613d75ce-3c5b-4623-bcef-a0d3694b4214/5d4c0df7-4981-40cd-b9b0-00fa325d444f",
+      "href": "https://privacyportal.onetrust.com/webform/613d75ce-3c5b-4623-bcef-a0d3694b4214/5d4c0df7-4981-40cd-b9b0-00fa325d444f",
+      "text": "Your Privacy Choices",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.adswizz.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.adswizz.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/adswizz",
+      "href": "https://www.facebook.com/adswizz",
+      "text": "Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.adswizz.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.adswizz.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2076,
+   "domain": "broadcom.com",
+   "home": "https://www.broadcom.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/broadcom",
+      "href": "https://www.linkedin.com/company/broadcom",
+      "text": "LinkedIn (opens to new window)",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.broadcom.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.broadcom.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://x.com/Broadcom",
+      "href": "https://x.com/Broadcom",
+      "text": "Twitter (opens to new window)",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.broadcom.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.broadcom.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.youtube.com/user/BroadcomCorporation",
+      "href": "https://www.youtube.com/user/BroadcomCorporation",
+      "text": "YouTube (opens to new window)",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.broadcom.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.broadcom.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  }
+ ]
+}

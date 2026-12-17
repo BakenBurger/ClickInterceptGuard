@@ -1,0 +1,115 @@
+site,type,tranco_rank,clicks_compared,hijacked_without_extension,hijacked_clicks,blocked_by_TruthClick,missed,blocks_on_no_ad_clicks,TruthClick_outcome
+liteapks.com,ad-heavy,1497,3,N,0,0,0,0,"no hijack, no action"
+dogdrip.net,ad-heavy,1558,3,N,0,0,0,0,"no hijack, no action"
+euronews.com,ad-heavy,1946,3,N,0,0,0,0,"no hijack, no action"
+slate.com,ad-heavy,2545,3,N,0,0,0,0,"no hijack, no action"
+hola.org,ad-heavy,5053,3,N,0,0,0,0,"no hijack, no action"
+nationalpost.com,ad-heavy,5557,3,N,0,0,0,0,"no hijack, no action"
+nova.rs,ad-heavy,5889,3,N,0,0,0,0,"no hijack, no action"
+thenation.com,ad-heavy,6628,3,N,0,0,0,0,"no hijack, no action"
+n1info.rs,ad-heavy,7255,3,N,0,0,0,0,"no hijack, no action"
+ilbe.com,ad-heavy,8934,3,N,0,0,0,0,"no hijack, no action"
+indiarace.com,ad-heavy,9830,3,N,0,0,0,0,"no hijack, no action"
+naijaprey.tv,ad-heavy,9867,2,N,0,0,0,0,"no hijack, no action"
+gumtree.com,ad-heavy,10078,3,N,0,0,0,0,"no hijack, no action"
+animevost.org,ad-heavy,10111,3,N,0,0,0,0,"no hijack, no action"
+77w19.com,ad-heavy,10167,3,N,0,0,0,0,"no hijack, no action"
+manwa.me,ad-heavy,10532,3,Y,2,2,0,1,blocked 2/2 hijacks; 1 block(s) on clicks with no ad seen without extension
+babu88q.com,ad-heavy,10533,3,N,0,0,0,0,"no hijack, no action"
+financialpost.com,ad-heavy,11086,3,N,0,0,0,0,"no hijack, no action"
+penguin.co.uk,ad-heavy,12409,3,N,0,0,0,0,"no hijack, no action"
+vancouversun.com,ad-heavy,13325,3,N,0,0,0,0,"no hijack, no action"
+premiumtimesng.com,ad-heavy,13619,3,N,0,0,0,0,"no hijack, no action"
+torontosun.com,ad-heavy,14299,3,N,0,0,0,0,"no hijack, no action"
+flyfrontier.com,ad-heavy,15250,1,N,0,0,0,0,"no hijack, no action"
+canada.com,ad-heavy,15651,2,N,0,0,0,0,"no hijack, no action"
+robbreport.com,ad-heavy,16242,3,N,0,0,0,0,"no hijack, no action"
+politika.rs,ad-heavy,17480,3,N,0,0,0,0,"no hijack, no action"
+katfile.com,ad-heavy,41995,1,N,0,0,0,0,"no hijack, no action"
+filmvandaag.nl,ad-heavy,54331,3,N,0,0,0,0,"no hijack, no action"
+srbijasport.net,ad-heavy,67273,3,N,0,0,0,0,"no hijack, no action"
+animesdigital.org,ad-heavy,75483,3,N,0,0,0,0,"no hijack, no action"
+dsport.bg,ad-heavy,77344,2,N,0,0,0,0,"no hijack, no action"
+animeallstar30.com,ad-heavy,83367,3,Y,2,2,0,1,blocked 2/2 hijacks; 1 block(s) on clicks with no ad seen without extension
+mtl-novel.com,ad-heavy,85950,3,N,0,0,0,0,"no hijack, no action"
+klmanga.chat,ad-heavy,106391,3,N,0,0,0,0,"no hijack, no action"
+streamruby.com,ad-heavy,123121,1,N,0,0,0,0,"no hijack, no action"
+apksum.com,ad-heavy,158750,3,Y,1,0,1,0,blocked 0/1 hijacks
+mangayi.com,ad-heavy,185769,3,Y,1,1,0,2,blocked 1/1 hijacks; 2 block(s) on clicks with no ad seen without extension
+novelguide.com,ad-heavy,190734,2,N,0,0,0,0,"no hijack, no action"
+smartpelis.tv,ad-heavy,199430,2,N,0,0,0,0,"no hijack, no action"
+todaytvseries.one,ad-heavy,202575,3,Y,1,0,1,0,blocked 0/1 hijacks
+planetcinema.co.il,ad-heavy,208029,3,N,0,0,0,0,"no hijack, no action"
+cinemacity.bg,ad-heavy,210182,3,N,0,0,0,0,"no hijack, no action"
+episodebd.com,ad-heavy,215110,1,N,0,0,0,1,1 block(s) on clicks with no ad seen without extension
+devilnovels.com,ad-heavy,219921,3,N,0,0,0,3,3 block(s) on clicks with no ad seen without extension
+torrentkitty.tv,ad-heavy,226227,2,N,0,0,0,0,"no hijack, no action"
+filmyhit.com,ad-heavy,234897,1,N,0,0,0,0,"no hijack, no action"
+ridomovies.org,ad-heavy,236063,1,N,0,0,0,0,"no hijack, no action"
+mygametables.com,ad-heavy,302266,1,N,0,0,0,0,"no hijack, no action"
+watchlakorn.in,ad-heavy,386887,3,N,0,0,0,0,"no hijack, no action"
+paintballsports.de,ad-heavy,387884,3,N,0,0,0,0,"no hijack, no action"
+thefitville.uk,ad-heavy,393792,3,N,0,0,0,0,"no hijack, no action"
+slushtv.com,ad-heavy,430471,3,N,0,0,0,0,"no hijack, no action"
+cappingthegame.com,ad-heavy,463085,3,N,0,0,0,0,"no hijack, no action"
+worldofmods.ru,ad-heavy,467923,3,N,0,0,0,0,"no hijack, no action"
+freetogame.com,ad-heavy,496753,1,N,0,0,0,0,"no hijack, no action"
+comichubfree.com,ad-heavy,506309,3,Y,2,1,1,1,blocked 1/2 hijacks; 1 block(s) on clicks with no ad seen without extension
+farsi4hd.com,ad-heavy,523825,2,Y,1,0,1,0,blocked 0/1 hijacks
+youmodo.shop,ad-heavy,524088,3,N,0,0,0,0,"no hijack, no action"
+shademanga.com,ad-heavy,556139,3,N,0,0,0,0,"no hijack, no action"
+filmezek.com,ad-heavy,573264,3,N,0,0,0,0,"no hijack, no action"
+torfiles.ru,ad-heavy,573543,2,N,0,0,0,0,"no hijack, no action"
+fsharetv.com,ad-heavy,612558,3,Y,1,0,1,0,blocked 0/1 hijacks
+moviebaztv.com,ad-heavy,618166,3,Y,2,0,2,0,blocked 0/2 hijacks
+everycrack.com,ad-heavy,629468,2,N,0,0,0,0,"no hijack, no action"
+julydns.com,normal,2041,1,N,0,0,0,0,no false alarm
+hostpoint.ch,normal,2042,3,N,0,0,0,0,no false alarm
+dhl.com,normal,2043,2,N,0,0,0,0,no false alarm
+intentiq.com,normal,2045,1,N,0,0,0,0,no false alarm
+railway.app,normal,2047,3,N,0,0,0,0,no false alarm
+ninjarmm.com,normal,2049,3,N,0,0,0,0,no false alarm
+segment.io,normal,2050,3,N,0,0,0,0,no false alarm
+crowdstrike.com,normal,2051,3,N,0,0,0,0,no false alarm
+semanticscholar.org,normal,2053,0,N,0,0,0,0,no false alarm
+xinhuanet.com,normal,2055,3,N,0,0,0,0,no false alarm
+meetup.com,normal,2057,1,N,0,0,0,0,no false alarm
+lego.com,normal,2058,2,N,0,0,0,0,no false alarm
+acrobat.com,normal,2060,2,N,0,0,0,0,no false alarm
+google.it,normal,2061,2,N,0,0,0,0,no false alarm
+mongodb.com,normal,2062,3,N,0,0,0,0,no false alarm
+scientificamerican.com,normal,2063,3,N,0,0,0,0,no false alarm
+vice.com,normal,2065,2,N,0,0,0,0,no false alarm
+ssl.com,normal,2066,3,N,0,0,0,0,no false alarm
+loopia.se,normal,2067,2,N,0,0,0,0,no false alarm
+npmjs.com,normal,2069,3,N,0,0,0,0,no false alarm
+iqiyi.com,normal,2070,0,N,0,0,0,0,no false alarm
+adswizz.com,normal,2071,1,N,0,0,0,0,no false alarm
+oreilly.com,normal,2073,2,N,0,0,0,0,no false alarm
+stripe.network,normal,2075,1,N,0,0,0,0,no false alarm
+broadcom.com,normal,2076,3,N,0,0,0,0,no false alarm
+bing-pe.com,normal,2077,3,N,0,0,0,0,no false alarm
+coinbase.com,normal,2079,1,N,0,0,0,0,no false alarm
+udemy.com,normal,2082,0,N,0,0,0,0,no false alarm
+sony.com,normal,2083,3,N,0,0,0,0,no false alarm
+trip.com,normal,2084,3,N,0,0,0,0,no false alarm
+freebsd.org,normal,2085,2,N,0,0,0,0,no false alarm
+bls.gov,normal,2087,3,N,0,0,0,0,no false alarm
+mitre.org,normal,2089,3,N,0,0,0,0,no false alarm
+toasttab.com,normal,2091,3,N,0,0,0,0,no false alarm
+medal.tv,normal,2093,3,N,0,0,0,0,no false alarm
+mega.nz,normal,2094,2,N,0,0,0,0,no false alarm
+logitech.com,normal,2095,3,N,0,0,0,0,no false alarm
+tawk.to,normal,2096,3,N,0,0,0,0,no false alarm
+mindbox.ru,normal,2099,3,N,0,0,0,0,no false alarm
+vivox.com,normal,2100,3,N,0,0,0,0,no false alarm
+fb.watch,normal,2101,1,N,0,0,0,0,no false alarm
+datto.com,normal,2102,3,N,0,0,0,0,no false alarm
+ex.co,normal,2104,1,N,0,0,0,0,no false alarm
+m.me,normal,2106,2,N,0,0,0,0,no false alarm
+connatix.com,normal,2107,2,N,0,0,0,0,no false alarm
+thousandeyes.com,normal,2109,3,N,0,0,0,0,no false alarm
+ubnt.com,normal,2115,3,N,0,0,0,0,no false alarm
+evergage.com,normal,2116,1,N,0,0,0,0,no false alarm
+utoronto.ca,normal,2118,0,N,0,0,0,0,no false alarm
+feishu.cn,normal,2125,3,N,0,0,0,0,no false alarm

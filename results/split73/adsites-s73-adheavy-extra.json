@@ -1,0 +1,5403 @@
+{
+ "tranco_list": "382KL",
+ "version": "v3",
+ "chrome": "159.0.8154.58",
+ "date": "2026-12-11T06:53:19.862Z",
+ "selection": "# split73 extra ad-heavy pop-network sites; EasyList 202612101847; unused rows of adsites-candidates-adheavy.csv + Tranco 382KL ranks 18953-292501 (only domains with a category word, --catdomain); checked 16687, html 9419; strict adult/gambling/infra screen (eval/screen-adheavy-extra.mjs); category-matching sites first; then manual review: mirrors and 1 adult site removed (see -dropped.csv), retail/cinema/news sites moved last || pass 3: unused rows of adsites-candidates-adheavy.csv + Tranco 382KL ranks 292502-632727 (only domains with a category word, --catdomain) (same screen), mirrors/ambiguous removed by manual review, appended after the pass-2 sites\r",
+ "k": 3,
+ "group": "adheavy-extra",
+ "sites": [
+  {
+   "rank": 41995,
+   "domain": "katfile.com",
+   "popNetworks": [
+    "cpm20.com",
+    "exdynsrv.com\r"
+   ],
+   "ok": true,
+   "home": "https://katfile.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://katfile.com/make-money.html",
+      "href": "https://katfile.com/make-money.html",
+      "area": 4006.25,
+      "covered": false,
+      "text": "Make Money"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://katfile.com/make-money.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://katfile.com/make-money.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 67273,
+   "domain": "srbijasport.net",
+   "popNetworks": [
+    "adskeeper.com\r"
+   ],
+   "ok": true,
+   "home": "https://srbijasport.net/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/vest/zonske-lige/92786-pod-skenerom-zona-morava-josanica-dominirala-koricani-i-sloboda-predvode-pratioce-jedinstvo-i-bane-razocarali",
+      "href": "https://srbijasport.net/vest/zonske-lige/92786-pod-skenerom-zona-morava-josanica-dominirala-koricani-i-sloboda-predvode-pratioce-jedinstvo-i-bane-razocarali",
+      "area": 23589.84375,
+      "covered": false,
+      "text": "Pod skenerom Zona Morava: Jošanica domin"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://srbijasport.net/vest/zonske-lige/92786-pod-skenerom-zona-morava-josanica-dominirala-koricani-i-sloboda-predvode-pratioce-jedinstvo-i-bane-razocarali",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://srbijasport.net/vest/zonske-lige/92786-pod-skenerom-zona-morava-josanica-dominirala-koricani-i-sloboda-predvode-pratioce-jedinstvo-i-bane-razocarali",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/game/864768-radnicki-n-imt",
+      "href": "https://srbijasport.net/game/864768-radnicki-n-imt",
+      "area": 17664,
+      "covered": false,
+      "text": "Mozzart Bet Super liga Srbije\nZavršeno\nR"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://srbijasport.net/game/864768-radnicki-n-imt",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://srbijasport.net/game/864768-radnicki-n-imt",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/game/864765-ofk-beograd-cukaricki",
+      "href": "https://srbijasport.net/game/864765-ofk-beograd-cukaricki",
+      "area": 17664,
+      "covered": false,
+      "text": "Mozzart Bet Super liga Srbije\nZavršeno\nO"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://srbijasport.net/game/864765-ofk-beograd-cukaricki",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://srbijasport.net/game/864765-ofk-beograd-cukaricki",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 75483,
+   "domain": "animesdigital.org",
+   "popNetworks": [
+    "trafficbass.com\r"
+   ],
+   "ok": true,
+   "home": "https://animesdigital.org/index",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://animesdigital.org/video/a/140004/",
+      "href": "https://animesdigital.org/video/a/140004/",
+      "area": 73052.8125,
+      "covered": false,
+      "text": "HD\nTsuihou Sareta Tensei Juu Kishi wa Ga"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://animesdigital.org/video/a/140004/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://animesdigital.org/video/a/140004/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://animesdigital.org/video/a/140007/",
+      "href": "https://animesdigital.org/video/a/140007/",
+      "area": 67542.8125,
+      "covered": false,
+      "text": "HD\nDragon Ball Super: Beerus Dublado\nEPI"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://animesdigital.org/video/a/140007/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://animesdigital.org/video/a/140007/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://animesdigital.org/video/a/139962/",
+      "href": "https://animesdigital.org/video/a/139962/",
+      "area": 67542.8125,
+      "covered": false,
+      "text": "HD\nDragon Ball Super: Beerus\nEPISÓDIO 09"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://animesdigital.org/video/a/139962/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://animesdigital.org/video/a/139962/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 77344,
+   "domain": "dsport.bg",
+   "popNetworks": [
+    "gml-grp.com\r"
+   ],
+   "ok": true,
+   "home": "https://dsport.bg/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://dsport.bg/na-zivo-levski-lilestrom-sastavite~246800.html",
+      "href": "https://dsport.bg/na-zivo-levski-lilestrom-sastavite~246800.html",
+      "area": 33494.53125,
+      "covered": false,
+      "text": "От рая до ада и обратно! Левски с реми с"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://dsport.bg/na-zivo-levski-lilestrom-sastavite~246800.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "error": "page.goto: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://dsport.bg/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+     }
+    },
+    {
+     "link": {
+      "raw": "https://dsport.bg/na-zivo-kups-kuopio-cska-sastavi~246795.html",
+      "href": "https://dsport.bg/na-zivo-kups-kuopio-cska-sastavi~246795.html",
+      "area": 33494.53125,
+      "covered": false,
+      "text": "Лапоухов хвана дузпа, а ЦСКА изплаши Дяд"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://dsport.bg/na-zivo-kups-kuopio-cska-sastavi~246795.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://dsport.bg/na-zivo-kups-kuopio-cska-sastavi~246795.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://dsport.bg/hulio-velaskes-lipsvashe-ni-zralost-imashe-izlishna-panika-no-trabva-da-ocenavame-i-polozitelnite-nesta~246826.html",
+      "href": "https://dsport.bg/hulio-velaskes-lipsvashe-ni-zralost-imashe-izlishna-panika-no-trabva-da-ocenavame-i-polozitelnite-nesta~246826.html",
+      "area": 33494.53125,
+      "covered": false,
+      "text": "Хулио Веласкес: Липсваше ни зрялост, има"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://dsport.bg/hulio-velaskes-lipsvashe-ni-zralost-imashe-izlishna-panika-no-trabva-da-ocenavame-i-polozitelnite-nesta~246826.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://dsport.bg/hulio-velaskes-lipsvashe-ni-zralost-imashe-izlishna-panika-no-trabva-da-ocenavame-i-polozitelnite-nesta~246826.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 83367,
+   "domain": "animeallstar30.com",
+   "popNetworks": [
+    "popcash.net\r"
+   ],
+   "ok": true,
+   "home": "https://animeallstar30.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://animeallstar30.com/one-piece-manga-1202-espanol/",
+      "href": "https://animeallstar30.com/one-piece-manga-1202-espanol/",
+      "area": 7951.125,
+      "covered": false,
+      "text": "Leer: One Piece Manga 1202 Español"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.portugal.fr/Miguel-dAlte-laureat-du-prix-Jose-Saramago-2026.html?utm=colocoloco",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://animeallstar30.com/one-piece-manga-1202-espanol/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://animeallstar30.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://animeallstar30.com/one-piece-manga-1202-espanol/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "target": "http://p.asdfix.com/go/484097/730666/aHR0cHMlM0EvL2FuaW1lYWxsc3RhcjMwLmNvbS8=?cb=264808510093361.72",
+        "initiator": "https://cdn2.popcash.net/show.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://animeallstar30.com/kengan-omega-manga-381-espanol/",
+      "href": "https://animeallstar30.com/kengan-omega-manga-381-espanol/",
+      "area": 7951.125,
+      "covered": false,
+      "text": "Leer: Kengan Omega Manga 381 Español"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": true,
+        "kind": "blank"
+       },
+       {
+        "url": "https://animeallstar30.com/kengan-omega-manga-381-espanol/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://animeallstar30.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://animeallstar30.com/kengan-omega-manga-381-espanol/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "target": "http://p.asdfix.com/go/484097/730666/aHR0cHMlM0EvL2FuaW1lYWxsc3RhcjMwLmNvbS8=?cb=1639672930386407.8",
+        "initiator": "https://cdn2.popcash.net/show.js"
+       }
+      ],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://animeallstar30.com/wind-breaker-manga-238-espanol/",
+      "href": "https://animeallstar30.com/wind-breaker-manga-238-espanol/",
+      "area": 7951.125,
+      "covered": false,
+      "text": "Leer: Wind Breaker Manga 238 Español"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://vafvafnotif.com/static/wall.html",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://animeallstar30.com/wind-breaker-manga-238-espanol/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://animeallstar30.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://animeallstar30.com/wind-breaker-manga-238-espanol/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - redirect hijack blocked"
+      ],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "navigate",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 0,
+         "deferred": 1
+        },
+        "target": "http://p.asdfix.com/go/484097/730666/aHR0cHMlM0EvL2FuaW1lYWxsc3RhcjMwLmNvbS8=?cb=3610368400691391.5",
+        "initiator": "https://cdn2.popcash.net/show.js"
+       }
+      ],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 85950,
+   "domain": "mtl-novel.com",
+   "popNetworks": [
+    "adskeeper.com\r"
+   ],
+   "ok": true,
+   "home": "https://mtl-novel.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://mtl-novel.com/novel/the-chronicle-of-a-chemistry-phd-cultivating-immortality/",
+      "href": "https://mtl-novel.com/novel/the-chronicle-of-a-chemistry-phd-cultivating-immortality/",
+      "area": 23400,
+      "covered": false,
+      "text": "#1\nThe Chronicle of a Chemistry Phd Cult"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mtl-novel.com/novel/the-chronicle-of-a-chemistry-phd-cultivating-immortality/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mtl-novel.com/novel/the-chronicle-of-a-chemistry-phd-cultivating-immortality/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://mtl-novel.com/novel/douluo-continent-the-loyal-dog-of-the-clear-sky-sect-call-me-erlang-of-guankou/",
+      "href": "https://mtl-novel.com/novel/douluo-continent-the-loyal-dog-of-the-clear-sky-sect-call-me-erlang-of-guankou/",
+      "area": 23400,
+      "covered": false,
+      "text": "#2\nDouluo Continent: The Loyal Dog of th"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mtl-novel.com/novel/douluo-continent-the-loyal-dog-of-the-clear-sky-sect-call-me-erlang-of-guankou/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mtl-novel.com/novel/douluo-continent-the-loyal-dog-of-the-clear-sky-sect-call-me-erlang-of-guankou/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://mtl-novel.com/novel/i-actually-became-a-god-in-the-magical-world-by-giving-away-eggs/",
+      "href": "https://mtl-novel.com/novel/i-actually-became-a-god-in-the-magical-world-by-giving-away-eggs/",
+      "area": 23400,
+      "covered": false,
+      "text": "#3\nI Actually Became a God in the Magica"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mtl-novel.com/novel/i-actually-became-a-god-in-the-magical-world-by-giving-away-eggs/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mtl-novel.com/novel/i-actually-became-a-god-in-the-magical-world-by-giving-away-eggs/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       0.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 106391,
+   "domain": "klmanga.chat",
+   "popNetworks": [
+    "sowve.com\r"
+   ],
+   "ok": true,
+   "home": "https://klmanga.archi/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://klmanga.archi/manga-raw/%e5%85%83%e6%95%99%e3%81%88%e5%ad%90%e3%81%ae%e4%ba%8c%e3%83%8e%e7%80%ac%e3%81%95%e3%82%93-raw-free/",
+      "href": "https://klmanga.archi/manga-raw/%e5%85%83%e6%95%99%e3%81%88%e5%ad%90%e3%81%ae%e4%ba%8c%e3%83%8e%e7%80%ac%e3%81%95%e3%82%93-raw-free/",
+      "area": 62145.625,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://klmanga.archi/manga-raw/%e5%85%83%e6%95%99%e3%81%88%e5%ad%90%e3%81%ae%e4%ba%8c%e3%83%8e%e7%80%ac%e3%81%95%e3%82%93-raw-free/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://klmanga.archi/manga-raw/%e5%85%83%e6%95%99%e3%81%88%e5%ad%90%e3%81%ae%e4%ba%8c%e3%83%8e%e7%80%ac%e3%81%95%e3%82%93-raw-free/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://klmanga.archi/manga-raw/%e3%83%89%e5%a4%a9%e7%84%b6%e4%bb%a4%e5%ac%a2%e3%81%ae%e7%a9%8f%e3%82%84%e3%81%8b%e3%81%aa%e6%97%a5%e5%b8%b8-raw-free/",
+      "href": "https://klmanga.archi/manga-raw/%e3%83%89%e5%a4%a9%e7%84%b6%e4%bb%a4%e5%ac%a2%e3%81%ae%e7%a9%8f%e3%82%84%e3%81%8b%e3%81%aa%e6%97%a5%e5%b8%b8-raw-free/",
+      "area": 62145.625,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://klmanga.archi/manga-raw/%e3%83%89%e5%a4%a9%e7%84%b6%e4%bb%a4%e5%ac%a2%e3%81%ae%e7%a9%8f%e3%82%84%e3%81%8b%e3%81%aa%e6%97%a5%e5%b8%b8-raw-free/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://klmanga.archi/manga-raw/%e3%83%89%e5%a4%a9%e7%84%b6%e4%bb%a4%e5%ac%a2%e3%81%ae%e7%a9%8f%e3%82%84%e3%81%8b%e3%81%aa%e6%97%a5%e5%b8%b8-raw-free/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://klmanga.archi/manga-raw/%e6%84%9f%e6%83%85%e3%81%8c%e5%a4%a9%e5%80%99%e3%81%ab%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%82%8b%e7%89%b9%e6%ae%8a%e8%83%bd%e5%8a%9b%e6%8c%81%e3%81%a1%e4%bb%a4%e5%ac%a2%e3%81%af%e5%a9%9a%e7%b4%84/",
+      "href": "https://klmanga.archi/manga-raw/%e6%84%9f%e6%83%85%e3%81%8c%e5%a4%a9%e5%80%99%e3%81%ab%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%82%8b%e7%89%b9%e6%ae%8a%e8%83%bd%e5%8a%9b%e6%8c%81%e3%81%a1%e4%bb%a4%e5%ac%a2%e3%81%af%e5%a9%9a%e7%b4%84/",
+      "area": 62145.625,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://klmanga.archi/manga-raw/%e6%84%9f%e6%83%85%e3%81%8c%e5%a4%a9%e5%80%99%e3%81%ab%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%82%8b%e7%89%b9%e6%ae%8a%e8%83%bd%e5%8a%9b%e6%8c%81%e3%81%a1%e4%bb%a4%e5%ac%a2%e3%81%af%e5%a9%9a%e7%b4%84/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://klmanga.archi/manga-raw/%e6%84%9f%e6%83%85%e3%81%8c%e5%a4%a9%e5%80%99%e3%81%ab%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%82%8b%e7%89%b9%e6%ae%8a%e8%83%bd%e5%8a%9b%e6%8c%81%e3%81%a1%e4%bb%a4%e5%ac%a2%e3%81%af%e5%a9%9a%e7%b4%84/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 123121,
+   "domain": "streamruby.com",
+   "popNetworks": [
+    "magsrv.com",
+    "pemsrv.com\r"
+   ],
+   "ok": true,
+   "home": "https://streamruby.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/make_money",
+      "href": "https://streamruby.com/make_money",
+      "area": 10631.616943359375,
+      "covered": false,
+      "text": "View Earnings Rates"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://streamruby.com/make_money",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://streamruby.com/make_money",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 158750,
+   "domain": "apksum.com",
+   "popNetworks": [
+    "rtmark.net",
+    "otieu.com\r"
+   ],
+   "ok": true,
+   "home": "https://apksum.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/app/lenovo-launcher/com.lenovo.launcher",
+      "href": "https://apksum.com/app/lenovo-launcher/com.lenovo.launcher",
+      "area": 3250.5,
+      "covered": false,
+      "text": "Lenovo Launcher APK"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://shopee.com.my/shop/16532375?mmp_pid=an_12187750000&uls_trackid=57bcak3j00dv&utm_campaign=-&utm_content=aff_net1-1155134909560656573-12347303&utm_medium=affiliates&utm_source=an_12187750000&utm_term=fzb35b5cit3q",
+        "main": true,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://apksum.com/app/lenovo-launcher/com.lenovo.launcher",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/app/clash-of-clans/com.supercell.clashofclans",
+      "href": "https://apksum.com/app/clash-of-clans/com.supercell.clashofclans",
+      "area": 2897.25,
+      "covered": false,
+      "text": "Clash of Clans APK"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://apksum.com/app/clash-of-clans/com.supercell.clashofclans",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://apksum.com/app/clash-of-clans/com.supercell.clashofclans",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/app/pokétrack-cs/com.pokedev.poketrack",
+      "href": "https://apksum.com/app/pok%C3%A9track-cs/com.pokedev.poketrack",
+      "area": 2870.25,
+      "covered": false,
+      "text": "PokéTrack CS APK"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://apksum.com/app/pok%C3%A9track-cs/com.pokedev.poketrack",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://apksum.com/app/pok%C3%A9track-cs/com.pokedev.poketrack",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 185769,
+   "domain": "mangayi.com",
+   "popNetworks": [
+    "magsrv.com",
+    "pemsrv.com\r"
+   ],
+   "ok": true,
+   "home": "https://mangayi.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/read/black-clover/",
+      "href": "https://mangayi.com/read/black-clover/",
+      "area": 45926.04248046875,
+      "covered": false,
+      "text": "1\nBlack Clover"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mangayi.com/read/black-clover/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mangayi.com/read/black-clover/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5970806&type=8&p=https%3A%2F%2Fmangayi.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=245855629&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/read/overgeared-team-argo/",
+      "href": "https://mangayi.com/read/overgeared-team-argo/",
+      "area": 45926.04248046875,
+      "covered": false,
+      "text": "2\nOvergeared (Team Argo)"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mangayi.com/read/overgeared-team-argo/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mangayi.com/read/overgeared-team-argo/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5970806&type=8&p=https%3A%2F%2Fmangayi.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=625866158&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/read/jojos-bizarre-adventure-part-7-steel-ball-run-official-colored/",
+      "href": "https://mangayi.com/read/jojos-bizarre-adventure-part-7-steel-ball-run-official-colored/",
+      "area": 45926.04248046875,
+      "covered": false,
+      "text": "3\nJoJo's Bizarre Adventure Part 7 - Stee"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mangayi.com/read/jojos-bizarre-adventure-part-7-steel-ball-run-official-colored/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://store.steampowered.com/app/2139460/Once_Human/?gsid=1f1f5292ec16666c81da25d21912ddf9&gsc=1",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mangayi.com/read/jojos-bizarre-adventure-part-7-steel-ball-run-official-colored/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5970806&type=8&p=https%3A%2F%2Fmangayi.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=266320719&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       1.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 190734,
+   "domain": "novelguide.com",
+   "popNetworks": [
+    "pvclouds.com\r"
+   ],
+   "ok": true,
+   "home": "https://novelguide.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "http://www.studyhall.novelguide.com/find-teacher-rating",
+      "href": "http://www.studyhall.novelguide.com/find-teacher-rating",
+      "area": 8891.859375,
+      "covered": false,
+      "text": "Find Your Teacher's Rating"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://novelguide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://novelguide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.studyhall.novelguide.com/forums",
+      "href": "https://www.studyhall.novelguide.com/forums",
+      "area": 8891.859375,
+      "covered": false,
+      "text": "Novelguides Forums"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://novelguide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://novelguide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "http://www.homeworkhelp.novelguide.com/browse/all-questions",
+      "href": "http://www.homeworkhelp.novelguide.com/browse/all-questions",
+      "area": 7074.96875,
+      "covered": false,
+      "text": "Tutor's Market Place"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://novelguide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://novelguide.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 199430,
+   "domain": "smartpelis.tv",
+   "popNetworks": [
+    "sowve.com\r"
+   ],
+   "ok": true,
+   "home": "https://smartpelis.tv/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://smartpelis.tv/cartelera-peliculas/",
+      "href": "https://smartpelis.tv/cartelera-peliculas/",
+      "area": 2914.5,
+      "covered": false,
+      "text": "Peliculas"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://smartpelis.tv/cartelera-peliculas/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://smartpelis.tv/cartelera-peliculas/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://smartpelis.tv/cartelera-series/",
+      "href": "https://smartpelis.tv/cartelera-series/",
+      "area": 2019,
+      "covered": false,
+      "text": "Series"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://smartpelis.tv/cartelera-series/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://smartpelis.tv/cartelera-series/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 202575,
+   "domain": "todaytvseries.one",
+   "popNetworks": [
+    "popcash.net",
+    "hai8g.com\r"
+   ],
+   "ok": true,
+   "home": "https://todaytvseries.one/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://todaytvseries.one/how-to-bypass-url-shortner/",
+      "href": "https://todaytvseries.one/how-to-bypass-url-shortner/",
+      "area": 4743.8125,
+      "covered": false,
+      "text": "Learn how to download"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://todaytvseries.one/how-to-bypass-url-shortner/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://todaytvseries.one/how-to-bypass-url-shortner/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://todaytvseries.one/tvshows/georgie-mandys-first-marriage/",
+      "href": "https://todaytvseries.one/tvshows/georgie-mandys-first-marriage/",
+      "area": 3529.625,
+      "covered": false,
+      "text": "Georgie & Mandy’s First Marriage"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://todaytvseries.one/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.traveloka.com/id-id?clickref=1101lBjm3Iok&ch=RF6ywuB99Sb9Y8gwc1ES7Q&p1=aHR0cHM6Ly90cmF2ZWxva2EucHJmLmhuL2NsaWNrL2NhbXJlZjoxMDExbDU2TWt4L3B1YnJlZjowMWEyNjNiOTliYjk3Yjg0ODFhZDg2MTJmZjUzMWY0ZC9bcF9pZDoxMTAwbDEwMzU5XQ&ts=1796970338",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://todaytvseries.one/tvshows/georgie-mandys-first-marriage/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://todaytvseries.one/tvshows/tyler-perrys-sistas/",
+      "href": "https://todaytvseries.one/tvshows/tyler-perrys-sistas/",
+      "area": 1988.203125,
+      "covered": false,
+      "text": "Tyler Perrys Sistas"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://todaytvseries.one/tvshows/tyler-perrys-sistas/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://todaytvseries.one/tvshows/tyler-perrys-sistas/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 215110,
+   "domain": "episodebd.com",
+   "popNetworks": [
+    "popcash.net",
+    "pemsrv.com",
+    "exdynsrv.com",
+    "exosrv.com",
+    "exoclick.com",
+    "opoxv.com\r"
+   ],
+   "ok": true,
+   "home": "https://episodebd.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://episodebd.com/categorylist/40/Radio_Episode.html",
+      "href": "https://episodebd.com/categorylist/40/Radio_Episode.html",
+      "area": 15224.390625,
+      "covered": true,
+      "text": "Radio Program"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": true,
+        "kind": "blank"
+       },
+       {
+        "url": "https://episodebd.com/",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://episodebd.com/categorylist/40/Radio_Episode.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "target": "A#lke4"
+       }
+      ],
+      "costs": [
+       3.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 219921,
+   "domain": "devilnovels.com",
+   "popNetworks": [
+    "adskeeper.com\r"
+   ],
+   "ok": true,
+   "home": "https://devilnovels.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://devilnovels.com/esclavo-de-las-sombras/",
+      "href": "https://devilnovels.com/esclavo-de-las-sombras/",
+      "area": 37981.5625,
+      "covered": false,
+      "text": "#1\nEsclavo de las Sombras\n👁 8,999,403 v"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://devilnovels.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": false,
+        "kind": "blank"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://devilnovels.com/esclavo-de-las-sombras/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://werefilledwit.org/NDI0T2YLUUdyPwZ%2FBR4xAWBjOAJMZWIdB3Z6eiwwYlF8KiBXFFUtEgkCEj0DUA8FaRVZDwV5QF8PWiAQUV5VPEMGAlE8FlUXBn8CUURdIwhbRFEjFRJECX5IBwYafF4aBRI8EkcPBGkWRlwJf0BRX1ZyVhJGXStbBQcEd1ECBBI9Hk0PBX1eBG0Mf1YSW1osWwQUQXJLBhRSPFsFFEYqAAlaQDsWRxcHDkMGdBF9IFBXQiYKWl1CKgpHHFcgCxEAcmkCR0ZYcg5ARkQ8QwdzEX0gEQByKwNCW1ghCUJXWDxIV11ZalRyV0csClVEW2ICUR9YLhUZQVsiBEZTR2pUchRePBIJAhIqCEYPBGkKV0dVcgtbSF0jClUXBglTGgIRfVYcRV0hAltFR2pUBFxAalQEAwRhVhEBdmpUBEVdIVAAFwcNQwYCTHlSHRcGfwdEQlgqEVFQXyYSEQByelUDHAd5QwYCHCQOQF9YalR3FwZ%2FCl1ZUWpUBFVRLA1bGxF9VldaRiALURcGCVcBCxp%2FSAwDAXtIAQoRfVZHU1IuFF0XBglTBwUafFASQVEsFlhTQHIxXVxQIBFHFEcqBUReVTsQUUAJflYaAhI8A1dUQiNbEQAGCAlbVVgqQwYCdycUW19RalQGFwcNEBEBcGpUBgMBdkgEHAx%2BUwAcAXdDBgARfSURAARqVAZ8WztDBnR1ZiRGU1orQwYAEXwkQhcHC0MGAAxhVhoCGn9DBgARfSURAARqVAZxXD0JWVtBIkMGABF8JEIXBwtDBgAFel8aAhp3VwEGGnpeEQAGaRVRUVkgAlFeCWkSTlYJd0BBXlssWxJbUnJWElFAclMSUUAsWwUUayAOWHUJflENBA15XwEGAnZSBBRBOxQFDwR%2FXAQCDn9SEkdAPVQJABI6EkYBCX9AQUZGe1sEFEE7FAEPBGkTQEACclYSR0A9UQkCEjkHWFtQclc%3D",
+        "initiator": "https://d3q5i0g1zfzd69.cloudfront.net/?zgiqd=1508766"
+       }
+      ],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://devilnovels.com/martial-god-asura/",
+      "href": "https://devilnovels.com/martial-god-asura/",
+      "area": 37981.5625,
+      "covered": false,
+      "text": "#2\nMartial God Asura\n👁 3,906,975 vistas"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://devilnovels.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": false,
+        "kind": "blank"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://devilnovels.com/martial-god-asura/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://werefilledwit.org/STFqYVZ2UhlcGAwAXAMDLnUPCi4tVztQc3tzPjdvPnMEGRUfaRlHNytFV1FwO1QOXGdvQgdcZ38XAVw4JkcPDTc6FFhRMzpBC0RkeVUPFz8lXwUXMyVCTBdreB9ZVXh6CURWcDpFGVxmb0EYD2t5Fw8MNHQBTBU%2FLQxbVGZxBlxXcDtJE1xnewlaPm55AUwIOCoMWkcjdBxYRzA6DFtHJCxXVwkiPUEZRGUIFFgnc3t3DgQgIF0EDiAsXRlPNSZcT1MQb1UZFTp0WR4VJjoUWSBze3dPUxAtVBwIOideHAQ6Oh8JDjtsAywMNztFAwA6ZFYFBXsoQh8TN2wDLEc8OkVXUXAsXxhcZm9dCRQ3dFwFGz8lXQtEZA8ERFFzewFCFj8nVQUWJWwDWg8ibANaUGZnAU9SFGwDWhY%2FJwdeRGULFFhRLn8FQ0RkeVAaETosRg8DPSBFT1MQfAJdT2V%2FFFhRfiJZHgw6bAMpRGR5XQMKM2wDWgYzKloFSHN7AQkJJCZcD0RkDwBfWHh5H1JQY30fX1lzewEZADAoQwNEZA8EWVZ4egdMEjMqQQYAInRmAw8yJkYZRyUsUhoNNz1HDxNreAFEUXA6VAkHICUMT1NkDl4FBjosFFhRFSFDBQwzbANYRGULR09SEmwDWFBjcB9aT254BF5PY3EUWFNze3JPU2ZsA1gvOT0UWCcXYHMYADgtFFhTc3pzHERlDRRYU25nAURReHkUWFNze3JPU2ZsA1giPjteBwgjJBRYU3N6cxxEZQ0UWFNnfAhEUXhxAF9VeHwJT1Nkb0IPAjsmVQ8Na29FEAVrcRcfDTkqDEwIMHQBTAIidARMAiIqDFtHCXpUKCBreAZTV29%2FCF9WZn8BWUcjPUNbXGZ5C1pRbHkCTBQiOwNXU3A8RRhSa3kXHxUkfQxaRyM9Q19cZm9EHhNgdAFMFCI7BldRcD9QBggydAA%3D",
+        "initiator": "https://d3q5i0g1zfzd69.cloudfront.net/?zgiqd=1508766"
+       }
+      ],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://devilnovels.com/emperors-dominacion/",
+      "href": "https://devilnovels.com/emperors-dominacion/",
+      "area": 37981.5625,
+      "covered": false,
+      "text": "#3\nEmperor’s Domination – Finalizada\n👁 "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://devilnovels.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": false,
+        "kind": "blank"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://devilnovels.com/emperors-dominacion/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://werefilledwit.org/bkJSTU1RISFwAAImGRx%2FVgoIFXwUGhMbOAhxCBcPAwRrKQsNZDMvOVNydD8oCn9jaz4Df2N7awV%2FPCI7Cy4zPmhccjc%2BPQ9nYH0pCzQ7ISMBNDchPkg0b3xjXXZ8fnVAdXQ%2BOR1%2FYms9HCxvfWsLLzBwfUg2OylwX3didXpYdHQ%2FNRd%2FY391Xh1qfX1IKzwucF5kJ3BgXGQ0PnBfZCAoK1MqJjk9HWdhDGhcBHd%2FCwonJCQhAC0kKCEdbDEiIEtwFGspHTY%2BcCUaNiI%2BaF0Dd38LS3AUKSgYKz4jIhgnPj5jDS0%2FaH8oJz89KBwtID5gCi0%2FJCMPITsiI0twFGsnHTZvfWsLLCBwfUguMTgsUy89NyQCLjNofyh3fH1oXHJ6OiQAJj06PktwYiM5S3BifH1Acnd%2BD0twYjokAHRmaH4sZ2B9NVh2e2h%2FXiMiPSELNTcvJgc2d38LW3FlY35YZ2B9ZQUqJiAhS3ARaH9eLjsmKEtwYiooDSk9ZGhccjElPwEvN2h%2FKHNndGNebGp8eFpsZ3VoXHIhLCsPMDtofyh3YXpjXXR0PigNMj4sOVMVOyMpATUhaz4LISIhLBo0Nz9wX3J8fWsdJzErOwJ%2Fd39%2FKS09KiELZ2B9DgYwPSAoS3BgaH4sNHd%2BCUtwYHx4V2xiY3Vfd2ZjeFZnYH9oXAF3f31LcGADIhpnYAsMRwAgLCMKZ2B%2FaF0AJGh%2BKmdgf3VAcnx9Y15nYH9oXAF3f31LcGAOJRwtPyQ4A2dgf2hdACRofipnYH98W3t8fWNWc2d5Y1t6d39%2FSDE3LiABJjchcEg2KClwVmQnISINf3QkK1NydC45U3d0LjkNf2NrEhg7HytwX3Vre3RYe2d0eVh1ZGs4GjBjcH1eeGJ9d15xdDg5HHBvf2sbNiB%2BcF5kJzk%2FWn9iazgaMGdwfUg3Jj97U3J0ODkcdW99axgjPiQpU3M%3D",
+        "initiator": "https://d3q5i0g1zfzd69.cloudfront.net/?zgiqd=1508766"
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 226227,
+   "domain": "torrentkitty.tv",
+   "popNetworks": [
+    "trmobc.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.torrentkitty.tv/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/archive/2026-12-10/1",
+      "href": "https://www.torrentkitty.tv/archive/2026-12-10/1",
+      "area": 4374,
+      "covered": false,
+      "text": "Archived Magnet Links"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.torrentkitty.tv/archive/2026-12-10/1",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.torrentkitty.tv/archive/2026-12-10/1",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/search/",
+      "href": "https://www.torrentkitty.tv/search/",
+      "area": 1702.6875,
+      "covered": false,
+      "text": "Search"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.torrentkitty.tv/search/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.torrentkitty.tv/search/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 234897,
+   "domain": "filmyhit.com",
+   "popNetworks": [
+    "brightadnetwork.com\r"
+   ],
+   "ok": true,
+   "home": "https://filmyhit.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/d/movie-59481/file-346606/server-108957",
+      "href": "https://filmyhit.com/d/movie-59481/file-346606/server-108957",
+      "area": 6120,
+      "covered": false,
+      "text": "Download\n↓"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://filmyhit.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://filmyhit.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/cat/bollywood",
+      "href": "https://filmyhit.com/cat/bollywood",
+      "area": 1021.569580078125,
+      "covered": false,
+      "text": "View All"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://filmyhit.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://filmyhit.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 236063,
+   "domain": "ridomovies.org",
+   "popNetworks": [
+    "adskeeper.com\r"
+   ],
+   "ok": true,
+   "home": "https://ridomovies.org/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://ridomovies.org/tag/ridomovies/",
+      "href": "https://ridomovies.org/tag/ridomovies/",
+      "area": 3960,
+      "covered": false,
+      "text": "𝗪𝗔𝗧𝗖𝗛 𝗡𝗢𝗪"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://ridomovies.org/tag/ridomovies/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://ridomovies.org/tag/ridomovies/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 54331,
+   "domain": "filmvandaag.nl",
+   "popNetworks": [
+    "adtraction.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.filmvandaag.nl/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/nieuws",
+      "href": "https://www.filmvandaag.nl/nieuws",
+      "area": 7850.390625,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.filmvandaag.nl/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.filmvandaag.nl/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/nieuws/populair",
+      "href": "https://www.filmvandaag.nl/nieuws/populair",
+      "area": 7850.390625,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.filmvandaag.nl/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.filmvandaag.nl/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/nieuws/recensies",
+      "href": "https://www.filmvandaag.nl/nieuws/recensies",
+      "area": 7850.390625,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.filmvandaag.nl/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.filmvandaag.nl/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 208029,
+   "domain": "planetcinema.co.il",
+   "popNetworks": [
+    "advertserve.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.planetcinema.co.il/#/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/offers",
+      "href": "https://www.planetcinema.co.il/offers",
+      "area": 6976.5625,
+      "covered": true,
+      "text": "מבצעים ופעילויות"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.planetcinema.co.il/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.planetcinema.co.il/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/gifts-and-movie-cards",
+      "href": "https://www.planetcinema.co.il/gifts-and-movie-cards",
+      "area": 5607.03125,
+      "covered": true,
+      "text": "מנויים ומתנות"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.planetcinema.co.il/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.planetcinema.co.il/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/screenx",
+      "href": "https://www.planetcinema.co.il/screenx",
+      "area": 5522.65625,
+      "covered": true,
+      "text": "/screenx"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.planetcinema.co.il/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.planetcinema.co.il/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 210182,
+   "domain": "cinemacity.bg",
+   "popNetworks": [
+    "advertserve.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.cinemacity.bg/#/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/films/buddy",
+      "href": "https://www.cinemacity.bg/films/buddy",
+      "area": 499200,
+      "covered": true,
+      "text": "Buddy"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.cinemacity.bg/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.cinemacity.bg/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/films/asterix-the-kingdom-of-nubia",
+      "href": "https://www.cinemacity.bg/films/asterix-the-kingdom-of-nubia",
+      "area": 499200,
+      "covered": true,
+      "text": "Asterix"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.cinemacity.bg/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.cinemacity.bg/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/whatson",
+      "href": "https://www.cinemacity.bg/whatson",
+      "area": 7758.59375,
+      "covered": true,
+      "text": "ПРОГРАМА"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.cinemacity.bg/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.cinemacity.bg/#/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 17480,
+   "domain": "politika.rs",
+   "popNetworks": [
+    "ocmhood.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.politika.rs/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://webshop.politika.rs/rs/page/politika",
+      "href": "https://webshop.politika.rs/rs/page/politika",
+      "area": 8400,
+      "covered": false,
+      "text": "Дигитално издање"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.politika.rs/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://webshop.politika.rs/rs/page/politika",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.politika.rs/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://webshop.politika.rs/rs/page/politika",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/scc/clanak/810618/pesak-lakse-povreden-u-saobracajnoj-nezgodi-u-surcinu",
+      "href": "https://www.politika.rs/scc/clanak/810618/pesak-lakse-povreden-u-saobracajnoj-nezgodi-u-surcinu",
+      "area": 5076,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.politika.rs/#google_vignette",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.politika.rs/#google_vignette",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/scc/clanak/810617/oblacno-s-kisom-temperatura-do-10-stepeni",
+      "href": "https://www.politika.rs/scc/clanak/810617/oblacno-s-kisom-temperatura-do-10-stepeni",
+      "area": 5076,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.politika.rs/scc/clanak/810617/oblacno-s-kisom-temperatura-do-10-stepeni",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.politika.rs/scc/clanak/810617/oblacno-s-kisom-temperatura-do-10-stepeni",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 386887,
+   "domain": "watchlakorn.in",
+   "popNetworks": [
+    "magsrv.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.watchlakorn.org/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/หลักสูตรรัก-Crushology-101-ตอนที่-48-video-1009152",
+      "href": "https://www.watchlakorn.org/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81-Crushology-101-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-48-video-1009152",
+      "area": 48162.240234375,
+      "covered": false,
+      "text": "01:06:13\nHD\nหลักสูตรรัก - Crushology 101"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.watchlakorn.org/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81-Crushology-101-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-48-video-1009152",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.watchlakorn.org/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81-Crushology-101-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-48-video-1009152",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/หลักสูตรรัก-Crushology-101-ตอนที่-47-video-1009151",
+      "href": "https://www.watchlakorn.org/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81-Crushology-101-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-47-video-1009151",
+      "area": 48162.240234375,
+      "covered": false,
+      "text": "00:00:03\nHD\nหลักสูตรรัก - Crushology 101"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.watchlakorn.org/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81-Crushology-101-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-47-video-1009151",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.watchlakorn.org/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81-Crushology-101-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-47-video-1009151",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/หลักสูตรรัก-Crushology-101-ตอนที่-46-video-1009150",
+      "href": "https://www.watchlakorn.org/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81-Crushology-101-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-46-video-1009150",
+      "area": 48162.240234375,
+      "covered": false,
+      "text": "00:00:02\nHD\nหลักสูตรรัก - Crushology 101"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.watchlakorn.org/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81-Crushology-101-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-46-video-1009150",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.watchlakorn.org/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81-Crushology-101-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-46-video-1009150",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 430471,
+   "domain": "slushtv.com",
+   "popNetworks": [
+    "rubylife.go2cloud.org\r"
+   ],
+   "ok": true,
+   "home": "https://www.slushtv.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.slushtv.com/arcdom/",
+      "href": "https://www.slushtv.com/arcdom/",
+      "area": 6204.9375,
+      "covered": false,
+      "text": "Arcdom"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.slushtv.com/arcdom/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.slushtv.com/arcdom/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.slushtv.com/contact/",
+      "href": "https://www.slushtv.com/contact/",
+      "area": 6162.75,
+      "covered": false,
+      "text": "Contact"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.slushtv.com/contact/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.slushtv.com/contact/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.slushtv.com/gridom/",
+      "href": "https://www.slushtv.com/gridom/",
+      "area": 6036.1875,
+      "covered": false,
+      "text": "Gridom"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.slushtv.com/gridom/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.slushtv.com/gridom/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 467923,
+   "domain": "worldofmods.ru",
+   "popNetworks": [
+    "trafficbass.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.worldofmods.ru/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/american-truck-simulator/news/736-texas-new-ats-expansion-announcement.html",
+      "href": "https://www.worldofmods.ru/american-truck-simulator/news/736-texas-new-ats-expansion-announcement.html",
+      "area": 8531.5625,
+      "covered": false,
+      "text": "Прямиком в Техас — Анонс нового дополнен"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.worldofmods.ru/american-truck-simulator/news/736-texas-new-ats-expansion-announcement.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.worldofmods.ru/american-truck-simulator/news/736-texas-new-ats-expansion-announcement.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/euro-truck-simulator-2/news/735-ets-2-will-give-you-a-glimpse-of-russia.html",
+      "href": "https://www.worldofmods.ru/euro-truck-simulator-2/news/735-ets-2-will-give-you-a-glimpse-of-russia.html",
+      "area": 8531.5625,
+      "covered": false,
+      "text": "Euro Truck Simulator 2 позволит взглянут"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.worldofmods.ru/euro-truck-simulator-2/news/735-ets-2-will-give-you-a-glimpse-of-russia.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.worldofmods.ru/euro-truck-simulator-2/news/735-ets-2-will-give-you-a-glimpse-of-russia.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/rdr-2/news/734-rdr-online-last-week-outlaw-pass-no4.html",
+      "href": "https://www.worldofmods.ru/rdr-2/news/734-rdr-online-last-week-outlaw-pass-no4.html",
+      "area": 8531.5625,
+      "covered": false,
+      "text": "Red Dead Redemption Online: последняя не"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.worldofmods.ru/rdr-2/news/734-rdr-online-last-week-outlaw-pass-no4.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.worldofmods.ru/rdr-2/news/734-rdr-online-last-week-outlaw-pass-no4.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 506309,
+   "domain": "comichubfree.com",
+   "popNetworks": [
+    "adskeeper.com\r"
+   ],
+   "ok": true,
+   "home": "https://comichubfree.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://comichubfree.com/comic/maximum-x-men-2026",
+      "href": "https://comichubfree.com/comic/maximum-x-men-2026",
+      "area": 42120,
+      "covered": true,
+      "text": "MAXIMUM X-MEN (2026-)"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://comichubfree.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://kk8home.net/my/register",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://comichubfree.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       0
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://comichubfree.com/comic/venom-2026",
+      "href": "https://comichubfree.com/comic/venom-2026",
+      "area": 42120,
+      "covered": true,
+      "text": "VENOM (2026-)"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://comichubfree.com/comic/venom-2026",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://comichubfree.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://comichubfree.com/#",
+        "main": false,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [
+       {
+        "module": "H",
+        "src": "write",
+        "score": 0.6,
+        "decision": "neutralise",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 1,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "target": "https://w1fky.com/link2?browser=Chrome&geo=MY&os=Windows&osversion=10.0&var=27371757&var_3=01a263d0af55784faac25b4f1f0411b0&ymid=1554350&z=12227342",
+        "initiator": "https://bauval.org/15/b43bab40775df598b596faf5ac4e41be?uidm=01a263d0-9cae-7d8d-80f3-95e2326ef47d_1"
+       }
+      ],
+      "costs": [
+       0.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://comichubfree.com/comic/thor-2026",
+      "href": "https://comichubfree.com/comic/thor-2026",
+      "area": 42120,
+      "covered": true,
+      "text": "THOR (2026-)"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://comichubfree.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://kk8home.net/my/register",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://comichubfree.com/comic/thor-2026",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "target": "A#lkgl9"
+       }
+      ],
+      "costs": [
+       21.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 523825,
+   "domain": "farsi4hd.com",
+   "popNetworks": [
+    "4dsply.com",
+    "popcash.net\r"
+   ],
+   "ok": true,
+   "home": "https://www.farsi4hd.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.farsi4hd.com/series/jayi-ke-khorshid-tolou-mikonad-fa-sub/",
+      "href": "https://www.farsi4hd.com/series/jayi-ke-khorshid-tolou-mikonad-fa-sub/",
+      "area": 75670.00854492188,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.farsi4hd.com/series/eshghe-ehtemali-fa-sub/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": false,
+        "kind": "blank"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.farsi4hd.com/series/eshghe-ehtemali-fa-sub/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": false,
+        "kind": "blank"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.farsi4hd.com/series/toei-ke-dooset-daram-fa-sub/",
+      "href": "https://www.farsi4hd.com/series/toei-ke-dooset-daram-fa-sub/",
+      "area": 65492.4951171875,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.farsi4hd.com/series/eshghe-ehtemali-fa-sub/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://dzz.otakuarbnetwork.pics/?vMWb1cVEkWQls87ZhOIj7S2XRyYu2",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.farsi4hd.com/series/eshghe-ehtemali-fa-sub/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.wherewindsmeetgame.com/ldysteam2/?channel=pwngamesads&utm_source=pwngames&utm_campaign=pwn_h72na_youdao_all_my_install_conversion_event_pc_20260925&utm_medium=_5653178&gsid=1f1f52d4e7976c6397677999448c5da5&gsc=1",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       2.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.farsi4hd.com/series/eshghe-ehtemali-fa-sub/",
+      "href": "https://www.farsi4hd.com/series/eshghe-ehtemali-fa-sub/",
+      "area": 41507.5,
+      "covered": false,
+      "text": "Eshghe Ehtemali"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.farsi4hd.com/series/eshghe-ehtemali-fa-sub/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://tq.surgebright-app.pro/filter?q=mainstream+pop&i=BV5KCW7BeRw_0&ci=8730166090088603615&t=934164641&h=3",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "error": "page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.farsi4hd.com/\nCall log:\n\u001b[2m  - navigating to \"https://www.farsi4hd.com/\", waiting until \"domcontentloaded"
+     }
+    }
+   ]
+  },
+  {
+   "rank": 556139,
+   "domain": "shademanga.com",
+   "popNetworks": [
+    "rtmark.net\r"
+   ],
+   "ok": true,
+   "home": "https://shademanga.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/serie/pbkRC1",
+      "href": "https://shademanga.com/serie/pbkRC1",
+      "area": 101412.9129512161,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://shademanga.com/serie/pbkRC1",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://shademanga.com/serie/pbkRC1",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/serie/8s9pYm",
+      "href": "https://shademanga.com/serie/8s9pYm",
+      "area": 52570.8504062891,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://shademanga.com/serie/8s9pYm",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://shademanga.com/serie/8s9pYm",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/serie/9I473F",
+      "href": "https://shademanga.com/serie/9I473F",
+      "area": 45574.01211777143,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://shademanga.com/serie/9I473F",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://shademanga.com/serie/9I473F",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 573264,
+   "domain": "filmezek.com",
+   "popNetworks": [
+    "adskeeper.com\r"
+   ],
+   "ok": true,
+   "home": "https://filmezek.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://filmezek.com/legnezettebb/",
+      "href": "https://filmezek.com/legnezettebb/",
+      "area": 3366.5,
+      "covered": false,
+      "text": "Legnézettebb filmek"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://filmezek.com/legnezettebb/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://filmezek.com/legnezettebb/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://filmezek.com/legfrissebb/",
+      "href": "https://filmezek.com/legfrissebb/",
+      "area": 3110,
+      "covered": false,
+      "text": "Legfrissebb filmek"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://filmezek.com/legfrissebb/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://filmezek.com/legfrissebb/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://filmezek.com/legujabb/",
+      "href": "https://filmezek.com/legujabb/",
+      "area": 2806.25,
+      "covered": false,
+      "text": "Legújabb filmek"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://filmezek.com/legujabb/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://filmezek.com/legujabb/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 573543,
+   "domain": "torfiles.ru",
+   "popNetworks": [
+    "trafficbass.com\r"
+   ],
+   "ok": true,
+   "home": "https://torfiles.ru/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/news/fallout/2026-02-05-414",
+      "href": "https://torfiles.ru/news/fallout/2026-02-05-414",
+      "area": 27920,
+      "covered": false,
+      "text": "Фоллаут смотреть онлайн бесплатно сериал"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://torfiles.ru/news/fallout/2026-02-05-414",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://torfiles.ru/news/fallout/2026-02-05-414",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "http://torfiles.ru/load",
+      "href": "http://torfiles.ru/load",
+      "area": 16724,
+      "covered": false,
+      "text": "Во чтобы поиграть?\n\nВ этом разделе собра"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://torfiles.ru/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://torfiles.ru/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/load/22",
+      "href": "https://torfiles.ru/load/22",
+      "area": 7854,
+      "covered": false,
+      "text": "PC"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://torfiles.ru/load/pc/22",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://torfiles.ru/load/pc/22",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 612558,
+   "domain": "fsharetv.com",
+   "popNetworks": [
+    "adskeeper.co.uk\r"
+   ],
+   "ok": true,
+   "home": "https://fsharetv.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/movie/an-american-tail-episode-1-tt0090633",
+      "href": "https://fsharetv.com/movie/an-american-tail-episode-1-tt0090633",
+      "area": 29921.71875,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fsharetv.com/movie/an-american-tail-episode-1-tt0090633",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://store.steampowered.com/app/2139460/Once_Human/?gsid=1f1f52e0243a6d45bcbc7fbdf2bfaf64&gsc=1",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fsharetv.com/movie/an-american-tail-episode-1-tt0090633",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/movie/arabian-nights-episode-1-tt0071502",
+      "href": "https://fsharetv.com/movie/arabian-nights-episode-1-tt0071502",
+      "area": 29921.71875,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fsharetv.com/movie/arabian-nights-episode-1-tt0071502",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fsharetv.com/movie/arabian-nights-episode-1-tt0071502",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/movie/toy-story-2-episode-1-tt0120363",
+      "href": "https://fsharetv.com/movie/toy-story-2-episode-1-tt0120363",
+      "area": 29921.71875,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fsharetv.com/movie/toy-story-2-episode-1-tt0120363",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fsharetv.com/movie/toy-story-2-episode-1-tt0120363",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 618166,
+   "domain": "moviebaztv.com",
+   "popNetworks": [
+    "adskeeper.com",
+    "4dsply.com",
+    "popcash.net\r"
+   ],
+   "ok": true,
+   "home": "https://moviebaztv.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://moviebaztv.com/series/eshghe-ehtemali-fa-sub/",
+      "href": "https://moviebaztv.com/series/eshghe-ehtemali-fa-sub/",
+      "area": 72600,
+      "covered": false,
+      "text": "Eshghe Ehtemali ( FA SUB )"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moviebaztv.com/series/eshghe-ehtemali-fa-sub/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://hfw9u.otakuprofitlab.pics/?ZNmRFznz02yivvwFYOTIYe7xL6fNIL",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moviebaztv.com/series/eshghe-ehtemali-fa-sub/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://www.wherewindsmeetgame.com/ldysteam2/?channel=pwngamesads&utm_source=pwngames&utm_campaign=pwn_h72na_youdao_all_my_install_conversion_event_pc_20260925&utm_medium=_5653178&gsid=1f1f52e3d96e6b259e2a2f1293db6bee&gsc=1",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://moviebaztv.com/series/jayi-ke-khorshid-tolou-mikonad-fa-sub/",
+      "href": "https://moviebaztv.com/series/jayi-ke-khorshid-tolou-mikonad-fa-sub/",
+      "area": 72600,
+      "covered": false,
+      "text": "Jaei Ke Khorshid Tolou Mikonad ( FA SUB "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moviebaztv.com/series/jayi-ke-khorshid-tolou-mikonad-fa-sub/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://www.wherewindsmeetgame.com/ldysteam2/?channel=pwngamesads&utm_source=pwngames&utm_campaign=pwn_h72na_youdao_all_my_install_conversion_event_pc_20260925&utm_medium=_5653178&gsid=1f1f52e443ca60f194a565c07f0ebe51&gsc=1",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moviebaztv.com/series/jayi-ke-khorshid-tolou-mikonad-fa-sub/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": false,
+        "kind": "blank"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.9
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://moviebaztv.com/series/toei-ke-dooset-daram-fa-sub/",
+      "href": "https://moviebaztv.com/series/toei-ke-dooset-daram-fa-sub/",
+      "area": 72600,
+      "covered": false,
+      "text": "Toei ke Dooset Daram ( FA SUB )"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moviebaztv.com/series/toei-ke-dooset-daram-fa-sub/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": false,
+        "kind": "blank"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moviebaztv.com/series/toei-ke-dooset-daram-fa-sub/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "chrome-error://chromewebdata/",
+        "main": false,
+        "kind": "blank"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 629468,
+   "domain": "everycrack.com",
+   "popNetworks": [
+    "adsco.re\r"
+   ],
+   "ok": true,
+   "home": "https://everycrack.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/p/responsible-borrowing-a-lifelong-financial-skill/",
+      "href": "https://everycrack.com/p/responsible-borrowing-a-lifelong-financial-skill/",
+      "area": 352500,
+      "covered": false,
+      "text": "Responsible Borrowing: A Lifelong Financ"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://everycrack.com/p/responsible-borrowing-a-lifelong-financial-skill/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "error": "page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://everycrack.com/\nCall log:\n\u001b[2m  - navigating to \"https://everycrack.com/\", waiting until \"domcontentloaded\"\u001b[2"
+     }
+    },
+    {
+     "link": {
+      "raw": "/p/bridging-the-gap-short-term-loans-for-urgent-needs/",
+      "href": "https://everycrack.com/p/bridging-the-gap-short-term-loans-for-urgent-needs/",
+      "area": 79200,
+      "covered": false,
+      "text": "Bridging the Gap: Short-Term Loans for U"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://everycrack.com/p/bridging-the-gap-short-term-loans-for-urgent-needs/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://everycrack.com/p/bridging-the-gap-short-term-loans-for-urgent-needs/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/p/unlock-your-net-worth-the-secrets-of-effective-budgeting/",
+      "href": "https://everycrack.com/p/unlock-your-net-worth-the-secrets-of-effective-budgeting/",
+      "area": 79200,
+      "covered": false,
+      "text": "Unlock Your Net Worth: The Secrets of Ef"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://everycrack.com/p/unlock-your-net-worth-the-secrets-of-effective-budgeting/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://everycrack.com/p/unlock-your-net-worth-the-secrets-of-effective-budgeting/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 302266,
+   "domain": "mygametables.com",
+   "popNetworks": [
+    "rtmark.net\r"
+   ],
+   "ok": true,
+   "home": "https://mygametables.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/collections/all",
+      "href": "https://mygametables.com/collections/all",
+      "area": 6778.828125,
+      "covered": false,
+      "text": "SHOP NOW"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mygametables.com/collections/all",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://mygametables.com/collections/all",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/collections",
+      "href": "https://mygametables.com/collections",
+      "area": 5710.15625,
+      "covered": false,
+      "text": "Collections"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://mygametables.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://mygametables.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/pages/contact-us",
+      "href": "https://mygametables.com/pages/contact-us",
+      "area": 5669.53125,
+      "covered": false,
+      "text": "Contact Us"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://mygametables.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://mygametables.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 387884,
+   "domain": "paintballsports.de",
+   "popNetworks": [
+    "adcell.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.paintballsports.de/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.paintballsports.de/woodland-szenario/",
+      "href": "https://www.paintballsports.de/woodland-szenario/",
+      "area": 13091.25,
+      "covered": true,
+      "text": "WOODLAND & SZENARIO"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.paintballsports.de/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.paintballsports.de/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.paintballsports.de/markierer-und-zubehoer/",
+      "href": "https://www.paintballsports.de/markierer-und-zubehoer/",
+      "area": 12930.9375,
+      "covered": true,
+      "text": "MARKIERER & ZUBEHÖR"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.paintballsports.de/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.paintballsports.de/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.paintballsports.de/airsoft-softair/",
+      "href": "https://www.paintballsports.de/airsoft-softair/",
+      "area": 10862.8125,
+      "covered": true,
+      "text": "AIRSOFT / SOFTAIR"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.paintballsports.de/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.paintballsports.de/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 463085,
+   "domain": "cappingthegame.com",
+   "popNetworks": [
+    "revenuenetwork.com\r"
+   ],
+   "ok": true,
+   "home": "https://cappingthegame.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://cappingthegame.com/whats-new/",
+      "href": "https://cappingthegame.com/whats-new/",
+      "area": 5025.640625,
+      "covered": false,
+      "text": "✦ WHAT'S NEW"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cappingthegame.com/whats-new/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cappingthegame.com/whats-new/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://cappingthegame.com/members/list/",
+      "href": "https://cappingthegame.com/members/list/",
+      "area": 4218.578125,
+      "covered": false,
+      "text": "✦ MEMBERS"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cappingthegame.com/members/list/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cappingthegame.com/members/list/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/threads/2026-2027-coaching-carousel.178935/",
+      "href": "https://cappingthegame.com/threads/2026-2027-coaching-carousel.178935/",
+      "area": 4050,
+      "covered": false,
+      "text": "2026-2027 Coaching Carousel!"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cappingthegame.com/threads/2026-2027-coaching-carousel.178935/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cappingthegame.com/threads/2026-2027-coaching-carousel.178935/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 496753,
+   "domain": "freetogame.com",
+   "popNetworks": [
+    "wargaming-aff.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.freetogame.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/games",
+      "href": "https://www.freetogame.com/games",
+      "area": 6344.40625,
+      "covered": false,
+      "text": "Browse Games"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.freetogame.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.freetogame.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 524088,
+   "domain": "youmodo.shop",
+   "popNetworks": [
+    "adcell.com\r"
+   ],
+   "ok": true,
+   "home": "https://youmodo.shop/de",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/de/damen/hoodies-sweatjacken",
+      "href": "https://youmodo.shop/de/damen/hoodies-sweatjacken",
+      "area": 23360,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://youmodo.shop/de",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://youmodo.shop/de",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/de/damen/kleider",
+      "href": "https://youmodo.shop/de/damen/kleider",
+      "area": 23360,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://youmodo.shop/de",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://youmodo.shop/de",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/de/damen/hosen",
+      "href": "https://youmodo.shop/de/damen/hosen",
+      "area": 23360,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://youmodo.shop/de",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://youmodo.shop/de",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 393792,
+   "domain": "thefitville.uk",
+   "popNetworks": [
+    "icubeswire.co\r"
+   ],
+   "ok": true,
+   "home": "https://thefitville.uk/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/collections/gift-a-pair-save-on-the-second-with-code-pair25",
+      "href": "https://thefitville.uk/collections/gift-a-pair-save-on-the-second-with-code-pair25",
+      "area": 632080,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://thefitville.uk/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://thefitville.uk/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://thefitville.uk/collections/new-for-men",
+      "href": "https://thefitville.uk/collections/new-for-men",
+      "area": 632080,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://thefitville.uk/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://thefitville.uk/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/collections/flash-sale-1",
+      "href": "https://thefitville.uk/collections/flash-sale-1",
+      "area": 632080,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://thefitville.uk/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://thefitville.uk/collections/flash-sale-1",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "unusable": [
+  {
+   "rank": 176538,
+   "domain": "arrowfilms.com",
+   "popNetworks": [
+    "zenaps.com\r"
+   ],
+   "ok": true,
+   "home": "https://www.arrowfilms.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/c/myreferrals/",
+      "href": "https://www.arrowfilms.com/c/myreferrals/",
+      "area": 8883.125,
+      "covered": false,
+      "text": "Refer Friends & Earn Credit"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.arrowfilms.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.arrowfilms.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/c/campaigns/arrow-winter-sale-2026/",
+      "href": "https://www.arrowfilms.com/c/campaigns/arrow-winter-sale-2026/",
+      "area": 7907.5,
+      "covered": false,
+      "text": "ARROW WINTER SALE"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.arrowfilms.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.arrowfilms.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/c/new-in/",
+      "href": "https://www.arrowfilms.com/c/new-in/",
+      "area": 7680,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.arrowfilms.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.arrowfilms.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 587215,
+   "domain": "ulketv.com",
+   "popNetworks": [
+    "aso1.net\r"
+   ],
+   "ok": true,
+   "home": "https://www.ulketv.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/teknik-erisim-bilgileri",
+      "href": "https://www.ulketv.com/teknik-erisim-bilgileri",
+      "area": 22000,
+      "covered": true,
+      "text": "Erişim Bilgileri"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ulketv.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ulketv.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/yasam",
+      "href": "https://www.ulketv.com/yasam",
+      "area": 22000,
+      "covered": true,
+      "text": "Yaşam"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ulketv.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ulketv.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "/medya",
+      "href": "https://www.ulketv.com/medya",
+      "area": 22000,
+      "covered": true,
+      "text": "Medya"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ulketv.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ulketv.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 631925,
+   "domain": "bunmanga.com",
+   "popNetworks": [
+    "pemsrv.com",
+    "magsrv.com\r"
+   ],
+   "ok": true,
+   "home": "https://bunmanga.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://bunmanga.com/manga/rabid-dog-breeding-rules/",
+      "href": "https://bunmanga.com/manga/rabid-dog-breeding-rules/",
+      "area": 22680,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://bunmanga.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://bunmanga.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://bunmanga.com/manga/he-hasnt-faded/",
+      "href": "https://bunmanga.com/manga/he-hasnt-faded/",
+      "area": 22680,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://bunmanga.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://bunmanga.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "https://bunmanga.com/manga/subordinate-doting/",
+      "href": "https://bunmanga.com/manga/subordinate-doting/",
+      "area": 22680,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://bunmanga.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://bunmanga.com/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  }
+ ]
+}

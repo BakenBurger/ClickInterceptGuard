@@ -1,0 +1,37 @@
+site 1/40 41995 katfile.com none[0R] cig[0R] decisions=0
+site 2/40 67273 srbijasport.net none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 3/40 75483 animesdigital.org none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 4/40 77344 dsport.bg none[0R 0R 0R] cig[undefined- 0R 0R] decisions=0
+site 5/40 83367 animeallstar30.com none[1R 0R 1R] cig[0R 0R 0R] decisions=3
+skip 84630 hdmp4mania2.com (page.evaluate: Execution context was destroyed, most likely because of a navigat)
+skip 85939 burningseries.ac (page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://burningseries.ac/
+Call log:
+[)
+site 6/40 85950 mtl-novel.com none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+skip 88737 instamod.app (page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://instamod.app/
+Call log:
+[2m  )
+skip 89085 instmod.com (no visible same-site links)
+skip 97879 lelscan.net (no visible same-site links)
+site 7/40 106391 klmanga.chat none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 8/40 123121 streamruby.com none[0R] cig[0R] decisions=0
+skip 152280 juragan.film (no visible same-site links)
+site 9/40 158750 apksum.com none[1- 0R 0R] cig[0R 0R 0R] decisions=0
+site 10/40 185769 mangayi.com none[0R 0R 1R] cig[0R 0R 0R] decisions=3
+site 11/40 190734 novelguide.com none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 12/40 199430 smartpelis.tv none[0R 0R] cig[0R 0R] decisions=0
+site 13/40 202575 todaytvseries.one none[0R 1- 0R] cig[0R 0R 0R] decisions=0
+site 14/40 215110 episodebd.com none[0-] cig[0R] decisions=1
+skip 216633 paglu-game.in (no visible same-site links)
+skip 219220 ahdaf-kooora.net (no visible same-site links)
+site 15/40 219921 devilnovels.com none[0- 0- 0-] cig[0R 0R 0R] decisions=3
+site 16/40 226227 torrentkitty.tv none[0R 0R] cig[0R 0R] decisions=0
+site 17/40 234897 filmyhit.com none[0- 0-] cig[0- 0-] decisions=0
+site 18/40 236063 ridomovies.org none[0R] cig[0R] decisions=0
+site 19/40 54331 filmvandaag.nl none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+unusable 176538 arrowfilms.com (no link clicked in both runs)
+site 20/40 208029 planetcinema.co.il none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 21/40 210182 cinemacity.bg none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+skip 278559 filespace.com (no visible same-site links)
+site 22/40 17480 politika.rs none[0R 0- 0R] cig[0R 0- 0R] decisions=0
+wrote C:\Sunway\PythonVS\Sunway\Capstone 2\AdblockerV1\click-intent-guard-prototype2\prototype\results\split73\adsites-s73-adheavy-extra.json 22 sites

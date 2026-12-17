@@ -12,21 +12,21 @@ Citation numbers [n] refer to `/mnt/project-files/poster/papers-methods-evidence
 (1) Self-built benchmark: 40 page templates (19 deceptive, 21 benign twins that use the same web features for legitimate purposes), covering H, E and V interception from Zhang et al. [1]. Each template has 6 variants (different site, ad domain, timing, opacity, size): **80 pilot pages** used only to fit weights and thresholds, and **160 test pages** (76 deceptive, 84 benign) used for every result below.
 (2) **Tranco top sites** (list 382KL) [12]: 42 sites used during development, then **50 fresh held-out sites** (ranks 1005–2040), 3 visible same-site links clicked on each.
 
-**Evaluation method.** Differential execution [9, 14]: the same page is loaded and the same click is replayed in Chrome with no extension, with Click Intent Guard, and with each existing blocker (uBlock Origin Lite, PopupGuard, Popup Blocker (strict), Redirect Blocker, Redirect Shield). We record whether the ad page opened, whether the user's intended page or action happened, and every decision the extension made.
+**Evaluation method.** Differential execution [9, 14]: the same page is loaded and the same click is replayed in Chrome with no extension, with TruthClick, and with each existing blocker (uBlock Origin Lite, PopupGuard, Popup Blocker (strict), Redirect Blocker, Redirect Shield). We record whether the ad page opened, whether the user's intended page or action happened, and every decision the extension made.
 
 **Results table (test split, 160 pages).**
 
 | Tool | Hijack blocked | Intended click restored | Breakage (benign) |
 |---|---|---|---|
 | No extension | 0% | 0% | 0% |
-| **Click Intent Guard (proposed)** | **94.7%** | **94.7%** | 9.5% |
+| **TruthClick (proposed)** | **94.7%** | **94.7%** | 9.5% |
 | uBlock Origin Lite | 0% | 0% | 0% |
 | PopupGuard | 31.6% | 5.3% | 14.3% |
 | Popup Blocker (strict) | 36.8% | 21.1% | 14.3% |
 | Redirect Blocker (switched on) | 76.3% | 13.2% | 18.1% |
 | Redirect Shield (switched on) | 80.3% | 22.4% | 23.8% |
 
-**Detection (Click Intent Guard, test split):** Precision 0.900 · Recall 0.947 · **F1 0.923** · FPR 0.095 · FNR 0.053 · Accuracy 0.925 · ROC AUC 0.983.
+**Detection (TruthClick, test split):** Precision 0.900 · Recall 0.947 · **F1 0.923** · FPR 0.095 · FNR 0.053 · Accuracy 0.925 · ROC AUC 0.983.
 Per type F1: Hyperlink 0.833 · Event-handler 0.933 · Overlay 1.000.
 
 **RQ3 (weighted vs unweighted):** weighted F1 0.923 vs equal weights 0.833 vs strongest single indicator 0.824 (same pilot-fitted thresholds procedure, test split).
@@ -37,7 +37,7 @@ Per type F1: Hyperlink 0.833 · Event-handler 0.933 · Overlay 1.000.
 
 **Figure captions.**
 - *Fig. 2. Same 160 test pages, same clicks: share of deceptive pages where the hijack was blocked and the intended click restored, and share of benign pages that broke.*
-- *Fig. 3. Click Intent Guard on test pages: without the extension the click lands on an ad (left); the extension detects and neutralises the hijack (middle) and restores the intended click (right).*
+- *Fig. 3. TruthClick on test pages: without the extension the click lands on an ad (left); the extension detects and neutralises the hijack (middle) and restores the intended click (right).*
 
 **Limitations (one line on the poster):** small self-built benchmark; test pages share technique families with the pilot pages; inline (first-party-context) ad code is missed (warned only); a third-party share widget and a regional-store link rewriter were false positives.
 

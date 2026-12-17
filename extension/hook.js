@@ -1,5 +1,5 @@
 /*
- * Click Intent Guard - page-world hook (MV3, world: MAIN, run_at: document_start).
+ * TruthClick - page-world hook (MV3, world: MAIN, run_at: document_start).
  *
  * Pipeline: (1) Observe  -> records original link targets, who registers click listeners,
  *                            who rewrites links / inserts elements, and the element stack at each click.
@@ -20,7 +20,7 @@
   const ENFORCE = CFG.mode === 'enforce';
   const DEMO = !!CFG.demo;
   const CLICK_WINDOW_MS = 1500;
-  const TAB_UNDER = CFG.tabUnder !== false; // rule added after the v3 real-world run (hdtube.porn tab-under)
+  const TAB_UNDER = CFG.tabUnder !== false; // rule added after the v3 real-world run (a tab-under site)
   const IS_TOP = window === window.top;
 
   // ---------- native references (so the page cannot fool our own calls) ----------
@@ -389,8 +389,13 @@
   // v2 gate: the V module only judges layers the user cannot see (the definition of a transparent overlay);
   // a visible element (e.g. a normal ad frame) is never neutralised by V.
   const V_GATE = CFG.vGate !== false;
+  // v3.3 gate: an overlay hijack sits ON TOP of something the user meant to click. A layer that covers no other
+  // clickable element is part of what was clicked (e.g. an icon-font glyph inside a social link, which has no
+  // "visible content" by our test because CSS draws it), not an overlay. Found by the false-alarm stress test.
+  const V_COVERS = CFG.vCovers !== false;
   function vScore(x) {
     if (V_GATE && !x.low_opacity && !x.no_visible_content) return { score: 0, decision: 'allow', gated: true };
+    if (V_COVERS && !x.covers_interactive) return { score: 0, decision: 'allow', gated: true };
     return score('V', x);
   }
   function vFeatures(top, stack, clickAnchor) {
@@ -442,7 +447,7 @@
       const col = kind === 'neutralise' ? '#c62828' : '#ef8f00';
       const box = document.createElement('div');
       box.style.cssText = `font:13px/1.35 system-ui,Segoe UI,Arial,sans-serif;background:#fff;color:#222;border-left:6px solid ${col};box-shadow:0 4px 18px rgba(0,0,0,.25);border-radius:8px;padding:10px 12px;margin-bottom:8px;width:330px;`;
-      box.innerHTML = `<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:4px"><div style="flex:1;font-weight:700;color:${col}">&#128737; Click Intent Guard - ${title}</div></div><div style="white-space:pre-line">${detail}</div>`;
+      box.innerHTML = `<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:4px"><div style="flex:1;font-weight:700;color:${col}">&#128737; TruthClick - ${title}</div></div><div style="white-space:pre-line">${detail}</div>`;
       // close button (x): only removes this message, so a scripted click by the page can do no harm
       const x = document.createElement('button');
       x.textContent = '\u00d7'; x.title = 'Close'; x.setAttribute('aria-label', 'Close');
@@ -746,7 +751,7 @@
       if (!alt && !hHit && !vHit) return hide();
       if (!h && !(v && !v.r.gated)) return hide(); // Alt over plain page content: nothing to score
 
-      let html = '<div style="font-weight:700;margin-bottom:4px">&#128737; Click Intent Guard <span style="font-weight:400;color:#888">(score so far)</span></div>';
+      let html = '<div style="font-weight:700;margin-bottom:4px">&#128737; TruthClick <span style="font-weight:400;color:#888">(score so far)</span></div>';
       if (h) {
         html += head('H', 'Link', h.r);
         html += `<div style="margin-top:2px">Goes to: ${esc(short(N.hrefDesc.get.call(a)))}</div>`;

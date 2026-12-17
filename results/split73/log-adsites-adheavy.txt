@@ -1,0 +1,27 @@
+site 1/25 1497 liteapks.com none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 2/25 1558 dogdrip.net none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 3/25 1946 euronews.com none[0R 0- 0-] cig[0R 0- 0-] decisions=0
+site 4/25 2545 slate.com none[0- 0R 0-] cig[0- 0R 0-] decisions=0
+site 5/25 5053 hola.org none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 6/25 5557 nationalpost.com none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 7/25 5889 nova.rs none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 8/25 6628 thenation.com none[0R 0- 0R] cig[0R 0- 0R] decisions=0
+site 9/25 7255 n1info.rs none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 10/25 8934 ilbe.com none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 11/25 9830 indiarace.com none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 12/25 9867 naijaprey.tv none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 13/25 10078 gumtree.com none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 14/25 10111 animevost.org none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 15/25 10167 77w19.com none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 16/25 10532 manwa.me none[1- 1- 0R] cig[0R 0R 0R] decisions=3
+site 17/25 10533 babu88q.com none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 18/25 11086 financialpost.com none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 19/25 12409 penguin.co.uk none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 20/25 13325 vancouversun.com none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+site 21/25 13619 premiumtimesng.com none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 22/25 14299 torontosun.com none[0R 0R 0R] cig[0R 0R 0R] decisions=0
+site 23/25 15250 flyfrontier.com none[0- 0- undefined-] cig[0- undefined- undefined-] decisions=0
+site 24/25 15651 canada.com none[0- 0R 0R] cig[0- 0R 0R] decisions=0
+site 25/25 16242 robbreport.com none[0- 0- 0-] cig[0- 0- 0-] decisions=0
+wrote C:\Sunway\PythonVS\Sunway\Capstone 2\AdblockerV1\click-intent-guard-prototype2\prototype\results\split73\adsites-s73-adheavy.json 25 sites
+EXIT 0

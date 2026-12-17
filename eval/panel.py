@@ -7,8 +7,8 @@ ROWS = [('Hd2-v2', 'H  Link rewritten at click time by a third-party script'),
         ('Ed2-v2', 'E  Third-party listener cancels the link and redirects to an ad'),
         ('Vd1-v3', 'V  Invisible full-page layer (opacity 0.01) over the button')]
 COLS = [('1-no-ext-after', 'No extension: user lands on the ad page'),
-        ('1-with-ext-detect', 'Click Intent Guard: hijack detected and neutralised'),
-        ('2-with-ext-after', 'Click Intent Guard: intended click restored')]
+        ('1-with-ext-detect', 'TruthClick: hijack detected and neutralised'),
+        ('2-with-ext-after', 'TruthClick: intended click restored')]
 W, H = 640, 300  # each tile (screenshot 1280x600 crop, scaled 0.5)
 PAD, HEAD, ROWH = 14, 40, 30
 font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 17) if os.path.exists('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf') else ImageFont.load_default()
