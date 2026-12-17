@@ -1,3 +1,11 @@
+// IN SIMPLE WORDS: this script tests extensions on our own 240 generated pages (bench/cases.mjs). It starts a
+// small local web server that pretends to be many websites (shop.test, ads-cdn.test, ...), opens each page in
+// Chrome, clicks the link with id "goal" with a real mouse click, and records:
+//   - did the user reach the page they wanted? (intended)
+//   - did an ad page open? (adReached)
+//   - what TruthClick logged ([CIG] lines: indicators, score, decision).
+// "--mode cig-log" runs TruthClick in log-only mode: it scores but never blocks. Those logs are the input for
+// the grid search in eval/calibrate.py. Other modes run TruthClick for real, no extension, or other blockers.
 // Automated evaluation on the self-built benchmark in headless Chrome with an extension loaded.
 // Usage: node eval/run-bench.mjs --mode cig|cig-log|none|ubol|popupguard|popupstrict|redirectblocker|redirectshield
 //                                --split pilot|test|all [--config results/config.json] [--port 8080] [--out file.json]
@@ -17,6 +25,8 @@ const PORT = Number(args.port || 8080);
 const OUT = args.out || path.join(ROOT, 'results', `bench-${MODE}-${SPLIT}.json`);
 const CHROME = process.env.CHROME || '/usr/bin/google-chrome';
 
+// buildCigCopy: copy the extension folder to a temporary folder and write a new config.js into it with the
+// chosen mode (log or enforce) and weights. The real extension folder is not changed.
 export function buildCigCopy(mode, configPath, extra = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cig-ext-'));
   fs.cpSync(path.join(ROOT, 'extension'), dir, { recursive: true });
@@ -27,6 +37,7 @@ export function buildCigCopy(mode, configPath, extra = {}) {
   return dir;
 }
 
+// extensionsFor: which extension folder(s) to load for each --mode.
 export function extensionsFor(mode, configPath, extra) {
   const B = path.join(ROOT, 'baselines');
   switch (mode) {
@@ -39,6 +50,8 @@ export function extensionsFor(mode, configPath, extra) {
   }
 }
 
+// launch: start Chrome with the chosen extension loaded, a fresh profile, and every *.test address pointed at
+// our local test server.
 export async function launch(mode, configPath, extra, port = PORT) {
   const exts = extensionsFor(mode, configPath, extra);
   const userDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cig-prof-'));
@@ -77,6 +90,8 @@ export async function launch(mode, configPath, extra, port = PORT) {
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const norm = (u) => { try { const x = new URL(u); return x.origin + x.pathname.replace(/\/$/, ''); } catch (_) { return u; } };
 
+// runCase: test ONE generated page. Open it, wait, click the #goal link with the mouse, wait, then check every
+// tab: did one reach an ad host? did one reach the intended page? Returns one result row with TruthClick's logs.
 export async function runCase(ctx, c, { preWait = 1000, postWait = 2200, screenshot = null } = {}) {
   const page = await ctx.newPage();
   const cig = [];
@@ -132,6 +147,7 @@ export async function runCase(ctx, c, { preWait = 1000, postWait = 2200, screens
 }
 
 process.on('unhandledRejection', (e) => console.error('unhandled', String(e).slice(0, 200)));
+// main: start the test server, pick the pages of the chosen split, run runCase on each, and save all results to a JSON file.
 async function main() {
   const { srv, cases } = await startServer(PORT);
   const sel = cases.filter((c) => SPLIT === 'all' || c.split === SPLIT).filter((c) => !args.only || args.only.split(',').some((o) => c.id.startsWith(o)));

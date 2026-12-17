@@ -1,3 +1,14 @@
+# IN SIMPLE WORDS (grid search):
+# TruthClick gives each indicator a weight (0, 1, 2 or 3). Which weights are best? This script simply TRIES
+# EVERY COMBINATION. For the H module that is 4^7 = 16,384 combinations, and for each one it also tries every
+# threshold from 0.30 to 0.95 in steps of 0.05. For each try it checks, on the TRAINING pages ("pilot"),
+# which pages would be blocked, and computes F1. It keeps the combination with the best F1 that has at most
+# 5 % false alarms (FPR <= 5 %). The winners are saved to config.json; extension/config.js uses the same numbers.
+# It then measures the chosen settings on the VALIDATION pages ("test") and also runs:
+#   - ablation: equal weights / only the single strongest indicator, to show weighting helps;
+#   - leave-one-out: drop one indicator at a time, to show each one matters;
+#   - sensitivity: how F1 changes if the 'act' threshold is moved.
+# (The 7:3 split run uses eval/calibrate_split.py, which runs this same file on the 168/72 split.)
 """Calibrate per-module weights and thresholds on the PILOT split, then evaluate variants on the TEST split.
 
 Input : feature logs from the extension in log-only mode (results/bench-cig-log-pilot.json, ...-test.json)
@@ -24,6 +35,7 @@ TAUS = np.round(np.arange(0.30, 0.951, 0.05), 2)
 FPR_CAP = 0.05
 
 
+# Read TruthClick's logged indicators for every page of one split (made by run-bench.mjs --mode cig-log).
 def load(split):
     d = json.load(open(os.path.join(RES, f'bench-cig-log-{split}.json')))
     return d['results']
@@ -32,6 +44,7 @@ def load(split):
 E_GATE = '--no-egate' not in sys.argv
 
 
+# site: website of a URL (last two parts of the host name), used by the gate below.
 def site(u):
     from urllib.parse import urlparse
     h = (urlparse(u).hostname or '') if u else ''
@@ -44,6 +57,7 @@ def e_gated(e):
     return (not t) or t.startswith('about:blank') or t.startswith('javascript:') or site(t) == site(e.get('page', ''))
 
 
+# For each page: a table with one row per event of module m and one column per indicator (0 or 1).
 def event_matrix(results, m):
     """Per page: matrix of feature vectors of module m events (H events with no href change are dropped)."""
     out = []
@@ -57,6 +71,7 @@ def event_matrix(results, m):
     return out
 
 
+# page_scores: score of each page with weights w = the HIGHEST event score on that page (same formula as hook.js).
 def page_scores(mats, w):
     w = np.asarray(w, dtype=float)
     den = w.sum()
@@ -65,6 +80,7 @@ def page_scores(mats, w):
     return np.array([(M @ w / den).max() if len(M) else 0.0 for M in mats])
 
 
+# metrics: compare predictions with the true labels -> TP, FP, FN, TN, precision, recall, F1, FPR, FNR, accuracy.
 def metrics(pred, y):
     pred = np.asarray(pred, bool); y = np.asarray(y, bool)
     tp = int((pred & y).sum()); fp = int((pred & ~y).sum()); fn = int((~pred & y).sum()); tn = int((~pred & ~y).sum())
@@ -83,6 +99,7 @@ def module_target(results, m):
     return idx, y
 
 
+# grid_search: the loop over every weight combination and every threshold described at the top of this file.
 def grid_search(results, m, weight_grid=(0, 1, 2, 3), fixed=None):
     mats_all = event_matrix(results, m)
     idx, y = module_target(results, m)
@@ -112,6 +129,7 @@ def grid_search(results, m, weight_grid=(0, 1, 2, 3), fixed=None):
     return best
 
 
+# warn_threshold: pick the lower 'warn' level: the highest threshold below 'act' that still catches every deceptive page, with FPR <= 20 %.
 def warn_threshold(results, m, w, act):
     mats_all = event_matrix(results, m)
     idx, y = module_target(results, m)
@@ -124,6 +142,7 @@ def warn_threshold(results, m, w, act):
     return float(round(max(0.3, act - 0.15), 2))
 
 
+# overall: apply all three modules with given settings; a page is flagged if ANY module reaches its 'act' level.
 def overall(results, cfg):
     cfg = {k: v for k, v in cfg.items() if k in FEATS}
     y = np.array([r['label'] for r in results])
@@ -146,10 +165,12 @@ def overall(results, cfg):
     return res, flagged
 
 
+# to_cfg: put weights and thresholds into the format of config.json / extension/config.js.
 def to_cfg(spec):
     return {m: {'w': dict(zip(FEATS[m], spec[m]['w'])), 'warn': spec[m]['warn'], 'act': spec[m]['act']} for m in FEATS}
 
 
+# main: run the grid search for H, E and V on the pilot pages, save config.json, then evaluate on the test pages.
 def main():
     pilot = load('pilot')
     out = {'fpr_cap': FPR_CAP, 'tau_grid': TAUS.tolist(), 'pilot_pages': len(pilot), 'modules': {}}
