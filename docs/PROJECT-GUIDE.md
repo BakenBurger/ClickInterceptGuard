@@ -66,14 +66,13 @@ Benign twins are important: they prove the extension does **not** block honest b
 |---|---|---|
 | `run-bench.mjs` | Opens each generated page in Chrome (Playwright), clicks the `#goal` link with a real mouse click, records where every tab ends up and TruthClick's log. Modes: `cig-log` (log only, for calibration), `cig` (enforce), `none`, and the 5 comparison extensions. | `results/bench-*.json` |
 | `calibrate.py` | **Grid search**: tries every weight combination (0–3 per indicator) and every threshold, keeps the best F1 with ≤ 5 % false positives on the training pages. Also does ablation and sensitivity on the validation pages. | `config.json`, `calibration.json` |
-| `make_split73.py`, `calibrate_split.py` | Make the 7:3 split (168/72, seed 2026) and run `calibrate.py` on it. *(These two are in the claude.ai project copy, `/prototype/eval/`; copy them to the PC if you want to re-run the split.)* | `data/split73.json`, `results/split73/config.json` |
+| `make_split73.py`, `calibrate_split.py` | Make the 7:3 split (168/72, seed 2026) and run `calibrate.py` on it. | `data/split73.json`, `results/split73/config.json` |
 | `adsites.mjs` | Real **ad-heavy** websites: clicks up to 3 links per site, once without and once with TruthClick, each in a fresh browser. | `results/split73/adsites-*.json` |
-| `realsites.mjs` | Real **normal** websites (Tranco top list): false alarms, page breakage, load time, memory. | `results/split73/realsites-*.json` |
+| `realsites.mjs` | Real **normal** websites (`data/split73/sites-normal.csv`): false alarms, page breakage, load time, memory. | `results/split73/realsites-*.json` |
 | `clicktruth.mjs` | The **automated version of the manual check** (asked by Dr Xu). Records the original link, every URL reached, decides the truth label, and saves screenshots as evidence. Fully explained in `docs/CLICK-TRUTH-METHOD.md`. | `results/clicktruth/<name>/` |
 | `compare_manual.py` | Compares your filled manual sheet (xlsx) with `clicktruth.mjs`, row by row (agreement, kappa, both confusion matrices). | `MANUAL-VS-AUTO.md` |
 | `screen-adheavy-extra.mjs` | Find and screen candidate ad-heavy sites (excluded categories and gambling sites removed). | `data/…csv` |
-| `fpsites.mjs`, `report_fp.py` | Stress test for false alarms on extra normal sites. | `results/FALSEALARM-*.md` |
-| `report*.py`, `summary_s73_adheavy.py`, `panel.py`, `demo-shots.mjs`, `overhead.mjs` | Turn JSON results into tables, figures and screenshots. | `results/*.md`, `*.png` |
+| `summary_s73_adheavy.py` | Turns the real-website JSON results into the summary table. | `results/split73/SUMMARY-S73-ADHEAVY.md` |
 
 ### 1.4 `data/` and `results/`
 
@@ -81,7 +80,9 @@ Benign twins are important: they prove the extension does **not** block honest b
 - `data/manual30-links.csv` = the 30 links of the manual test.
 - `data/easylist.txt` = public ad-domain list, only used by the evaluation to recognise known ad domains (the extension does **not** use it).
 - `results/split73/` = **the current results** (7:3 weights). `results/split73/config.json` is the weight file in use.
-- Older folders/files (`results/config.json`, `results/v1/`, `results/realsites-v2-*.json`) are **old versions**. Do not quote them.
+- `results/bench-cig-log-pilot.json` + `bench-cig-log-test.json` = TruthClick's indicator logs on all 240 generated pages; the grid search reads them.
+- `results/clicktruth/` = the automated click-truth check.
+- Old versions (pre-7:3 weights, v1/v2 runs, old figures) were removed from the folder on 2026-12-18; they are still in the git history if ever needed.
 
 ---
 
@@ -312,7 +313,7 @@ Full table with every line is in **`docs/CLICK-TRUTH-METHOD.md`, section 10**. T
 
 **Live demo idea (1 min, optional):** run `node bench/server.mjs`, open a generated page such as `Hd2-v2` with the
 extension loaded, hold **Alt** over the link to show the score, then click: the red toast appears and the intended
-page opens. Or show `results/screenshots/Hd2-v2-*.png` (before / without / with).
+page opens. Or show the screenshots that `clicktruth.mjs --bench` saves in its `evidence/` folder (before / without / with).
 
 ### 4.2 Likely examiner questions and short answers
 
