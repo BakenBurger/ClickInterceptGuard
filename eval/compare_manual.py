@@ -3,7 +3,7 @@
 Usage:  python eval/compare_manual.py <filled manual sheet .xlsx> results/clicktruth/manual30/clicks.csv
         (the automated run: node eval/clicktruth.mjs --list data/manual30-links.csv --name manual30)
 
-Both sides use the same definitions (the strict ones of manual-test/score.py):
+Both sides use the same definitions (the strict ones):
   truth (hijack)  = an ad / other-site tab or redirect appeared WITHOUT the extension
   flagged         = the extension blocked something / showed its notice WITH the extension on
 Prints the agreement of the two truth labels (count and Cohen's kappa), the agreement of the flagged

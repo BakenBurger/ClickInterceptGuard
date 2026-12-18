@@ -8,7 +8,7 @@
 // the grid search in eval/calibrate.py. Other modes run TruthClick for real, no extension, or other blockers.
 // Automated evaluation on the self-built benchmark in headless Chrome with an extension loaded.
 // Usage: node eval/run-bench.mjs --mode cig|cig-log|none|ubol|popupguard|popupstrict|redirectblocker|redirectshield
-//                                --split pilot|test|all [--config results/config.json] [--port 8080] [--out file.json]
+//                                --split pilot|test|all [--config results/split73/config.json] [--port 8080] [--out file.json]
 import { chromium } from 'playwright-core';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -151,7 +151,7 @@ process.on('unhandledRejection', (e) => console.error('unhandled', String(e).sli
 async function main() {
   const { srv, cases } = await startServer(PORT);
   const sel = cases.filter((c) => SPLIT === 'all' || c.split === SPLIT).filter((c) => !args.only || args.only.split(',').some((o) => c.id.startsWith(o)));
-  const cfgPath = args.config ? path.resolve(args.config) : path.join(ROOT, 'results', 'config.json');
+  const cfgPath = args.config ? path.resolve(args.config) : path.join(ROOT, 'results', 'split73', 'config.json');
   let ctx = await launch(MODE, cfgPath);
   const out = [];
   for (const c of sel) {

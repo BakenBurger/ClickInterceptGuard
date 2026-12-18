@@ -1,11 +1,11 @@
 # Project state (read this first)
 
-Shared notes so every Claude working on this folder (VS Code, claude.ai project) stays in sync. Last updated 2026-12-11 by the claude.ai project. Update this file when you change something below.
+Shared notes so every Claude working on this folder (VS Code, claude.ai project) stays in sync. Last updated 2026-12-18 by the claude.ai project. Update this file when you change something below.
 
 ## Current settings (do not change without the user)
 - **Weights in use: 7:3 pilot/test split**, from `results/split73/config.json`. `extension/config.js` must hold the same H/E/V weights.
 - `extension/config.js` must also keep `"mode": "enforce"`, `"eGate": true`, `"vGate": true` and **`"hover": true`** (this setting turns on the Alt-key info tooltip). Don't regenerate config.js from config.json without adding these back.
-- Old weights are backed up in `results/split73/config-old-weights.js`. `results/config.json` is the OLD (pre-7:3) config; don't use it for new runs.
+- Old weights are backed up in `results/split73/config-old-weights.js`. The old pre-7:3 `results/config.json` was removed; every script now uses `results/split73/config.json` by default.
 - **No adult sites in any run**, automated or manual (user's rule). Gambling/betting sites are avoided too.
 
 ## Current real-world results (the only ones the poster uses)
@@ -30,3 +30,8 @@ Shared notes so every Claude working on this folder (VS Code, claude.ai project)
 
 ## Beginner comments (added 2026-12-17)
 - Plain-English comments were added to `extension/*.js`, `eval/clicktruth.mjs`, `eval/run-bench.mjs`, `eval/calibrate.py`, `eval/calibrate_split.py` (comments only; code checked token-for-token identical). `docs/HOW-THE-CODE-WORKS.md` is the beginner walkthrough (incl. `manifest.json` explained). Line numbers in `docs/PROJECT-GUIDE.md` and `docs/CLICK-TRUTH-METHOD.md` were updated to the commented files. The user did not write most of the code: keep comments in simple English.
+
+## Clean-up (2026-12-18)
+- Removed unused and superseded files: old pre-7:3 results (top of `results/`, `results/v1/`, `results/screenshots/`), the false-alarm stress test (`eval/fpsites.mjs`, `eval/report_fp.py`, `data/fpsites-*.csv`), old report/figure scripts (`eval/report.py`, `panel.py`, `demo-shots.mjs`, `overhead.mjs`, `merge.py`), the old 25-site manual kit (`manual-test-sheet.csv`, `score.py`), `data/v1-sites*.csv`, `data/adsites-adheavy.csv`, and the first extra ad-heavy run (`*-run1*` in `results/split73/`). All still in git history.
+- Kept: `results/bench-cig-log-pilot.json` / `-test.json` (input of the grid search; re-running `calibrate_split.py` on them reproduces `results/split73/config.json` exactly), every Excel sheet in `manual-test/`, and the filled final manual sheet copied in as `manual-test/manual-test-30-v2-FINAL-result.xlsx`.
+- `adsites.mjs`, `realsites.mjs` and `run-bench.mjs` now default to `results/split73/config.json`.

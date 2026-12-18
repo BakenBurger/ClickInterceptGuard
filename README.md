@@ -19,14 +19,11 @@ A Manifest V3 Chromium extension that detects three kinds of click interception
 | `eval/make_split73.py`, `eval/calibrate_split.py`, `data/split73.json` | The 7:3 split of the 240 generated pages (168 training : 72 validation) and the grid search on it. |
 | `eval/adsites.mjs`, `eval/screen-adheavy-extra.mjs`, `eval/summary_s73_adheavy.py` | Real-world run on ad-heavy sites (lists in `data/split73/`) and its summary. |
 | `eval/clicktruth.mjs`, `eval/compare_manual.py` | Automated click-truth check (the automated version of the manual test) and the manual-vs-automated comparison. Method: `docs/CLICK-TRUTH-METHOD.md`. |
-| `eval/fpsites.mjs`, `eval/report_fp.py` | False-alarm stress test on normal sites (`results/FALSEALARM-V32.md`). |
-| `manual-test/` | Manual test kit (sheet, `score.py`). |
+| `manual-test/` | The Excel sheets of the manual test (30 ad-heavy sites); `manual-test-30-v2-FINAL-result.xlsx` is the filled one with the 7:3 weights. See `manual-test/README.md`. |
 | `docs/` | `HOW-THE-CODE-WORKS.md` (plain-English walkthrough of one click, and `manifest.json` explained line by line, since JSON cannot hold comments), `CLICK-TRUTH-METHOD.md` (final-report write-up), `PROJECT-GUIDE.md` (presentation/viva guide). |
-| `eval/realsites.mjs` | Tranco top-site run: false positives, breakage (with vs without), page-load and memory overhead. |
-| `eval/demo-shots.mjs`, `eval/panel.py` | Screenshots of the extension acting on pages, and the poster figure. |
-| `eval/report.py` | Builds `results/RESULTS.md` and the figures from the measured JSON files. |
+| `eval/realsites.mjs` | Normal-site run (the 50 normal sites in `data/split73/sites-normal.csv`): false alarms, breakage (with vs without), page-load and memory overhead. |
 | `baselines/` | Not included (third-party code): download the CRX files from the Chrome Web Store, see below. |
-| `results/` | All measured outputs (JSON), tables and figures. **Current results:** `results/split73/` (7:3 weights: `SPLIT73-RESULTS.md` for generated pages, `REALWORLD-S73.md` for 64 ad-heavy + 50 normal real sites) and `results/clicktruth/` (automated click-truth check). Older files in `results/` (top level, `v1/`) used the pre-7:3 weights. |
+| `results/` | All measured outputs (JSON), tables and figures. **Current results:** `results/split73/` (7:3 weights: `SPLIT73-RESULTS.md` for generated pages, `REALWORLD-S73.md` for 64 ad-heavy + 50 normal real sites) and `results/clicktruth/` (automated click-truth check). `results/bench-cig-log-pilot.json` and `bench-cig-log-test.json` are the indicator logs of all 240 generated pages that the grid search reads. |
 
 ## How it works (maps to the poster pipeline)
 
@@ -54,8 +51,8 @@ New to the code? Start with `docs/HOW-THE-CODE-WORKS.md`, then read the "In simp
 
 ```bash
 npm install                    # playwright-core
-pip install numpy matplotlib pillow
-# comparison extensions (unpacked into baselines/<name>/):
+pip install numpy openpyxl
+# comparison extensions (unpacked into baselines/<name>/), only needed for the comparison table:
 #   ubol            ddkjiahejlhfcafbddmgiahcphecmpfh  (uBlock Origin Lite)
 #   popupguard      ebpnmjkhlljiilkobejkdbhjjmjmjiaf
 #   popupstrict     aefkmifgmaafnojlojpnekbpbmjiiogg  (Popup Blocker (strict))
@@ -64,20 +61,18 @@ pip install numpy matplotlib pillow
 # CRX URL: https://clients2.google.com/service/update2/crx?response=redirect&prodversion=158.0&acceptformat=crx2,crx3&x=id%3D<ID>%26uc
 # then unzip the .crx into baselines/<name>/
 
-node eval/run-bench.mjs --mode cig-log --split pilot      # indicator logs for calibration
-node eval/run-bench.mjs --mode cig-log --split test
-python3 eval/calibrate.py                                 # writes results/config.json
-node eval/run-bench.mjs --mode cig  --split test          # live run with the frozen config
-node eval/run-bench.mjs --mode none --split test          # and: ubol, popupguard, popupstrict, redirectblocker-on, redirectshield-on
-node eval/realsites.mjs --n 30 --k 3                      # needs data/top-1m.csv from https://tranco-list.eu
-python3 eval/report.py
-
-# current (7:3 split) weights and results
+# 1. weights: indicator logs of the 240 generated pages, then grid search on the 7:3 split
+node eval/run-bench.mjs --mode cig-log --split pilot      # -> results/bench-cig-log-pilot.json
+node eval/run-bench.mjs --mode cig-log --split test       # -> results/bench-cig-log-test.json
 python3 eval/make_split73.py                              # writes data/split73.json (168 training : 72 validation)
 python3 eval/calibrate_split.py data/split73.json results/split73   # grid search -> results/split73/config.json
-node eval/adsites.mjs --list data/split73/sites-adheavy.csv --config results/split73/config.json
+
+# 2. real websites (all scripts use results/split73/config.json by default)
+node eval/adsites.mjs --list data/split73/sites-adheavy.csv --out results/split73/adsites-s73-adheavy.json
+node eval/realsites.mjs --domains data/split73/sites-normal.csv --n 50 --k 3 --inject --version s73 --out results/split73/realsites-s73-normal.json
 python3 eval/summary_s73_adheavy.py
-# automated click-truth check (see docs/CLICK-TRUTH-METHOD.md)
+
+# 3. automated click-truth check (see docs/CLICK-TRUTH-METHOD.md)
 node eval/clicktruth.mjs --bench all
 node eval/clicktruth.mjs --list data/manual30-links.csv --name manual30
 ```

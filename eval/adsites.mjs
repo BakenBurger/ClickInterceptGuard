@@ -17,7 +17,7 @@ const args = Object.fromEntries(process.argv.slice(2).reduce((a, x, i, arr) => (
 const N = Number(args.n || 50), K = Number(args.k || 3);
 const LIST = path.resolve(args.list || path.join(ROOT, 'data', 'split73', 'sites-adheavy.csv'));
 const OUT = path.resolve(args.out || path.join(ROOT, 'results', 'split73', 'adsites-s73-adheavy.json'));
-const CONFIG = path.resolve(args.config || path.join(ROOT, 'results', 'config.json'));
+const CONFIG = path.resolve(args.config || path.join(ROOT, 'results', 'split73', 'config.json'));
 const CHROME = process.env.CHROME || (process.platform === 'win32' ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : '/usr/bin/google-chrome');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

@@ -12,8 +12,8 @@
 """Calibrate per-module weights and thresholds on the PILOT split, then evaluate variants on the TEST split.
 
 Input : feature logs from the extension in log-only mode (results/bench-cig-log-pilot.json, ...-test.json)
-Output: results/config.json         (frozen weights + tau_warn / tau_act, loaded by the extension)
-        results/calibration.json    (grid-search details, ablation and sensitivity on the test split)
+Output: results/split73/config.json (when run through calibrate_split.py; frozen weights + tau_warn / tau_act, loaded by the extension)
+        results/split73/calibration.json (grid-search details, ablation and sensitivity on the test split)
 
 Score of one event for module m:  S = sum_i w_i x_i / sum_i w_i  (x_i in {0,1}, w_i in {0,1,2,3}).
 Score of a page for module m   :  max over that module's events on the page.
