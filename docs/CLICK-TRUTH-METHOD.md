@@ -46,8 +46,8 @@ flowchart LR
 
 ## 2. How links are chosen and clicked
 
-**Sites.** Real sites come from a CSV list (`site,type` columns, e.g. `results/split73/sites-114.csv`:
-64 ad-heavy + 50 normal sites). The script refuses any domain that matches an adult-content keyword list,
+**Sites.** Real sites come from a CSV list (`site,type` or `site,group` columns, e.g. `results/split73/sites-200.csv`:
+42 high-risk + 158 mainstream sites). The script refuses any domain that matches an adult-content keyword list,
 because no adult site may be used in any run. Generated pages come from the local benchmark server
 (`bench/server.mjs`, 240 pages).
 
@@ -438,7 +438,7 @@ similar but not identical numbers, and the saved evidence records what was seen 
 
 ```bash
 # real sites (adult domains are refused automatically)
-node eval/clicktruth.mjs --list results/split73/sites-114.csv --k 3 --name sites114
+node eval/clicktruth.mjs --list results/split73/sites-200.csv --k 3 --name sites200
 # the 30 manual-test links, then compare with the filled manual sheet
 node eval/clicktruth.mjs --list data/manual30-links.csv --name manual30
 python eval/compare_manual.py ..\..\manual-test-30-v2.xlsx results/clicktruth/manual30/clicks.csv

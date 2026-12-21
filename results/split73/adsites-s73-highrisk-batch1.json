@@ -1,0 +1,861 @@
+{
+ "tranco_list": "382KL",
+ "version": "v3",
+ "chrome": "158.0.8127.88",
+ "date": "2026-12-21T10:17:42.636Z",
+ "selection": "# split73 high-risk batch 1 (21 Dec 2026): unused rows of sites-adheavy-extra.csv, checked by hand (blmangafree.com, paglu-game.in, funnyanimalsclub.com left out; arrowfilms/ulketv/bunmanga were unusable on 11 Dec)",
+ "k": 3,
+ "group": null,
+ "sites": [
+  {
+   "rank": 84630,
+   "domain": "hdmp4mania2.com",
+   "popNetworks": [
+    "omg10.com",
+    "obqj2.com"
+   ],
+   "ok": true,
+   "home": "https://hdmp4mania2.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "index.php",
+      "href": "https://hdmp4mania2.com/index.php",
+      "area": 7600,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://hdmp4mania2.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://signamentswithd.com/dnNtV1pJEB5qORg9JwYxHjE8H2tBEDgjERArJ28LRjVYMxIFVQw1LktDSyU%2FEk5ccSkbTlxhfB1OCTgtGB8CNj5TQV06NQAaCCR%2FREMaJT8FBwE%2BNBFWX2cpHhwaJH9EQwslPxNWX2c3GREEOz9TQV0mLxcfBCMjUAVQZnRFR0NkYlhESyQuBU5fcSoEHVBnfBMeD2pqUAcEM2dHQV5haEdBSyUiD05cZWJGLFVnalAaAzRnRlUYandEVQskZ0dVHzI8SxsZIyoFVl4Wf0Q1SGUcHhcAJ24bEgM%2BO0RdDjg3U0ErcT4FBwFqMgIHHSR%2FRTJIZRxTQSs%2FPhsDWTo7GBoMZXQVHAByaDAaAzM%2FDl0dPypQGR4jZ0ZVCDkoS0NLOzkDElA6NQwaATs7U0ErYnRGVl9ncgEaAzM1AQBIZWoYB0hlakdDQ2d%2FRTFIZWoBGgNhblNAL3JoRgtbY3NTQV02KgYfCCA%2FFBgEI39ENVhkbVhAW3JoRlsGPy4bH0hlGVNBXTszHRZIZWoRFg48NV9WX2c5HgECOj9TQStmb05dXXliR0FaeWJOVl9nKRcVDCUzU0ErYmlBXV5hfAUWDic2FwdQADMYFwIgKVAACDQqGhIZIT8ETlxndEZVHjI5EAUBan9EQSM4LlgySGUcNAEMOT5TQV9yaTQFSGQeU0FfZW5YQ0NndEZWX2V%2FRDBIZWpTQV8UMgQcAD4vG1ZfZX9FMRtyaTJWX2VrQ0tDZ3ROQl9gdE5LSGVoUAAINDcZFwg7Z1AHFzNnRlUYOzUVTks%2BPEtDSzQuS0JLNC4VTlpxBUUBIiNnR0RUYGJCRFVla0FEVHEvAgFcampGSV1nYEZASyIuBEFQZ3wDBx9kZ0ZVGCMoQk5dcS8CAVhqalAGGSVsS0NLIi4ERFBnfAASAT4%2BS0I%3D",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://hdmp4mania2.com/index.php",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://signamentswithd.com/bzNGb2NQUDVSNSoGMTo2A1QjBCECVisLVz50Llk5XF8DDjscFScNF1IDYB0GCw53SRACDndZRQQOIgAUAV8pDgdKAXYCDBlaIxxGXQMxHQYcRyoGDQgWdF8QB1wxHEZdAyAdBgoWdF8OAFEvAwZKAXYeFg5fLxsaSUV7Xk1cB2hcW0EEYBwXHA50SRMdXXtfRQpeJFJTSUcvC15eAXVZUV4BYB0bFg53XVtfbH5fU0laKAxeXxUzUk5dFSAcXl4VNAoFUlsyGxMcFnUuRl11Y10lB1crH1cCUigGAl0dJQAOSgEASQccRypSCxtHNhxGXHJjXSVKAQAHBwJDcgICAVonXU0MXCtKUSlaKAsGFx02BxNJWTUbXl8VIwERUgNgAwAaUnsCDBVaKgMCSgEAWk1fFnRfSxhaKAsMGEBjXVMBR2NdU14DaF9GXHFjXVMYWihZV0oABEpRX0twW0pKAXYOEx9fIxgGDVgvG0ZddXNcVEEAcEpRXxstBxcCX2NdIEoBdgMKBFZjXVMIViUEDEYWdF8AB0EpAgZKAQBeVlcddkFbXgFxQVtXFnRfEA5VJx0KSgEAWlBYHXVZRRxWJR8PDkd7OAoBVykYEElAIwwTA1IyGQYdDndfTV8VNQoACUUqUkZdAQgAF0FyY10lLUEnAQdKAXRKUC1FY1wnSgF0XVdBA2hfTV8WdF1GXXBjXVNKAXQsCx1cKwYWAhZ0XUZccTBKUCsWdF1SWgtoX01XAnRYTVcLY11RSUAjDA4AVyMDXklHPAteXxUzAwwMDmAGBVIDYAwXUgJgDBcMDnFJPCpxNhpeXgR%2FWFtbBH5cUV0Dc0kWG0F3UlNfCXZfWV8AYBoXHQF7X0UaRzRcXl8VMxsRWw52SRYbQXNSU0lGMh1VUgNgGhcdBHtfRRlSKgYHUgI%3D",
+        "initiator": "https://d33f51dyacx7bd.cloudfront.net/?aydfd=1236212"
+       }
+      ],
+      "costs": [
+       1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 85939,
+   "domain": "burningseries.ac",
+   "popNetworks": [
+    "achcdn.com"
+   ],
+   "ok": true,
+   "home": "https://burningseries.ac/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "serie/PLUTO/1/1-Folge-1/des",
+      "href": "https://burningseries.ac/serie/PLUTO/1/1-Folge-1/des",
+      "area": 6500,
+      "covered": false,
+      "text": "PLUTO"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://burningseries.ac/serie/PLUTO/1/1-Folge-1/des",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://burningseries.ac/serie/PLUTO/1/1-Folge-1/des",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "serie/Dragon-Ball-Super-Beerus/1/11-Climax-F/des",
+      "href": "https://burningseries.ac/serie/Dragon-Ball-Super-Beerus/1/11-Climax-F/des",
+      "area": 6500,
+      "covered": false,
+      "text": "Dragon Ball Super: Beerus"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://burningseries.ac/serie/Dragon-Ball-Super-Beerus/1/11-Climax-F/des",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://burningseries.ac/serie/Dragon-Ball-Super-Beerus/1/11-Climax-F/des",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "serie/Kanojo-no-Tomodachi-My-Girlfriend-s-Friend/1/12-Episode-12/des",
+      "href": "https://burningseries.ac/serie/Kanojo-no-Tomodachi-My-Girlfriend-s-Friend/1/12-Episode-12/des",
+      "area": 6500,
+      "covered": false,
+      "text": "Kanojo no Tomodachi | My Girlfriend’s Fr"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://burningseries.ac/serie/Kanojo-no-Tomodachi-My-Girlfriend-s-Friend/1/12-Episode-12/des",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://burningseries.ac/serie/Kanojo-no-Tomodachi-My-Girlfriend-s-Friend/1/12-Episode-12/des",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 97879,
+   "domain": "lelscan.net",
+   "popNetworks": [
+    "adskeeper.co.uk"
+   ],
+   "ok": true,
+   "home": "https://lelscan.net/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/one-piece/chapitre-1202/",
+      "href": "https://lelscan.net/one-piece/chapitre-1202/",
+      "area": 27732.2265625,
+      "covered": false,
+      "text": "One Piece\nChapitre 1202"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://lelscan.net/one-piece/chapitre-1202/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://lelscan.net/one-piece/chapitre-1202/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/one-punch-man/chapitre-244/",
+      "href": "https://lelscan.net/one-punch-man/chapitre-244/",
+      "area": 27732.2265625,
+      "covered": false,
+      "text": "One Punch Man\nChapitre 244"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://lelscan.net/one-punch-man/chapitre-244/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://lelscan.net/one-punch-man/chapitre-244/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/blue-lock/chapitre-371/",
+      "href": "https://lelscan.net/blue-lock/chapitre-371/",
+      "area": 27732.2265625,
+      "covered": false,
+      "text": "Blue Lock\nChapitre 371"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://lelscan.net/blue-lock/chapitre-371/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://lelscan.net/blue-lock/chapitre-371/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 313817,
+   "domain": "sharemania.us",
+   "popNetworks": [
+    "madurird.com"
+   ],
+   "ok": true,
+   "home": "https://sharemania.us/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "forums/music-video-artists-collections.150/",
+      "href": "https://sharemania.us/forums/music-video-artists-collections.150/",
+      "area": 5521.875,
+      "covered": false,
+      "text": "Music Video Artist's Collections"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sharemania.us/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://us.shein.com/shein-picks.html?onelink=18/54pm87hsg8p7&requestId=olw-6bxoeik6egs8&url_from=affiliate_af_b_33_240_0&click_id=1158821398760919957&sub_id=1&campaign_id=stbk&source_id=12347303&placement_id=101&network=&keyword=&cdn_rsite=cf&ref=www&rep=dir&ret=us",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sharemania.us/forums/music-video-artists-collections.150/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "forums/interviews-tv-shows-others.8/",
+      "href": "https://sharemania.us/forums/interviews-tv-shows-others.8/",
+      "area": 5414.625,
+      "covered": false,
+      "text": "Interviews / TV shows / Others"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sharemania.us/forums/interviews-tv-shows-others.8/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sharemania.us/forums/interviews-tv-shows-others.8/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "forums/live-video-artists-collections.147/",
+      "href": "https://sharemania.us/forums/live-video-artists-collections.147/",
+      "area": 5181.75,
+      "covered": false,
+      "text": "Live Video Artist's Collections"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sharemania.us/forums/live-video-artists-collections.147/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sharemania.us/forums/live-video-artists-collections.147/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 401219,
+   "domain": "falconstreams.st",
+   "popNetworks": [
+    "hai8g.com"
+   ],
+   "ok": true,
+   "home": "https://falconstreams.st/home1",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/live/premier-league/match/chelsea-vs-aston-villa/6b1e36c2dbc1997b0bb99de3",
+      "href": "https://falconstreams.st/live/premier-league/match/chelsea-vs-aston-villa/6b1e36c2dbc1997b0bb99de3",
+      "area": 37768.002685546875,
+      "covered": false,
+      "text": "in 9 hours 45 min\nChelsea vs Aston Villa"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://falconstreams.st/live/premier-league/match/chelsea-vs-aston-villa/6b1e36c2dbc1997b0bb99de3",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://falconstreams.st/live/premier-league/match/chelsea-vs-aston-villa/6b1e36c2dbc1997b0bb99de3",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/live/la-liga/match/deportivo-de-a-corua-vs-real-madrid/6b1f884ddbc1997b0bb99e4c",
+      "href": "https://falconstreams.st/live/la-liga/match/deportivo-de-a-corua-vs-real-madrid/6b1f884ddbc1997b0bb99e4c",
+      "area": 36916.026123046875,
+      "covered": false,
+      "text": "LIVE\nDeportivo de A Coruña vs Real Madri"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://falconstreams.st/live/la-liga/match/deportivo-de-a-corua-vs-real-madrid/6b1f884ddbc1997b0bb99e4c",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://falconstreams.st/live/la-liga/match/deportivo-de-a-corua-vs-real-madrid/6b1f884ddbc1997b0bb99e4c",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 629418,
+   "domain": "dramaplanets.online",
+   "popNetworks": [
+    "asiafilm.org",
+    "effectivecpmnetwork.com"
+   ],
+   "ok": true,
+   "home": "https://www.dramaplanets.online/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.dramaplanets.online/2026/12/httpswww.dramaplanets.online202612gift-2026.html.html",
+      "href": "https://www.dramaplanets.online/2026/12/httpswww.dramaplanets.online202612gift-2026.html.html",
+      "area": 6257.796875,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.dramaplanets.online/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.dramaplanets.online/2026/12/httpswww.dramaplanets.online202612gift-2026.html.html",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.dramaplanets.online/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://www.dramaplanets.online/2026/12/httpswww.dramaplanets.online202612gift-2026.html.html",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.dramaplanets.online/2026/12/tantara-2026-korean-drama.html",
+      "href": "https://www.dramaplanets.online/2026/12/tantara-2026-korean-drama.html",
+      "area": 6257.796875,
+      "covered": false,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.dramaplanets.online/2026/12/tantara-2026-korean-drama.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.dramaplanets.online/2026/12/tantara-2026-korean-drama.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://www.dramaplanets.online/2026/12/family-matters-season-2-2026.html",
+      "href": "https://www.dramaplanets.online/2026/12/family-matters-season-2-2026.html",
+      "area": 5335.3125,
+      "covered": true,
+      "text": "Family Matters Season 2 (2026)"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.dramaplanets.online/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.dramaplanets.online/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "unusable": [
+  {
+   "rank": 219220,
+   "domain": "ahdaf-kooora.net",
+   "popNetworks": [
+    "adcash.com"
+   ],
+   "ok": true,
+   "home": "https://ahdaf-kooora.net/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "forumdisplay.php?s=c6db0aef38e27eb772f0af62eca000b0&f=161",
+      "href": "https://ahdaf-kooora.net/forumdisplay.php?s=c6db0aef38e27eb772f0af62eca000b0&f=161",
+      "area": 3795.515625,
+      "covered": false,
+      "text": "مباريات كاملة :: كأس العالم 2026"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://ahdaf-kooora.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://ahdaf-kooora.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "forumdisplay.php?s=c6db0aef38e27eb772f0af62eca000b0&f=160",
+      "href": "https://ahdaf-kooora.net/forumdisplay.php?s=c6db0aef38e27eb772f0af62eca000b0&f=160",
+      "area": 3664.296875,
+      "covered": false,
+      "text": "أهداف مباريات كأس العالم 2026"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://ahdaf-kooora.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://ahdaf-kooora.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "link": {
+      "raw": "faq.php?s=c6db0aef38e27eb772f0af62eca000b0",
+      "href": "https://ahdaf-kooora.net/faq.php?s=c6db0aef38e27eb772f0af62eca000b0",
+      "area": 1326.265625,
+      "covered": false,
+      "text": "بالضغط هنا"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://ahdaf-kooora.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://ahdaf-kooora.net/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  }
+ ]
+}

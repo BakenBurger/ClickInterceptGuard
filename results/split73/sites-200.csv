@@ -1,0 +1,201 @@
+site,group,old_type,tranco_rank,in_poster_run,clicks_compared,hijacked_without_extension,hijacked_clicks,blocked_by_TruthClick,missed,blocks_on_no_ad_clicks,TruthClick_outcome
+liteapks.com,high-risk,ad-heavy,1497,Y,3,N,0,0,0,0,"no hijack, no action"
+naijaprey.tv,high-risk,ad-heavy,9867,Y,2,N,0,0,0,0,"no hijack, no action"
+animevost.org,high-risk,ad-heavy,10111,Y,3,N,0,0,0,0,"no hijack, no action"
+77w19.com,high-risk,ad-heavy,10167,Y,3,N,0,0,0,0,"no hijack, no action"
+manwa.me,high-risk,ad-heavy,10532,Y,3,Y,2,2,0,1,blocked 2/2 hijacks; 1 block(s) on clicks with no ad seen without extension
+babu88q.com,high-risk,ad-heavy,10533,Y,3,N,0,0,0,0,"no hijack, no action"
+katfile.com,high-risk,ad-heavy,41995,Y,1,N,0,0,0,0,"no hijack, no action"
+animesdigital.org,high-risk,ad-heavy,75483,Y,3,N,0,0,0,0,"no hijack, no action"
+animeallstar30.com,high-risk,ad-heavy,83367,Y,3,Y,2,2,0,1,blocked 2/2 hijacks; 1 block(s) on clicks with no ad seen without extension
+hdmp4mania2.com,high-risk,new high-risk,84630,N,1,Y,1,1,0,0,blocked 1/1 hijacks
+burningseries.ac,high-risk,new high-risk,85939,N,3,N,0,0,0,0,"no hijack, no action"
+mtl-novel.com,high-risk,ad-heavy,85950,Y,3,N,0,0,0,0,"no hijack, no action"
+lelscan.net,high-risk,new high-risk,97879,N,3,N,0,0,0,0,"no hijack, no action"
+klmanga.chat,high-risk,ad-heavy,106391,Y,3,N,0,0,0,0,"no hijack, no action"
+streamruby.com,high-risk,ad-heavy,123121,Y,1,N,0,0,0,0,"no hijack, no action"
+apksum.com,high-risk,ad-heavy,158750,Y,3,Y,1,0,1,0,blocked 0/1 hijacks
+mangayi.com,high-risk,ad-heavy,185769,Y,3,Y,1,1,0,2,blocked 1/1 hijacks; 2 block(s) on clicks with no ad seen without extension
+smartpelis.tv,high-risk,ad-heavy,199430,Y,2,N,0,0,0,0,"no hijack, no action"
+todaytvseries.one,high-risk,ad-heavy,202575,Y,3,Y,1,0,1,0,blocked 0/1 hijacks
+episodebd.com,high-risk,ad-heavy,215110,Y,1,N,0,0,0,1,1 block(s) on clicks with no ad seen without extension
+devilnovels.com,high-risk,ad-heavy,219921,Y,3,N,0,0,0,3,3 block(s) on clicks with no ad seen without extension
+torrentkitty.tv,high-risk,ad-heavy,226227,Y,2,N,0,0,0,0,"no hijack, no action"
+filmyhit.com,high-risk,ad-heavy,234897,Y,1,N,0,0,0,0,"no hijack, no action"
+ridomovies.org,high-risk,ad-heavy,236063,Y,1,N,0,0,0,0,"no hijack, no action"
+sharemania.us,high-risk,new high-risk,313817,N,3,Y,1,0,1,0,blocked 0/1 hijacks
+watchlakorn.in,high-risk,ad-heavy,386887,Y,3,N,0,0,0,0,"no hijack, no action"
+falconstreams.st,high-risk,new high-risk,401219,N,2,N,0,0,0,0,"no hijack, no action"
+worldofmods.ru,high-risk,ad-heavy,467923,Y,3,N,0,0,0,0,"no hijack, no action"
+comichubfree.com,high-risk,ad-heavy,506309,Y,3,Y,2,1,1,1,blocked 1/2 hijacks; 1 block(s) on clicks with no ad seen without extension
+farsi4hd.com,high-risk,ad-heavy,523825,Y,2,Y,1,0,1,0,blocked 0/1 hijacks
+shademanga.com,high-risk,ad-heavy,556139,Y,3,N,0,0,0,0,"no hijack, no action"
+filmezek.com,high-risk,ad-heavy,573264,Y,3,N,0,0,0,0,"no hijack, no action"
+torfiles.ru,high-risk,ad-heavy,573543,Y,2,N,0,0,0,0,"no hijack, no action"
+fsharetv.com,high-risk,ad-heavy,612558,Y,3,Y,1,0,1,0,blocked 0/1 hijacks
+moviebaztv.com,high-risk,ad-heavy,618166,Y,3,Y,2,0,2,0,blocked 0/2 hijacks
+dramaplanets.online,high-risk,new high-risk,629418,N,3,N,0,0,0,0,"no hijack, no action"
+broodingmovies.com,high-risk,new high-risk,633614,N,3,N,0,0,0,0,"no hijack, no action"
+iwatchtheoffice.cc,high-risk,new high-risk,639790,N,3,N,0,0,0,0,"no hijack, no action"
+fmovies.today,high-risk,new high-risk,661357,N,1,N,0,0,0,0,"no hijack, no action"
+jojolandsmanga.com,high-risk,new high-risk,702491,N,1,Y,1,0,1,0,blocked 0/1 hijacks
+gogasports.com,high-risk,new high-risk,712093,N,3,Y,3,3,0,0,blocked 3/3 hijacks
+jojolionmanga.com,high-risk,new high-risk,714718,N,2,Y,2,1,1,0,blocked 1/2 hijacks
+dogdrip.net,mainstream,ad-heavy,1558,Y,3,N,0,0,0,0,"no hijack, no action"
+euronews.com,mainstream,ad-heavy,1946,Y,3,N,0,0,0,0,"no hijack, no action"
+julydns.com,mainstream,normal,2041,Y,1,N,0,0,0,0,no false alarm
+hostpoint.ch,mainstream,normal,2042,Y,3,N,0,0,0,0,no false alarm
+dhl.com,mainstream,normal,2043,Y,2,N,0,0,0,0,no false alarm
+intentiq.com,mainstream,normal,2045,Y,1,N,0,0,0,0,no false alarm
+railway.app,mainstream,normal,2047,Y,3,N,0,0,0,0,no false alarm
+ninjarmm.com,mainstream,normal,2049,Y,3,N,0,0,0,0,no false alarm
+segment.io,mainstream,normal,2050,Y,3,N,0,0,0,0,no false alarm
+crowdstrike.com,mainstream,normal,2051,Y,3,N,0,0,0,0,no false alarm
+semanticscholar.org,mainstream,normal,2053,Y,0,N,0,0,0,0,no false alarm
+xinhuanet.com,mainstream,normal,2055,Y,3,N,0,0,0,0,no false alarm
+meetup.com,mainstream,normal,2057,Y,1,N,0,0,0,0,no false alarm
+lego.com,mainstream,normal,2058,Y,2,N,0,0,0,0,no false alarm
+acrobat.com,mainstream,normal,2060,Y,2,N,0,0,0,0,no false alarm
+google.it,mainstream,normal,2061,Y,2,N,0,0,0,0,no false alarm
+mongodb.com,mainstream,normal,2062,Y,3,N,0,0,0,0,no false alarm
+scientificamerican.com,mainstream,normal,2063,Y,3,N,0,0,0,0,no false alarm
+vice.com,mainstream,normal,2065,Y,2,N,0,0,0,0,no false alarm
+ssl.com,mainstream,normal,2066,Y,3,N,0,0,0,0,no false alarm
+loopia.se,mainstream,normal,2067,Y,2,N,0,0,0,0,no false alarm
+npmjs.com,mainstream,normal,2069,Y,3,N,0,0,0,0,no false alarm
+iqiyi.com,mainstream,normal,2070,Y,0,N,0,0,0,0,no false alarm
+adswizz.com,mainstream,normal,2071,Y,1,N,0,0,0,0,no false alarm
+oreilly.com,mainstream,normal,2073,Y,2,N,0,0,0,0,no false alarm
+stripe.network,mainstream,normal,2075,Y,1,N,0,0,0,0,no false alarm
+broadcom.com,mainstream,normal,2076,Y,3,N,0,0,0,0,no false alarm
+bing-pe.com,mainstream,normal,2077,Y,3,N,0,0,0,0,no false alarm
+coinbase.com,mainstream,normal,2079,Y,1,N,0,0,0,0,no false alarm
+udemy.com,mainstream,normal,2082,Y,0,N,0,0,0,0,no false alarm
+sony.com,mainstream,normal,2083,Y,3,N,0,0,0,0,no false alarm
+trip.com,mainstream,normal,2084,Y,3,N,0,0,0,0,no false alarm
+freebsd.org,mainstream,normal,2085,Y,2,N,0,0,0,0,no false alarm
+bls.gov,mainstream,normal,2087,Y,3,N,0,0,0,0,no false alarm
+mitre.org,mainstream,normal,2089,Y,3,N,0,0,0,0,no false alarm
+toasttab.com,mainstream,normal,2091,Y,3,N,0,0,0,0,no false alarm
+medal.tv,mainstream,normal,2093,Y,3,N,0,0,0,0,no false alarm
+mega.nz,mainstream,normal,2094,Y,2,N,0,0,0,0,no false alarm
+logitech.com,mainstream,normal,2095,Y,3,N,0,0,0,0,no false alarm
+tawk.to,mainstream,normal,2096,Y,3,N,0,0,0,0,no false alarm
+mindbox.ru,mainstream,normal,2099,Y,3,N,0,0,0,0,no false alarm
+vivox.com,mainstream,normal,2100,Y,3,N,0,0,0,0,no false alarm
+fb.watch,mainstream,normal,2101,Y,1,N,0,0,0,0,no false alarm
+datto.com,mainstream,normal,2102,Y,3,N,0,0,0,0,no false alarm
+ex.co,mainstream,normal,2104,Y,1,N,0,0,0,0,no false alarm
+m.me,mainstream,normal,2106,Y,2,N,0,0,0,0,no false alarm
+connatix.com,mainstream,normal,2107,Y,2,N,0,0,0,0,no false alarm
+thousandeyes.com,mainstream,normal,2109,Y,3,N,0,0,0,0,no false alarm
+ubnt.com,mainstream,normal,2115,Y,3,N,0,0,0,0,no false alarm
+evergage.com,mainstream,normal,2116,Y,1,N,0,0,0,0,no false alarm
+utoronto.ca,mainstream,normal,2118,Y,0,N,0,0,0,0,no false alarm
+feishu.cn,mainstream,normal,2125,Y,3,N,0,0,0,0,no false alarm
+amazonaws.com.cn,mainstream,new mainstream,2127,N,3,N,0,0,0,0,no false alarm
+a.co,mainstream,new mainstream,2128,N,0,N,0,0,0,0,no false alarm
+truste.com,mainstream,new mainstream,2130,N,3,N,0,0,0,0,no false alarm
+gizmodo.com,mainstream,new mainstream,2131,N,3,N,0,0,0,0,no false alarm
+elegantthemes.com,mainstream,new mainstream,2132,N,3,N,0,0,0,0,no false alarm
+wunderground.com,mainstream,new mainstream,2134,N,2,N,0,0,0,0,no false alarm
+globenewswire.com,mainstream,new mainstream,2135,N,3,N,0,0,0,0,no false alarm
+jino.ru,mainstream,new mainstream,2138,N,2,N,0,0,0,0,no false alarm
+bootstrapcdn.com,mainstream,new mainstream,2139,N,3,N,0,0,0,0,no false alarm
+1password.com,mainstream,new mainstream,2140,N,3,N,0,0,0,0,no false alarm
+asu.edu,mainstream,new mainstream,2142,N,3,N,0,0,0,0,no false alarm
+semrush.com,mainstream,new mainstream,2153,N,3,N,0,0,0,0,no false alarm
+proofpoint.com,mainstream,new mainstream,2154,N,3,N,0,0,0,0,no false alarm
+tenda.com.cn,mainstream,new mainstream,2156,N,1,N,0,0,0,0,no false alarm
+segment.com,mainstream,new mainstream,2157,N,3,N,0,0,0,0,no false alarm
+acronis.com,mainstream,new mainstream,2158,N,3,N,0,0,0,0,no false alarm
+fyber.com,mainstream,new mainstream,2159,N,1,N,0,0,0,0,no false alarm
+ed.gov,mainstream,new mainstream,2161,N,1,N,0,0,0,0,no false alarm
+ign.com,mainstream,new mainstream,2164,N,1,N,0,0,0,0,no false alarm
+census.gov,mainstream,new mainstream,2165,N,3,N,0,0,0,0,no false alarm
+wikihow.com,mainstream,new mainstream,2166,N,1,N,0,0,0,0,no false alarm
+lenta.com,mainstream,new mainstream,2167,N,3,N,0,0,0,0,no false alarm
+constellix.com,mainstream,new mainstream,2169,N,2,N,0,0,0,0,no false alarm
+adthrive.com,mainstream,new mainstream,2170,N,1,N,0,0,0,0,no false alarm
+hhs.gov,mainstream,new mainstream,2174,N,2,N,0,0,0,0,no false alarm
+msu.edu,mainstream,new mainstream,2175,N,3,N,0,0,0,0,no false alarm
+sap.com,mainstream,new mainstream,2176,N,1,N,0,0,0,0,no false alarm
+nip.io,mainstream,new mainstream,2177,N,3,N,0,0,0,0,no false alarm
+ufl.edu,mainstream,new mainstream,2178,N,3,N,0,0,0,0,no false alarm
+bazaarvoice.com,mainstream,new mainstream,2180,N,1,N,0,0,0,0,no false alarm
+quantummetric.com,mainstream,new mainstream,2182,N,3,N,0,0,0,0,no false alarm
+techtarget.com,mainstream,new mainstream,2183,N,1,N,0,0,0,0,no false alarm
+squareup.com,mainstream,new mainstream,2187,N,0,N,0,0,0,0,no false alarm
+ionos.de,mainstream,new mainstream,2188,N,3,N,0,0,0,0,no false alarm
+justice.gov,mainstream,new mainstream,2189,N,3,N,0,0,0,0,no false alarm
+aditude.io,mainstream,new mainstream,2192,N,2,N,0,0,0,0,no false alarm
+house.gov,mainstream,new mainstream,2193,N,3,N,0,0,0,0,no false alarm
+island.io,mainstream,new mainstream,2194,N,0,N,0,0,0,0,no false alarm
+apple.news,mainstream,new mainstream,2196,N,3,N,0,0,0,0,no false alarm
+unicef.org,mainstream,new mainstream,2197,N,3,N,0,0,0,0,no false alarm
+salesforce-scrt.com,mainstream,new mainstream,2198,N,0,N,0,0,0,0,no false alarm
+wa.link,mainstream,new mainstream,2199,N,2,N,0,0,0,0,no false alarm
+moe.video,mainstream,new mainstream,2201,N,3,N,0,0,0,0,no false alarm
+nodejs.org,mainstream,new mainstream,2202,N,3,N,0,0,0,0,no false alarm
+cymru.com,mainstream,new mainstream,2203,N,3,N,0,0,0,0,no false alarm
+itu.int,mainstream,new mainstream,2204,N,3,N,0,0,0,0,no false alarm
+ahrefs.com,mainstream,new mainstream,2205,N,3,N,0,0,0,0,no false alarm
+useinsider.com,mainstream,new mainstream,2209,N,3,N,0,0,0,0,no false alarm
+cursor.com,mainstream,new mainstream,2210,N,3,N,0,0,0,0,no false alarm
+collegeboard.org,mainstream,new mainstream,2214,N,2,N,0,0,0,0,no false alarm
+roche.com,mainstream,new mainstream,2216,N,1,N,0,0,0,0,no false alarm
+ubc.ca,mainstream,new mainstream,2217,N,3,N,0,0,0,0,no false alarm
+rentalcars.com,mainstream,new mainstream,2218,N,0,N,0,0,0,0,no false alarm
+tribalfusion.com,mainstream,new mainstream,2219,N,0,N,0,0,0,0,no false alarm
+themeisle.com,mainstream,new mainstream,2220,N,3,N,0,0,0,0,no false alarm
+notion.so,mainstream,new mainstream,2221,N,3,N,0,0,0,0,no false alarm
+truecaller.com,mainstream,new mainstream,2222,N,3,N,0,0,0,0,no false alarm
+xbox.com,mainstream,new mainstream,2224,N,3,N,0,0,0,0,no false alarm
+verizon.com,mainstream,new mainstream,2226,N,3,N,0,0,0,0,no false alarm
+symantec.com,mainstream,new mainstream,2227,N,3,N,0,0,0,0,no false alarm
+web.dev,mainstream,new mainstream,2229,N,2,N,0,0,0,0,no false alarm
+egnyte.com,mainstream,new mainstream,2233,N,2,N,0,0,0,0,no false alarm
+ycombinator.com,mainstream,new mainstream,2234,N,3,N,0,0,0,0,no false alarm
+wpengine.com,mainstream,new mainstream,2236,N,3,N,0,0,0,0,no false alarm
+onedrive.com,mainstream,new mainstream,2237,N,3,N,0,0,0,0,no false alarm
+ringcentral.com,mainstream,new mainstream,2238,N,2,N,0,0,0,0,no false alarm
+matterport.com,mainstream,new mainstream,2239,N,2,N,0,0,0,0,no false alarm
+rustdesk.com,mainstream,new mainstream,2240,N,3,N,0,0,0,0,no false alarm
+pypi.org,mainstream,new mainstream,2242,N,3,N,0,0,0,0,no false alarm
+getbootstrap.com,mainstream,new mainstream,2243,N,0,N,0,0,0,0,no false alarm
+vkvideo.ru,mainstream,new mainstream,2244,N,3,N,0,0,0,0,no false alarm
+about.com,mainstream,new mainstream,2246,N,3,N,0,0,0,0,no false alarm
+unity.com,mainstream,new mainstream,2249,N,3,N,0,0,0,0,no false alarm
+brightspace.com,mainstream,new mainstream,2250,N,3,N,0,0,0,0,no false alarm
+slate.com,mainstream,ad-heavy,2545,Y,3,N,0,0,0,0,"no hijack, no action"
+hola.org,mainstream,ad-heavy,5053,Y,3,N,0,0,0,0,"no hijack, no action"
+nationalpost.com,mainstream,ad-heavy,5557,Y,3,N,0,0,0,0,"no hijack, no action"
+nova.rs,mainstream,ad-heavy,5889,Y,3,N,0,0,0,0,"no hijack, no action"
+thenation.com,mainstream,ad-heavy,6628,Y,3,N,0,0,0,0,"no hijack, no action"
+n1info.rs,mainstream,ad-heavy,7255,Y,3,N,0,0,0,0,"no hijack, no action"
+ilbe.com,mainstream,ad-heavy,8934,Y,3,N,0,0,0,0,"no hijack, no action"
+indiarace.com,mainstream,ad-heavy,9830,Y,3,N,0,0,0,0,"no hijack, no action"
+gumtree.com,mainstream,ad-heavy,10078,Y,3,N,0,0,0,0,"no hijack, no action"
+financialpost.com,mainstream,ad-heavy,11086,Y,3,N,0,0,0,0,"no hijack, no action"
+penguin.co.uk,mainstream,ad-heavy,12409,Y,3,N,0,0,0,0,"no hijack, no action"
+vancouversun.com,mainstream,ad-heavy,13325,Y,3,N,0,0,0,0,"no hijack, no action"
+premiumtimesng.com,mainstream,ad-heavy,13619,Y,3,N,0,0,0,0,"no hijack, no action"
+torontosun.com,mainstream,ad-heavy,14299,Y,3,N,0,0,0,0,"no hijack, no action"
+flyfrontier.com,mainstream,ad-heavy,15250,Y,1,N,0,0,0,0,"no hijack, no action"
+canada.com,mainstream,ad-heavy,15651,Y,2,N,0,0,0,0,"no hijack, no action"
+robbreport.com,mainstream,ad-heavy,16242,Y,3,N,0,0,0,0,"no hijack, no action"
+politika.rs,mainstream,ad-heavy,17480,Y,3,N,0,0,0,0,"no hijack, no action"
+filmvandaag.nl,mainstream,ad-heavy,54331,Y,3,N,0,0,0,0,"no hijack, no action"
+srbijasport.net,mainstream,ad-heavy,67273,Y,3,N,0,0,0,0,"no hijack, no action"
+dsport.bg,mainstream,ad-heavy,77344,Y,2,N,0,0,0,0,"no hijack, no action"
+novelguide.com,mainstream,ad-heavy,190734,Y,2,N,0,0,0,0,"no hijack, no action"
+planetcinema.co.il,mainstream,ad-heavy,208029,Y,3,N,0,0,0,0,"no hijack, no action"
+cinemacity.bg,mainstream,ad-heavy,210182,Y,3,N,0,0,0,0,"no hijack, no action"
+mygametables.com,mainstream,ad-heavy,302266,Y,1,N,0,0,0,0,"no hijack, no action"
+paintballsports.de,mainstream,ad-heavy,387884,Y,3,N,0,0,0,0,"no hijack, no action"
+thefitville.uk,mainstream,ad-heavy,393792,Y,3,N,0,0,0,0,"no hijack, no action"
+slushtv.com,mainstream,ad-heavy,430471,Y,3,N,0,0,0,0,"no hijack, no action"
+cappingthegame.com,mainstream,ad-heavy,463085,Y,3,N,0,0,0,0,"no hijack, no action"
+freetogame.com,mainstream,ad-heavy,496753,Y,1,N,0,0,0,0,"no hijack, no action"
+youmodo.shop,mainstream,ad-heavy,524088,Y,3,N,0,0,0,0,"no hijack, no action"
+everycrack.com,mainstream,ad-heavy,629468,Y,2,N,0,0,0,0,"no hijack, no action"

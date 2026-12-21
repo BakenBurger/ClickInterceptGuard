@@ -21,8 +21,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = Object.fromEntries(process.argv.slice(2).reduce((a, x, i, arr) => (x.startsWith('--') ? [...a, [x.slice(2), arr[i + 1]]] : a), []));
 const START = Number(args.start || 18953), MAXRANK = Number(args.maxrank || 120000), WANT = Number(args.want || 60), CONC = Number(args.conc || 40);
 const DEADLINE = Date.now() + Number(args.minutes || 90) * 60000;
-const OUT = path.join(ROOT, 'data', 'split73', 'sites-adheavy-extra.csv');
-const DROPPED = path.join(ROOT, 'data', 'split73', 'sites-adheavy-extra-dropped.csv');
+// --out: where to write the kept sites (default: the 39-site extra list of 11 Dec); the dropped list goes next to it
+const OUT = path.resolve(args.out || path.join(ROOT, 'data', 'split73', 'sites-adheavy-extra.csv'));
+const DROPPED = OUT.replace(/\.csv$/, '-dropped.csv');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36';
 process.on('uncaughtException', (e) => process.stdout.write(`(ignored uncaught: ${String(e.message || e).slice(0, 80)})\n`));
 process.on('unhandledRejection', () => {});
@@ -63,7 +64,7 @@ const metaOf = (html, re) => [...html.matchAll(re)].map((m) => m[1]).join(' ');
 const decode = (s) => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&amp;/g, '&').replace(/&quot;/g, '"');
 
 const used = new Set();
-for (const f of ['sites-adheavy.csv', 'sites-normal.csv']) for (const l of (fs.existsSync(path.join(ROOT, 'data', 'split73', f)) ? fs.readFileSync(path.join(ROOT, 'data', 'split73', f), 'utf8') : '').split('\n')) if (l && !l.startsWith('#')) used.add(l.split(',')[1]);
+for (const f of ['sites-adheavy.csv', 'sites-normal.csv', ...('out' in args ? ['sites-adheavy-extra.csv', 'sites-adheavy-extra-dropped.csv'] : [])]) for (const l of (fs.existsSync(path.join(ROOT, 'data', 'split73', f)) ? fs.readFileSync(path.join(ROOT, 'data', 'split73', f), 'utf8') : '').split('\n')) if (l && !l.startsWith('#')) used.add(l.split(',')[1]);
 const queue = [];
 // data/adsites-candidates-adheavy.csv (raw EasyList/Tranco candidates) is not in the repo; without it only Tranco ranks are screened.
 const CAND = path.join(ROOT, 'data', 'adsites-candidates-adheavy.csv');

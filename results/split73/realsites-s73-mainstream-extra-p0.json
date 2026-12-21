@@ -1,0 +1,1070 @@
+{
+ "tranco_list": "382KL",
+ "version": "v2",
+ "date": "2026-12-21T10:33:53.564Z",
+ "sites": [
+  {
+   "rank": 2127,
+   "domain": "amazonaws.com.cn",
+   "ok": true,
+   "home": "https://www.amazonaws.cn/en/",
+   "links": [
+    {
+     "raw": "/en/contact-us/",
+     "href": "https://www.amazonaws.cn/en/contact-us/",
+     "text": "Contact Us"
+    },
+    {
+     "raw": "/en/support/icp/",
+     "href": "https://www.amazonaws.cn/en/support/icp/",
+     "text": "ICP Recordal"
+    },
+    {
+     "raw": "https://amazonaws.cn/",
+     "href": "https://amazonaws.cn/",
+     "text": "Click here to return to Amazon Web Servi"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 23797.199999999953,
+     "dcl": 23793.09999999986,
+     "heapMB": 50.3153076171875,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 945.8000000000466,
+     "dcl": 943.1999999999534,
+     "heapMB": 58.73939514160156,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 2193.1999999999534,
+     "dcl": 803.1999999999534,
+     "heapMB": 67.93017578125,
+     "scriptSec": 0,
+     "taskSec": 0.000031
+    }
+   ],
+   "mCig": [
+    {
+     "load": 13954.800000000047,
+     "dcl": 13951.40000000014,
+     "heapMB": 64.17673110961914,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 4721,
+     "dcl": 843.2000000001863,
+     "heapMB": 87.2840576171875,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 958.5,
+     "dcl": 951.9000000001397,
+     "heapMB": 77.84743881225586,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/en/contact-us/",
+      "href": "https://www.amazonaws.cn/en/contact-us/",
+      "text": "Contact Us"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazonaws.cn/en/contact-us/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazonaws.cn/en/contact-us/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.rggn_2788faca",
+        "page": "https://www.amazonaws.cn/en/",
+        "ts": 3430
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.amazonaws.cn/en/contact-us/",
+        "current": "https://www.amazonaws.cn/en/contact-us/",
+        "writer": null,
+        "page": "https://www.amazonaws.cn/en/",
+        "ts": 3438
+       }
+      ],
+      "costs": [
+       3
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/en/support/icp/",
+      "href": "https://www.amazonaws.cn/en/support/icp/",
+      "text": "ICP Recordal"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazonaws.cn/en/support/icp/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazonaws.cn/en/support/icp/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.rggn_2788faca",
+        "page": "https://www.amazonaws.cn/en/",
+        "ts": 3453
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.amazonaws.cn/en/support/icp/",
+        "current": "https://www.amazonaws.cn/en/support/icp/",
+        "writer": null,
+        "page": "https://www.amazonaws.cn/en/",
+        "ts": 3460
+       }
+      ],
+      "costs": [
+       2.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://amazonaws.cn/",
+      "href": "https://amazonaws.cn/",
+      "text": "Click here to return to Amazon Web Servi"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazonaws.cn/en/",
+       "https://www.amazonaws.cn/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazonaws.cn/en/",
+       "https://www.amazonaws.cn/en/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IMG.rggn_8e9ae6ea",
+        "page": "https://www.amazonaws.cn/en/",
+        "ts": 3439
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://amazonaws.cn/",
+        "current": "https://amazonaws.cn/",
+        "writer": null,
+        "page": "https://www.amazonaws.cn/en/",
+        "ts": 3445
+       }
+      ],
+      "costs": [
+       2
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2128,
+   "domain": "a.co",
+   "ok": true,
+   "home": "https://www.amazon.com/",
+   "links": [
+    {
+     "raw": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088",
+     "href": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088",
+     "text": "Conditions of Use"
+    },
+    {
+     "raw": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496",
+     "href": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496",
+     "text": "Privacy Policy"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 324.20000000018626,
+     "dcl": 67.30000000004657,
+     "heapMB": 6.3248748779296875,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 1553.0999999998603,
+     "dcl": 657.5999999998603,
+     "heapMB": 14.189781188964844,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 1243.3999999999069,
+     "dcl": 341.89999999990687,
+     "heapMB": 18.456390380859375,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "mCig": [
+    {
+     "load": 365.80000000004657,
+     "dcl": 71.20000000018626,
+     "heapMB": 5.623882293701172,
+     "scriptSec": 0,
+     "taskSec": 0.00006
+    },
+    {
+     "load": 1818.1000000000931,
+     "dcl": 664.6000000000931,
+     "heapMB": 21.790687561035156,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 1429.7999999998137,
+     "dcl": 364.5,
+     "heapMB": 19.65932846069336,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088",
+      "href": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088",
+      "text": "Conditions of Use"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.amazon.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.amazon.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496",
+      "href": "https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496",
+      "text": "Privacy Policy"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.amazon.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.amazon.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2130,
+   "domain": "truste.com",
+   "ok": true,
+   "home": "https://trustarc.com/",
+   "links": [
+    {
+     "raw": "/rfp-template-contact/",
+     "href": "https://trustarc.com/rfp-template-contact/",
+     "text": "RFP Template"
+    },
+    {
+     "raw": "/solutions/",
+     "href": "https://trustarc.com/solutions/",
+     "text": "Solutions"
+    },
+    {
+     "raw": "/products/",
+     "href": "https://trustarc.com/products/",
+     "text": "Products"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1585.3999999999069,
+     "dcl": 1293.3000000000466,
+     "heapMB": 10.98691177368164,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 497.80000000004657,
+     "dcl": 320.60000000009313,
+     "heapMB": 10.710506439208984,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 429.19999999995343,
+     "dcl": 296.5,
+     "heapMB": 10.934059143066406,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1304.6999999999534,
+     "dcl": 901.1999999999534,
+     "heapMB": 13.344558715820312,
+     "scriptSec": 0,
+     "taskSec": 0.000026
+    },
+    {
+     "load": 540.3000000000466,
+     "dcl": 320.30000000004657,
+     "heapMB": 12.756282806396484,
+     "scriptSec": 0,
+     "taskSec": 0.000028
+    },
+    {
+     "load": 470.80000000004657,
+     "dcl": 278.5,
+     "heapMB": 12.98309326171875,
+     "scriptSec": 0,
+     "taskSec": 0.000033
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/rfp-template-contact/",
+      "href": "https://trustarc.com/rfp-template-contact/",
+      "text": "RFP Template"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://trustarc.com/rfp-template-contact/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://trustarc.com/rfp-template-contact/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://trustarc.com/",
+        "ts": 3030
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://trustarc.com/rfp-template-contact/",
+        "current": "https://trustarc.com/rfp-template-contact/",
+        "writer": null,
+        "page": "https://trustarc.com/",
+        "ts": 3035
+       }
+      ],
+      "costs": [
+       1.8
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/solutions/",
+      "href": "https://trustarc.com/solutions/",
+      "text": "Solutions"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://trustarc.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://trustarc.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.opener",
+        "page": "https://trustarc.com/",
+        "ts": 3012
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://trustarc.com/solutions/",
+        "current": "https://trustarc.com/solutions/",
+        "writer": null,
+        "page": "https://trustarc.com/",
+        "ts": 3018
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/products/",
+      "href": "https://trustarc.com/products/",
+      "text": "Products"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://trustarc.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://trustarc.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.opener",
+        "page": "https://trustarc.com/",
+        "ts": 3049
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://trustarc.com/products/",
+        "current": "https://trustarc.com/products/",
+        "writer": null,
+        "page": "https://trustarc.com/",
+        "ts": 3055
+       }
+      ],
+      "costs": [
+       1.8
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2131,
+   "domain": "gizmodo.com",
+   "ok": true,
+   "home": "https://gizmodo.com/",
+   "links": [
+    {
+     "raw": "https://gizmodo.com/latest",
+     "href": "https://gizmodo.com/latest",
+     "text": "LATEST"
+    },
+    {
+     "raw": "https://gizmodo.com/tech",
+     "href": "https://gizmodo.com/tech",
+     "text": "NEWS"
+    },
+    {
+     "raw": "https://gizmodo.com/reviews",
+     "href": "https://gizmodo.com/reviews",
+     "text": "REVIEWS"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3791.5,
+     "dcl": 1379.9000000001397,
+     "heapMB": 54.04473114013672,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 2527.5,
+     "dcl": 615.6999999999534,
+     "heapMB": 52.49557113647461,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 1766.2999999998137,
+     "dcl": 463.69999999995343,
+     "heapMB": 49.34312438964844,
+     "scriptSec": 0.000044,
+     "taskSec": 0.000086
+    }
+   ],
+   "mCig": [
+    {
+     "load": 4674.59999999986,
+     "dcl": 1564.0999999998603,
+     "heapMB": 57.068843841552734,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 2148.1999999999534,
+     "dcl": 588,
+     "heapMB": 57.877742767333984,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 1899.1999999999534,
+     "dcl": 514.1000000000931,
+     "heapMB": 49.444862365722656,
+     "scriptSec": 0,
+     "taskSec": 0.000026
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 0,
+     "decision": "allow",
+     "gated": true,
+     "element": "IFRAME null",
+     "page": "https://gizmodo.com/",
+     "ts": 3290
+    },
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0,
+     "decision": "allow",
+     "gated": true,
+     "element": "IFRAME imasdk.googleapis.com/js/core/bridge3.803.0_en.html",
+     "page": "https://gizmodo.com/",
+     "ts": 5774
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://gizmodo.com/latest",
+      "href": "https://gizmodo.com/latest",
+      "text": "LATEST"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://gizmodo.com/latest"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://gizmodo.com/latest"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME null",
+        "page": "https://gizmodo.com/",
+        "ts": 2585
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://gizmodo.com/",
+        "ts": 4791
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://gizmodo.com/latest",
+        "current": "https://gizmodo.com/latest",
+        "writer": null,
+        "page": "https://gizmodo.com/",
+        "ts": 4794
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME null",
+        "page": "https://gizmodo.com/latest",
+        "ts": 2431
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://gizmodo.com/tech",
+      "href": "https://gizmodo.com/tech",
+      "text": "NEWS"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://gizmodo.com/tech"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://gizmodo.com/tech"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME null",
+        "page": "https://gizmodo.com/",
+        "ts": 2145
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://gizmodo.com/",
+        "ts": 4322
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://gizmodo.com/tech",
+        "current": "https://gizmodo.com/tech",
+        "writer": null,
+        "page": "https://gizmodo.com/",
+        "ts": 4326
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME cbe5e6e6a682da257ac4541bae06622c.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+        "page": "https://gizmodo.com/tech",
+        "ts": 2949
+       }
+      ],
+      "costs": [
+       2.5
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://gizmodo.com/reviews",
+      "href": "https://gizmodo.com/reviews",
+      "text": "REVIEWS"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://gizmodo.com/reviews"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://gizmodo.com/reviews"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME null",
+        "page": "https://gizmodo.com/",
+        "ts": 2611
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://gizmodo.com/",
+        "ts": 4528
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://gizmodo.com/reviews",
+        "current": "https://gizmodo.com/reviews",
+        "writer": null,
+        "page": "https://gizmodo.com/",
+        "ts": 4532
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME null",
+        "page": "https://gizmodo.com/reviews",
+        "ts": 1910
+       }
+      ],
+      "costs": [
+       2.2
+      ]
+     },
+     "same": true
+    }
+   ]
+  }
+ ]
+}
