@@ -2,6 +2,7 @@
 //   --host-resolver-rules="MAP *.test 127.0.0.1:PORT"
 // so every *.test hostname (first-party sites, ad script hosts, ad landing pages) resolves here.
 import http from 'node:http';
+import { pathToFileURL } from 'node:url';
 import { buildCases, ALL_AD } from './cases.mjs';
 
 export function startServer(port = 8080) {
@@ -33,6 +34,7 @@ export function startServer(port = 8080) {
   return new Promise((resolve) => srv.listen(port, '127.0.0.1', () => resolve({ srv, cases, log })));
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// run only when this file is started directly (works on Windows paths too)
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   startServer(Number(process.argv[2] || 8080)).then(({ cases }) => console.log(`serving ${cases.length} cases`));
 }
