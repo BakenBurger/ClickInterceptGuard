@@ -11,19 +11,21 @@ A Manifest V3 Chromium extension that detects three kinds of click interception
 |---|---|
 | `extension/` | The extension. Load it unpacked in Chrome/Edge (`chrome://extensions` → Developer mode → Load unpacked). |
 | `extension/hook.js` | Page-world hook: Observe → Extract → Score → Decide & restore (all logic, commented). |
-| `extension/config.js` | Weights and thresholds in use: the **7:3 split** weights from `results/split73/config.json`, plus `mode`, `eGate`, `vGate` and `hover` (Alt tooltip). The old pre-7:3 weights are in `results/split73/config-old-weights.js`. |
+| `extension/config.js` | Weights and thresholds in use: the **7:3 split** weights from `results/split73/config.json`, plus `mode`, `eGate`, `vGate` and `hover` (Alt tooltip). |
 | `bench/cases.mjs` | The self-built benchmark: 40 page templates (19 deceptive, 21 benign twins) × 6 variants. |
 | `bench/server.mjs` | Local web server for the benchmark (fake `*.test` domains for sites, ad scripts and ad pages). |
 | `eval/run-bench.mjs` | Automated evaluation in headless Chrome with an extension loaded (Playwright). |
 | `eval/calibrate.py` | Grid search of weights/thresholds on the training split; ablation and sensitivity on the validation split. |
 | `eval/make_split73.py`, `eval/calibrate_split.py`, `data/split73.json` | The 7:3 split of the 240 generated pages (168 training : 72 validation) and the grid search on it. |
-| `eval/adsites.mjs`, `eval/screen-adheavy-extra.mjs`, `eval/summary_s73_adheavy.py` | Real-world run on ad-heavy sites (lists in `data/split73/`) and its summary. |
+| `eval/pick-adsites.mjs`, `eval/screen-adheavy-extra.mjs`, `eval/adsites.mjs` | Finding high-risk sites (Tranco + EasyList pop-up networks) and the real-world run on them (lists in `data/split73/`). |
+| `eval/regroup_s73.py` | Groups all 200 real sites (high-risk / mainstream) and writes the final real-world tables. |
+| `eval/overhead.mjs` | Runtime overhead on the generated benign pages (reads `results/config.json`, the earlier configuration). |
 | `eval/clicktruth.mjs`, `eval/compare_manual.py` | Automated click-truth check (the automated version of the manual test) and the manual-vs-automated comparison. Method: `docs/CLICK-TRUTH-METHOD.md`. |
 | `manual-test/` | The Excel sheets of the manual test (30 ad-heavy sites); `manual-test-30-v2-FINAL-result.xlsx` is the filled one with the 7:3 weights. See `manual-test/README.md`. |
 | `docs/` | `HOW-THE-CODE-WORKS.md` (plain-English walkthrough of one click, and `manifest.json` explained line by line, since JSON cannot hold comments), `CLICK-TRUTH-METHOD.md` (final-report write-up), `PROJECT-GUIDE.md` (presentation/viva guide). |
-| `eval/realsites.mjs` | Normal-site run (the 50 normal sites in `data/split73/sites-normal.csv`): false alarms, breakage (with vs without), page-load and memory overhead. |
+| `eval/realsites.mjs` | Mainstream-site run (Tranco sites in rank order): false alarms, breakage (with vs without), page-load and memory overhead. |
 | `baselines/` | Not included (third-party code): download the CRX files from the Chrome Web Store, see below. |
-| `results/` | All measured outputs (JSON), tables and figures. **Current results:** `results/split73/` (7:3 weights: `SPLIT73-RESULTS.md` for generated pages, `REALWORLD-S73.md` for 64 ad-heavy + 50 normal real sites) and `results/clicktruth/` (automated click-truth check). `results/bench-cig-log-pilot.json` and `bench-cig-log-test.json` are the indicator logs of all 240 generated pages that the grid search reads. |
+| `results/` | All measured outputs (JSON), tables and figures. **Current results:** `results/split73/` (7:3 weights: `SPLIT73-RESULTS.md` for generated pages, `REGROUPED-S73.md` and `sites-200.csv` for the 200 real sites: 42 high-risk + 158 mainstream) and `results/clicktruth/` (automated click-truth check). `results/bench-cig-log-pilot.json` and `bench-cig-log-test.json` are the indicator logs of all 240 generated pages that the grid search reads. |
 
 ## How it works (maps to the poster pipeline)
 
@@ -70,7 +72,7 @@ python3 eval/calibrate_split.py data/split73.json results/split73   # grid searc
 # 2. real websites (all scripts use results/split73/config.json by default)
 node eval/adsites.mjs --list data/split73/sites-adheavy.csv --out results/split73/adsites-s73-adheavy.json
 node eval/realsites.mjs --domains data/split73/sites-normal.csv --n 50 --k 3 --inject --version s73 --out results/split73/realsites-s73-normal.json
-python3 eval/summary_s73_adheavy.py
+python3 eval/regroup_s73.py data/easylist.txt   # download https://easylist.to/easylist/easylist.txt first
 
 # 3. automated click-truth check (see docs/CLICK-TRUTH-METHOD.md)
 node eval/clicktruth.mjs --bench all
