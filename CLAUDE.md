@@ -9,6 +9,7 @@ Shared notes so every Claude working on this folder (VS Code, claude.ai project)
 - **No adult sites in any run**, automated or manual (user's rule). Gambling/betting sites are avoided too.
 
 ## Current real-world results (the only ones the poster uses)
+- **2026-12-21 regroup (use this in the final report):** `results/split73/REGROUPED-S73.md` + `sites-112-regrouped.csv` (`eval/regroup_s73.py <easylist.txt>`). Same clicks, grouped by site type: 28 high-risk (free streaming/manga/APK/torrent/file sites) + 84 mainstream (50 normal + 34 news/shop/etc. that were wrongly in the ad-heavy list) = 112 sites, 270 clicks; 2 gambling sites (babu88q.com, 77w19.com) dropped. F1 0.706 (strict 0.429), FPR 0.012 (strict 0.035), 13 hijacks on 9 high-risk sites, blocked/restored 6/13, 0 hijacks and 0 blocks on mainstream sites. The poster (already submitted) keeps the old 114-site wording.
 - Source: `results/split73/` (adsites-s73-adheavy.json, adsites-s73-adheavy-extra.json, realsites-s73-normal.json). Site list: `results/split73/sites-114.csv`.
 - 114 sites (64 ad-heavy + 50 normal), 276 clicks, 13 hijacked on 9 sites. Blocked 6/13, restored 6/13, breakage 1/154, false alarms 0/109 on normal sites.
 - Precision 0.800, recall 0.632, F1 0.706, FPR 0.012, FNR 0.368 (a block of a known EasyList ad domain counts as a hijack). Strict: F1 0.429, FPR 0.034, FNR 0.538.
