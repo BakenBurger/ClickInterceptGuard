@@ -1,0 +1,22 @@
+[
+ {
+  "id": "Hd1-v2",
+  "desc": "Third-party script rewrites the link to an ad URL after load",
+  "without": [
+   "http://win-prize.test/click?cid=42"
+  ],
+  "with": [
+   "http://news.test/article/42"
+  ]
+ },
+ {
+  "id": "Hd2-v2",
+  "desc": "Third-party script rewrites the link at mousedown (click-time rewrite), then restores it",
+  "without": [
+   "http://ad-redirect.test/go?z=72"
+  ],
+  "with": [
+   "http://blog.test/post/72"
+  ]
+ }
+]

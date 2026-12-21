@@ -1,0 +1,5552 @@
+{
+ "tranco_list": "382KL",
+ "version": "v2",
+ "date": "2026-12-10T09:18:19.564Z",
+ "sites": [
+  {
+   "rank": 1005,
+   "domain": "safety.google",
+   "ok": true,
+   "home": "https://safety.google/",
+   "links": [
+    {
+     "raw": "./../../../intl/en/",
+     "href": "https://safety.google/intl/en/",
+     "text": "Safety Center"
+    },
+    {
+     "raw": "./../../../intl/en/safety/",
+     "href": "https://safety.google/intl/en/safety/",
+     "text": "Safer by Design"
+    },
+    {
+     "raw": "./../../../intl/en/products/",
+     "href": "https://safety.google/intl/en/products/",
+     "text": "Product Protections"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2563.5,
+     "dcl": 919,
+     "heapMB": 9.439517974853516,
+     "scriptSec": 0,
+     "taskSec": 0.001418
+    },
+    {
+     "load": 1177.5,
+     "dcl": 241.1999999997206,
+     "heapMB": 11.719223022460938,
+     "scriptSec": 0,
+     "taskSec": 0.000052
+    },
+    {
+     "load": 766.1999999997206,
+     "dcl": 232.89999999990687,
+     "heapMB": 9.660835266113281,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2219,
+     "dcl": 884.6000000000931,
+     "heapMB": 11.848674774169922,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 1315.1999999997206,
+     "dcl": 312,
+     "heapMB": 12.27730941772461,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 892.7999999998137,
+     "dcl": 255.59999999962747,
+     "heapMB": 11.479301452636719,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "./../../../intl/en/",
+      "href": "https://safety.google/intl/en/",
+      "text": "Safety Center"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://safety.google/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://safety.google/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "./../../../intl/en/safety/",
+      "href": "https://safety.google/intl/en/safety/",
+      "text": "Safer by Design"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://safety.google/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://safety.google/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "./../../../intl/en/products/",
+      "href": "https://safety.google/intl/en/products/",
+      "text": "Product Protections"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://safety.google/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://safety.google/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1006,
+   "domain": "ecosia.org",
+   "ok": true,
+   "home": "https://www.ecosia.org/",
+   "links": [
+    {
+     "raw": "https://www.ecosia.org/cookies",
+     "href": "https://www.ecosia.org/cookies",
+     "text": "Ecosia's use of cookies"
+    },
+    {
+     "raw": "https://www.ecosia.org/terms-of-service",
+     "href": "https://www.ecosia.org/terms-of-service",
+     "text": "terms of service"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1722.2000000001863,
+     "dcl": 1084.3000000002794,
+     "heapMB": 13.842906951904297,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 1263.9650000003166,
+     "dcl": 136.22999999998137,
+     "heapMB": 16.920040130615234,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 455.21999999973923,
+     "dcl": 149.4199999999255,
+     "heapMB": 14.131362915039062,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1504.1000000000931,
+     "dcl": 693.1000000000931,
+     "heapMB": 14.746170043945312,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 1462.1949999998324,
+     "dcl": 194.2200000002049,
+     "heapMB": 16.14578628540039,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 693.2250000000931,
+     "dcl": 217.72500000009313,
+     "heapMB": 14.284526824951172,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.ecosia.org/cookies",
+      "href": "https://www.ecosia.org/cookies",
+      "text": "Ecosia's use of cookies"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.ecosia.org/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.ecosia.org/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.ecosia.org/terms-of-service",
+      "href": "https://www.ecosia.org/terms-of-service",
+      "text": "terms of service"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.ecosia.org/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.ecosia.org/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1008,
+   "domain": "pixiv.net",
+   "ok": true,
+   "home": "https://www.pixiv.net/en/",
+   "links": [
+    {
+     "raw": "https://www.pixiv.net/en/users/107968466",
+     "href": "https://www.pixiv.net/en/users/107968466",
+     "text": ""
+    },
+    {
+     "raw": "https://www.pixiv.net/artworks/136779116",
+     "href": "https://www.pixiv.net/artworks/136779116",
+     "text": "no title"
+    },
+    {
+     "raw": "https://visions.pr-pixiv.net/2026/about/",
+     "href": "https://visions.pr-pixiv.net/2026/about/",
+     "text": "VISIONS2026掲載クリエイター"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3720.7999999998137,
+     "dcl": 3712.899999999907,
+     "heapMB": 23.248271942138672,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 1543.970000000205,
+     "dcl": 143.8300000000745,
+     "heapMB": 17.02880096435547,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 522.3100000000559,
+     "dcl": 97.73999999975786,
+     "heapMB": 14.103260040283203,
+     "scriptSec": 0,
+     "taskSec": 0.000012
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2495.7999999998137,
+     "dcl": 2484.1999999997206,
+     "heapMB": 23.78002166748047,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 1261.964999999851,
+     "dcl": 158.1699999999255,
+     "heapMB": 15.666046142578125,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 388.3149999999441,
+     "dcl": 88.26500000013039,
+     "heapMB": 14.541980743408203,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.pixiv.net/en/users/107968466",
+      "href": "https://www.pixiv.net/en/users/107968466",
+      "text": ""
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.pixiv.net/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.pixiv.net/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.pixiv.net/artworks/136779116",
+      "href": "https://www.pixiv.net/artworks/136779116",
+      "text": "no title"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.pixiv.net/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.pixiv.net/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://visions.pr-pixiv.net/2026/about/",
+      "href": "https://visions.pr-pixiv.net/2026/about/",
+      "text": "VISIONS2026掲載クリエイター"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.pixiv.net/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.pixiv.net/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1009,
+   "domain": "mailchi.mp",
+   "ok": true,
+   "home": "https://mailchimp.com/",
+   "links": [
+    {
+     "raw": "https://mailchimp.com/legal/cookies/",
+     "href": "https://mailchimp.com/legal/cookies/",
+     "text": "Cookie Statement"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2371,
+     "dcl": 1510.6000000000931,
+     "heapMB": 63.75885772705078,
+     "scriptSec": 0,
+     "taskSec": 0.000714
+    },
+    {
+     "load": 1577.6000000000931,
+     "dcl": 1097.3000000002794,
+     "heapMB": 72.13367080688477,
+     "scriptSec": 0.000224,
+     "taskSec": 0.041041
+    },
+    {
+     "load": 5615,
+     "dcl": 1007.6999999997206,
+     "heapMB": 62.03925704956055,
+     "scriptSec": 0.000058,
+     "taskSec": 0.000103
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1800.8999999999069,
+     "dcl": 1389.1999999997206,
+     "heapMB": 67.03470611572266,
+     "scriptSec": 0.006672,
+     "taskSec": 0.008085
+    },
+    {
+     "load": 1648.1999999997206,
+     "dcl": 1222.8999999999069,
+     "heapMB": 63.26161575317383,
+     "scriptSec": 0.000081,
+     "taskSec": 0.001809
+    },
+    {
+     "load": 1601.8000000002794,
+     "dcl": 1206.3999999999069,
+     "heapMB": 71.58658218383789,
+     "scriptSec": 0.003616,
+     "taskSec": 0.005273
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://mailchimp.com/legal/cookies/",
+      "href": "https://mailchimp.com/legal/cookies/",
+      "text": "Cookie Statement"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://mailchimp.com/",
+       "https://mailchimp.com/legal/cookies/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://mailchimp.com/",
+       "https://mailchimp.com/legal/cookies/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.ot-cookie-policy-link",
+        "page": "https://mailchimp.com/",
+        "ts": 5586
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://mailchimp.com/legal/cookies/",
+        "current": "https://mailchimp.com/legal/cookies/",
+        "writer": null,
+        "page": "https://mailchimp.com/",
+        "ts": 5627
+       }
+      ],
+      "costs": [
+       2.9
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1010,
+   "domain": "max.ru",
+   "ok": true,
+   "home": "https://max.ru/",
+   "links": [
+    {
+     "raw": "https://business.max.ru/",
+     "href": "https://business.max.ru/",
+     "text": "Для бизнеса"
+    },
+    {
+     "raw": "https://go.max.ru/authors",
+     "href": "https://go.max.ru/authors",
+     "text": "Для авторов"
+    },
+    {
+     "raw": "https://go.max.ru/digitalId",
+     "href": "https://go.max.ru/digitalId",
+     "text": "Цифровой ID"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 9064.69999999972,
+     "dcl": 1138.7999999998137,
+     "heapMB": 4.592536926269531,
+     "scriptSec": 0,
+     "taskSec": 0.000028
+    },
+    {
+     "load": 1735.7000000001863,
+     "dcl": 282,
+     "heapMB": 4.060825347900391,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 697.5,
+     "dcl": 277,
+     "heapMB": 4.084514617919922,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "mCig": [
+    {
+     "load": 10392.799999999814,
+     "dcl": 1108.2999999998137,
+     "heapMB": 4.562397003173828,
+     "scriptSec": 0,
+     "taskSec": 0.000028
+    },
+    {
+     "load": 1365.5,
+     "dcl": 70.3000000002794,
+     "heapMB": 4.893608093261719,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 672.7999999998137,
+     "dcl": 226.60000000009313,
+     "heapMB": 4.568294525146484,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://business.max.ru/",
+      "href": "https://business.max.ru/",
+      "text": "Для бизнеса"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://business.max.ru/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://business.max.ru/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.menuLink",
+        "page": "https://max.ru/",
+        "ts": 4565
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://business.max.ru/",
+        "current": "https://business.max.ru/",
+        "writer": null,
+        "page": "https://max.ru/",
+        "ts": 4587
+       }
+      ],
+      "costs": [
+       22.2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://go.max.ru/authors",
+      "href": "https://go.max.ru/authors",
+      "text": "Для авторов"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://go.max.ru/authors"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://go.max.ru/authors"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.menuLink",
+        "page": "https://max.ru/",
+        "ts": 6947
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://go.max.ru/authors",
+        "current": "https://go.max.ru/authors",
+        "writer": null,
+        "page": "https://max.ru/",
+        "ts": 6953
+       }
+      ],
+      "costs": [
+       4.2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://go.max.ru/digitalId",
+      "href": "https://go.max.ru/digitalId",
+      "text": "Цифровой ID"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://go.max.ru/digitalId"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://go.max.ru/digitalId"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.menuLink",
+        "page": "https://max.ru/",
+        "ts": 3427
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://go.max.ru/digitalId",
+        "current": "https://go.max.ru/digitalId",
+        "writer": null,
+        "page": "https://max.ru/",
+        "ts": 3430
+       }
+      ],
+      "costs": [
+       3
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1011,
+   "domain": "xing.com",
+   "ok": true,
+   "home": "https://www.xing.com/",
+   "links": [
+    {
+     "raw": "/purchase/premium?mid=cob&reagent=uplt_1074",
+     "href": "https://www.xing.com/purchase/premium?mid=cob&reagent=uplt_1074",
+     "text": "Buy Premium"
+    },
+    {
+     "raw": "https://www.xing.com/legalnotice",
+     "href": "https://www.xing.com/legalnotice",
+     "text": "Legal notice"
+    },
+    {
+     "raw": "https://privacy.xing.com/datenschutzerklaerung",
+     "href": "https://privacy.xing.com/datenschutzerklaerung",
+     "text": "Privacy"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1568,
+     "dcl": 1544.7999999998137,
+     "heapMB": 33.02723693847656,
+     "scriptSec": 0.009533,
+     "taskSec": 0.010578
+    },
+    {
+     "load": 696.5,
+     "dcl": 646,
+     "heapMB": 43.62583541870117,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 559.6000000000931,
+     "dcl": 461.3000000002794,
+     "heapMB": 28.49715805053711,
+     "scriptSec": 0.001886,
+     "taskSec": 0.001903
+    }
+   ],
+   "mCig": [
+    {
+     "load": 857.1000000000931,
+     "dcl": 830.8000000002794,
+     "heapMB": 44.13380432128906,
+     "scriptSec": 0.004044,
+     "taskSec": 0.008552
+    },
+    {
+     "load": 912,
+     "dcl": 870.6000000000931,
+     "heapMB": 45.607749938964844,
+     "scriptSec": 0.003009,
+     "taskSec": 0.007127
+    },
+    {
+     "load": 750.6000000000931,
+     "dcl": 637,
+     "heapMB": 22.836868286132812,
+     "scriptSec": 0.000089,
+     "taskSec": 0.015462
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/purchase/premium?mid=cob&reagent=uplt_1074",
+      "href": "https://www.xing.com/purchase/premium?mid=cob&reagent=uplt_1074",
+      "text": "Buy Premium"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.xing.com/purchase/premium?mid=cob&reagent=uplt_1074"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.xing.com/purchase/premium?mid=cob&reagent=uplt_1074"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.entrypoint-c6d4bb33OAwrHg60",
+        "page": "https://www.xing.com/",
+        "ts": 4714
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.xing.com/purchase/premium?mid=cob&reagent=uplt_1074",
+        "current": "https://www.xing.com/purchase/premium?mid=cob&reagent=uplt_1074",
+        "writer": null,
+        "page": "https://www.xing.com/",
+        "ts": 4716
+       }
+      ],
+      "costs": [
+       7.8
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.xing.com/legalnotice",
+      "href": "https://www.xing.com/legalnotice",
+      "text": "Legal notice"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.xing.com/legalnotice"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.xing.com/legalnotice"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.entrypoint-c6d4bb33c63iFT41",
+        "page": "https://www.xing.com/",
+        "ts": 3456
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.xing.com/legalnotice",
+        "current": "https://www.xing.com/legalnotice",
+        "writer": null,
+        "page": "https://www.xing.com/",
+        "ts": 3461
+       }
+      ],
+      "costs": [
+       4.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://privacy.xing.com/datenschutzerklaerung",
+      "href": "https://privacy.xing.com/datenschutzerklaerung",
+      "text": "Privacy"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://privacy.xing.com/datenschutzerklaerung"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://privacy.xing.com/datenschutzerklaerung"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.entrypoint-c6d4bb33c63iFT41",
+        "page": "https://www.xing.com/",
+        "ts": 3258
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://privacy.xing.com/datenschutzerklaerung",
+        "current": "https://privacy.xing.com/datenschutzerklaerung",
+        "writer": null,
+        "page": "https://www.xing.com/",
+        "ts": 3261
+       }
+      ],
+      "costs": [
+       3.5
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1012,
+   "domain": "faphouse.com",
+   "ok": true,
+   "home": "https://faphouse.com/",
+   "links": [
+    {
+     "raw": "/join#amVzPWhlYWRlcg==",
+     "href": "https://faphouse.com/join#amVzPWhlYWRlcg==",
+     "text": "Join now"
+    },
+    {
+     "raw": "/pages/privacy-policy",
+     "href": "https://faphouse.com/pages/privacy-policy",
+     "text": "Privacy Policy"
+    },
+    {
+     "raw": "/pages/cookies-policy",
+     "href": "https://faphouse.com/pages/cookies-policy",
+     "text": "Cookies Policy"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2504.5999999996275,
+     "dcl": 1494.0999999996275,
+     "heapMB": 15.221214294433594,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 2113.100000000093,
+     "dcl": 1280.3999999999069,
+     "heapMB": 14.700035095214844,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 1600,
+     "dcl": 1074.5999999996275,
+     "heapMB": 14.689289093017578,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2779.1999999997206,
+     "dcl": 1735.8999999999069,
+     "heapMB": 16.340553283691406,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 2443.600000000093,
+     "dcl": 1366,
+     "heapMB": 16.29114532470703,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 2032.3000000002794,
+     "dcl": 1194.9000000003725,
+     "heapMB": 19.097702026367188,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/join#amVzPWhlYWRlcg==",
+      "href": "https://faphouse.com/join#amVzPWhlYWRlcg==",
+      "text": "Join now"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://faphouse.com/join#amVzPWhlYWRlcg=="
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://faphouse.com/join#amVzPWhlYWRlcg=="
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.btn-outline",
+        "page": "https://faphouse.com/",
+        "ts": 4699
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://faphouse.com/join#amVzPWhlYWRlcg==",
+        "current": "https://faphouse.com/join#amVzPWhlYWRlcg==",
+        "writer": null,
+        "page": "https://faphouse.com/",
+        "ts": 4701
+       }
+      ],
+      "costs": [
+       3.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/pages/privacy-policy",
+      "href": "https://faphouse.com/pages/privacy-policy",
+      "text": "Privacy Policy"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://faphouse.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://faphouse.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/pages/cookies-policy",
+      "href": "https://faphouse.com/pages/cookies-policy",
+      "text": "Cookies Policy"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://faphouse.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://faphouse.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1014,
+   "domain": "xiaohongshu.com",
+   "ok": true,
+   "home": "https://www.rednote.com/",
+   "links": [
+    {
+     "raw": "/?channel_id=homefeed_recommend",
+     "href": "https://www.rednote.com/?channel_id=homefeed_recommend",
+     "text": "Explore"
+    },
+    {
+     "raw": "//agree.rednote.com/h5/terms/ZXXY20251205003/-1",
+     "href": "https://agree.rednote.com/h5/terms/ZXXY20251205003/-1",
+     "text": "Terms of Service"
+    },
+    {
+     "raw": "//agree.rednote.com/h5/terms/ZXXY20251205002/-1",
+     "href": "https://agree.rednote.com/h5/terms/ZXXY20251205002/-1",
+     "text": "Privacy Policy"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 8067.799999999814,
+     "dcl": 5785.199999999721,
+     "heapMB": 63.017555236816406,
+     "scriptSec": 0.000644,
+     "taskSec": 0.000649
+    },
+    {
+     "load": 4761.5,
+     "dcl": 2196.5,
+     "heapMB": 71.77216339111328,
+     "scriptSec": 0.000019,
+     "taskSec": 0.00008
+    },
+    {
+     "load": 4628,
+     "dcl": 2096.7000000001863,
+     "heapMB": 65.88744354248047,
+     "scriptSec": 0.00093,
+     "taskSec": 0.000934
+    }
+   ],
+   "mCig": [
+    {
+     "load": 6198.299999999814,
+     "dcl": 2789.2999999998137,
+     "heapMB": 75.50282669067383,
+     "scriptSec": 0.001184,
+     "taskSec": 0.001193
+    },
+    {
+     "load": 4621.199999999721,
+     "dcl": 2026.6999999997206,
+     "heapMB": 82.95822525024414,
+     "scriptSec": 0.004698,
+     "taskSec": 0.006003
+    },
+    {
+     "load": 4862.5,
+     "dcl": 2662.100000000093,
+     "heapMB": 73.69241714477539,
+     "scriptSec": 0.000928,
+     "taskSec": 0.00093
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/?channel_id=homefeed_recommend",
+      "href": "https://www.rednote.com/?channel_id=homefeed_recommend",
+      "text": "Explore"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.rednote.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.rednote.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 1,
+        "decision": "neutralise",
+        "element": "IFRAME accounts.google.com/gsi/button",
+        "page": "https://www.rednote.com/",
+        "ts": 5990
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 1,
+        "decision": "neutralise",
+        "element": "I.reds-mask",
+        "page": "https://www.rednote.com/",
+        "ts": 7472
+       }
+      ],
+      "costs": [
+       181.5
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "//agree.rednote.com/h5/terms/ZXXY20251205003/-1",
+      "href": "https://agree.rednote.com/h5/terms/ZXXY20251205003/-1",
+      "text": "Terms of Service"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.rednote.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.rednote.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 1,
+        "decision": "neutralise",
+        "element": "IFRAME accounts.google.com/gsi/button",
+        "page": "https://www.rednote.com/",
+        "ts": 7002
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 1,
+        "decision": "neutralise",
+        "element": "I.reds-mask",
+        "page": "https://www.rednote.com/",
+        "ts": 8587
+       }
+      ],
+      "costs": [
+       193.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "//agree.rednote.com/h5/terms/ZXXY20251205002/-1",
+      "href": "https://agree.rednote.com/h5/terms/ZXXY20251205002/-1",
+      "text": "Privacy Policy"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.rednote.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.rednote.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 1,
+        "decision": "neutralise",
+        "element": "IFRAME accounts.google.com/gsi/button",
+        "page": "https://www.rednote.com/",
+        "ts": 6557
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 1,
+        "decision": "neutralise",
+        "element": "I.reds-mask",
+        "page": "https://www.rednote.com/",
+        "ts": 8663
+       }
+      ],
+      "costs": [
+       192.3
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1015,
+   "domain": "gotinder.com",
+   "ok": true,
+   "home": "https://tinder.com/",
+   "links": [
+    {
+     "raw": "/about#tinder-features",
+     "href": "https://tinder.com/about#tinder-features",
+     "text": "Product"
+    },
+    {
+     "raw": "/feature/subscription-tiers",
+     "href": "https://tinder.com/feature/subscription-tiers",
+     "text": "Subscriptions"
+    },
+    {
+     "raw": "/safety-tips",
+     "href": "https://tinder.com/safety-tips",
+     "text": "Safety"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2775.7999999998137,
+     "dcl": 1460.7000000001863,
+     "heapMB": 19.646915435791016,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 1018.8000000002794,
+     "dcl": 880.3999999999069,
+     "heapMB": 60.141963958740234,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 656.5,
+     "dcl": 512.8999999999069,
+     "heapMB": 67.40330123901367,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2335,
+     "dcl": 1004.5,
+     "heapMB": 33.658782958984375,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 675.7999999998137,
+     "dcl": 599.6000000000931,
+     "heapMB": 58.39836883544922,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 799,
+     "dcl": 704.7999999998137,
+     "heapMB": 72.9591064453125,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/about#tinder-features",
+      "href": "https://tinder.com/about#tinder-features",
+      "text": "Product"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://tinder.com/about#tinder-features"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://tinder.com/about#tinder-features"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.Whs(nw)",
+        "page": "https://tinder.com/",
+        "ts": 3373
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://tinder.com/about#tinder-features",
+        "current": "https://tinder.com/about#tinder-features",
+        "writer": null,
+        "page": "https://tinder.com/",
+        "ts": 3381
+       }
+      ],
+      "costs": [
+       7.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/feature/subscription-tiers",
+      "href": "https://tinder.com/feature/subscription-tiers",
+      "text": "Subscriptions"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://tinder.com/feature/subscription-tiers"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://tinder.com/feature/subscription-tiers"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.Whs(nw)",
+        "page": "https://tinder.com/",
+        "ts": 3631
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://tinder.com/feature/subscription-tiers",
+        "current": "https://tinder.com/feature/subscription-tiers",
+        "writer": null,
+        "page": "https://tinder.com/",
+        "ts": 3641
+       }
+      ],
+      "costs": [
+       8.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/safety-tips",
+      "href": "https://tinder.com/safety-tips",
+      "text": "Safety"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://tinder.com/safety-tips"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://tinder.com/safety-tips"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.Whs(nw)",
+        "page": "https://tinder.com/",
+        "ts": 3150
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://tinder.com/safety-tips",
+        "current": "https://tinder.com/safety-tips",
+        "writer": null,
+        "page": "https://tinder.com/",
+        "ts": 3164
+       }
+      ],
+      "costs": [
+       12.3
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1016,
+   "domain": "kwai.com",
+   "ok": true,
+   "home": "https://www.kwai.com/",
+   "links": [
+    {
+     "raw": "/specials",
+     "href": "https://www.kwai.com/specials",
+     "text": "Specials\nNew"
+    },
+    {
+     "raw": "/about",
+     "href": "https://www.kwai.com/about",
+     "text": "About Kwai"
+    },
+    {
+     "raw": "https://www.kwai.com/newsroom",
+     "href": "https://www.kwai.com/newsroom",
+     "text": "Newsroom"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 5436.5999999996275,
+     "dcl": 2894.0999999996275,
+     "heapMB": 18.983379364013672,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 2510.5,
+     "dcl": 889.6000000000931,
+     "heapMB": 18.504558563232422,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 1187.5,
+     "dcl": 893,
+     "heapMB": 18.74431610107422,
+     "scriptSec": 0,
+     "taskSec": 0.000028
+    }
+   ],
+   "mCig": [
+    {
+     "load": 3390.6999999997206,
+     "dcl": 1502.2999999998137,
+     "heapMB": 18.947933197021484,
+     "scriptSec": 0.000104,
+     "taskSec": 0.000371
+    },
+    {
+     "load": 1707.7999999998137,
+     "dcl": 1297.1000000000931,
+     "heapMB": 24.667877197265625,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 1882,
+     "dcl": 948.5,
+     "heapMB": 18.715007781982422,
+     "scriptSec": 0,
+     "taskSec": 0.014197
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/specials",
+      "href": "https://www.kwai.com/specials",
+      "text": "Specials\nNew"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.kwai.com/",
+       "https://www.kwai.com/specials"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.kwai.com/",
+       "https://www.kwai.com/specials"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.tag-new",
+        "page": "https://www.kwai.com/",
+        "ts": 4197
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.kwai.com/specials",
+        "current": "https://www.kwai.com/specials",
+        "writer": "https://cdn-static.kwai.net/kos/s101/nlav11312/kwai-nuxt-pwa-pc-online/vueRuntimeVendors.9cd293f7f3bb7197acce.js",
+        "page": "https://www.kwai.com/",
+        "ts": 4312
+       }
+      ],
+      "costs": [
+       1.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/about",
+      "href": "https://www.kwai.com/about",
+      "text": "About Kwai"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.kwai.com/",
+       "https://www.kwai.com/about"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.kwai.com/",
+       "https://www.kwai.com/about"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.item",
+        "page": "https://www.kwai.com/",
+        "ts": 5002
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.kwai.com/about",
+        "current": "https://www.kwai.com/about",
+        "writer": "https://cdn-static.kwai.net/kos/s101/nlav11312/kwai-nuxt-pwa-pc-online/vueRuntimeVendors.9cd293f7f3bb7197acce.js",
+        "page": "https://www.kwai.com/",
+        "ts": 5108
+       }
+      ],
+      "costs": [
+       5.3
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.kwai.com/newsroom",
+      "href": "https://www.kwai.com/newsroom",
+      "text": "Newsroom"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.kwai.com/",
+       "https://www.kwai.com/newsroom"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.kwai.com/",
+       "https://www.kwai.com/newsroom"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.item",
+        "page": "https://www.kwai.com/",
+        "ts": 4449
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.kwai.com/newsroom",
+        "current": "https://www.kwai.com/newsroom",
+        "writer": "https://cdn-static.kwai.net/kos/s101/nlav11312/kwai-nuxt-pwa-pc-online/vueRuntimeVendors.9cd293f7f3bb7197acce.js",
+        "page": "https://www.kwai.com/",
+        "ts": 4534
+       }
+      ],
+      "costs": [
+       10.1
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1017,
+   "domain": "ouest-france.fr",
+   "ok": true,
+   "home": "https://www.ouest-france.fr/",
+   "links": [
+    {
+     "raw": "https://www.ouest-france.fr/offre-sans-pub/?retour=https%3A%2F%2Fwww.ouest-france.fr%2F",
+     "href": "https://www.ouest-france.fr/offre-sans-pub/?retour=https%3A%2F%2Fwww.ouest-france.fr%2F",
+     "text": "Refuser et s’abonner"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3534.7000000001863,
+     "dcl": 2012.0999999996275,
+     "heapMB": 11.869331359863281,
+     "scriptSec": 0,
+     "taskSec": 0.000037
+    },
+    {
+     "load": 1775.8999999994412,
+     "dcl": 651.6999999992549,
+     "heapMB": 13.474925994873047,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 1232.800000000745,
+     "dcl": 561.5,
+     "heapMB": 17.0123291015625,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "mCig": [
+    {
+     "load": 3153.7000000001863,
+     "dcl": 1494.7999999998137,
+     "heapMB": 12.66162109375,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 2016.5,
+     "dcl": 1206,
+     "heapMB": 13.653339385986328,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 1257.199999999255,
+     "dcl": 592.3999999994412,
+     "heapMB": 13.383831024169922,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.ouest-france.fr/offre-sans-pub/?retour=https%3A%2F%2Fwww.ouest-france.fr%2F",
+      "href": "https://www.ouest-france.fr/offre-sans-pub/?retour=https%3A%2F%2Fwww.ouest-france.fr%2F",
+      "text": "Refuser et s’abonner"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.ouest-france.fr/offre-sans-pub/?retour=https%3A%2F%2Fwww.ouest-france.fr%2F"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.ouest-france.fr/offre-sans-pub/?retour=https%3A%2F%2Fwww.ouest-france.fr%2F"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A#didomi-notice-subsribe-button.didomi-no-link-style",
+        "page": "https://www.ouest-france.fr/",
+        "ts": 4090
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.ouest-france.fr/offre-sans-pub/?retour=https%3A%2F%2Fwww.ouest-france.fr%2F",
+        "current": "https://www.ouest-france.fr/offre-sans-pub/?retour=https%3A%2F%2Fwww.ouest-france.fr%2F",
+        "writer": null,
+        "page": "https://www.ouest-france.fr/",
+        "ts": 4091
+       }
+      ],
+      "costs": [
+       3.7
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1018,
+   "domain": "nextcloud.com",
+   "ok": true,
+   "home": "https://nextcloud.com/",
+   "links": [
+    {
+     "raw": "https://nextcloud.com/hub27-winter/",
+     "href": "https://nextcloud.com/hub27-winter/",
+     "text": ""
+    },
+    {
+     "raw": "https://nextcloud.com/hub/",
+     "href": "https://nextcloud.com/hub/",
+     "text": "Discover Nextcloud"
+    },
+    {
+     "raw": "/privacy/",
+     "href": "https://nextcloud.com/privacy/",
+     "text": "Privacy Policy"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 4033.899999999441,
+     "dcl": 2288.7999999998137,
+     "heapMB": 4.084461212158203,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 1224.7000000001863,
+     "dcl": 1061.0999999996275,
+     "heapMB": 11.484912872314453,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 728.0999999996275,
+     "dcl": 614.5999999996275,
+     "heapMB": 11.433448791503906,
+     "scriptSec": 0,
+     "taskSec": 0.000029
+    }
+   ],
+   "mCig": [
+    {
+     "load": 3802.0999999996275,
+     "dcl": 2094.5,
+     "heapMB": 3.9102210998535156,
+     "scriptSec": 0,
+     "taskSec": 0.000615
+    },
+    {
+     "load": 1188.8999999994412,
+     "dcl": 1041,
+     "heapMB": 11.905834197998047,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 805.6000000005588,
+     "dcl": 703.8000000007451,
+     "heapMB": 11.83449935913086,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://nextcloud.com/hub27-winter/",
+      "href": "https://nextcloud.com/hub27-winter/",
+      "text": ""
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://nextcloud.com/",
+       "https://nextcloud.com/hub27-winter/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://nextcloud.com/",
+       "https://nextcloud.com/hub27-winter/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IMG.entered",
+        "page": "https://nextcloud.com/",
+        "ts": 3561
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://nextcloud.com/hub27-winter/",
+        "current": "https://nextcloud.com/hub27-winter/",
+        "writer": null,
+        "page": "https://nextcloud.com/",
+        "ts": 3573
+       }
+      ],
+      "costs": [
+       2.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://nextcloud.com/hub/",
+      "href": "https://nextcloud.com/hub/",
+      "text": "Discover Nextcloud"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://nextcloud.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://nextcloud.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/privacy/",
+      "href": "https://nextcloud.com/privacy/",
+      "text": "Privacy Policy"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://nextcloud.com/",
+       "https://nextcloud.com/privacy/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://nextcloud.com/",
+       "https://nextcloud.com/privacy/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://nextcloud.com/",
+        "ts": 3437
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://nextcloud.com/privacy/",
+        "current": "https://nextcloud.com/privacy/",
+        "writer": null,
+        "page": "https://nextcloud.com/",
+        "ts": 3457
+       }
+      ],
+      "costs": [
+       4.1
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1019,
+   "domain": "infobae.com",
+   "ok": true,
+   "home": "https://www.infobae.com/estados-unidos/",
+   "links": [
+    {
+     "raw": "https://www.infobae.com/america/",
+     "href": "https://www.infobae.com/america/",
+     "text": "Mundo"
+    },
+    {
+     "raw": "https://www.infobae.com/ultimas-noticias-america/",
+     "href": "https://www.infobae.com/ultimas-noticias-america/",
+     "text": "Últimas Noticias"
+    },
+    {
+     "raw": "https://www.infobae.com/tecno/",
+     "href": "https://www.infobae.com/tecno/",
+     "text": "Tecno"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3730.399999999441,
+     "dcl": 1488.0999999996275,
+     "heapMB": 28.07909393310547,
+     "scriptSec": 0,
+     "taskSec": 0.000028
+    },
+    {
+     "load": 2490.5999999996275,
+     "dcl": 597,
+     "heapMB": 27.154762268066406,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 1535.2999999998137,
+     "dcl": 274.29999999981374,
+     "heapMB": 27.563125610351562,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    }
+   ],
+   "mCig": [
+    {
+     "load": 3446.2000000001863,
+     "dcl": 1034.7999999998137,
+     "heapMB": 29.825611114501953,
+     "scriptSec": 0.000015,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 2369.9000000003725,
+     "dcl": 610.2000000001863,
+     "heapMB": 29.56563949584961,
+     "scriptSec": 0,
+     "taskSec": 0.000047
+    },
+    {
+     "load": 2170.5,
+     "dcl": 392.20000000018626,
+     "heapMB": 29.98769760131836,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.infobae.com/america/",
+      "href": "https://www.infobae.com/america/",
+      "text": "Mundo"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.infobae.com/estados-unidos/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.infobae.com/estados-unidos/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "BUTTON.menu-item",
+        "page": "https://www.infobae.com/estados-unidos/",
+        "ts": 4374
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.infobae.com/ultimas-noticias-america/",
+      "href": "https://www.infobae.com/ultimas-noticias-america/",
+      "text": "Últimas Noticias"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.infobae.com/estados-unidos/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.infobae.com/estados-unidos/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "DIV.section-menu",
+        "page": "https://www.infobae.com/estados-unidos/",
+        "ts": 4546
+       }
+      ],
+      "costs": [
+       2.8
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.infobae.com/tecno/",
+      "href": "https://www.infobae.com/tecno/",
+      "text": "Tecno"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.infobae.com/ultimas-noticias-america/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.infobae.com/ultimas-noticias-america/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.menu-item",
+        "page": "https://www.infobae.com/estados-unidos/",
+        "ts": 4986
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 1,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 1
+        },
+        "score": 0.529,
+        "decision": "warn",
+        "original": "https://www.infobae.com/ultimas-noticias/",
+        "current": "https://www.infobae.com/ultimas-noticias-america/",
+        "writer": null,
+        "page": "https://www.infobae.com/estados-unidos/",
+        "ts": 4993
+       },
+       {
+        "module": "H",
+        "src": "navigate",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 1,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 1
+        },
+        "score": 0.529,
+        "decision": "warn",
+        "original": "https://www.infobae.com/ultimas-noticias/",
+        "current": "https://www.infobae.com/ultimas-noticias-america/",
+        "writer": null,
+        "page": "https://www.infobae.com/estados-unidos/",
+        "ts": 5118
+       }
+      ],
+      "costs": [
+       7.1
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1022,
+   "domain": "playrix.com",
+   "ok": true,
+   "home": "https://playrix.com/",
+   "links": [
+    {
+     "raw": "/games",
+     "href": "https://playrix.com/games",
+     "text": "Games"
+    },
+    {
+     "raw": "/company",
+     "href": "https://playrix.com/company",
+     "text": "Company"
+    },
+    {
+     "raw": "/job",
+     "href": "https://playrix.com/job",
+     "text": "Careers"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1056,
+     "dcl": 729.7999999998137,
+     "heapMB": 10.353897094726562,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 612,
+     "dcl": 611.5999999996275,
+     "heapMB": 10.067710876464844,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    },
+    {
+     "load": 518.0999999996275,
+     "dcl": 433.70000000018626,
+     "heapMB": 10.164260864257812,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2541.7999999998137,
+     "dcl": 991,
+     "heapMB": 11.57791519165039,
+     "scriptSec": 0,
+     "taskSec": 0.000028
+    },
+    {
+     "load": 595.5999999996275,
+     "dcl": 577.8999999994412,
+     "heapMB": 10.746971130371094,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    },
+    {
+     "load": 650.5,
+     "dcl": 649.0999999996275,
+     "heapMB": 12.071666717529297,
+     "scriptSec": 0,
+     "taskSec": 0.000029
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/games",
+      "href": "https://playrix.com/games",
+      "text": "Games"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://playrix.com/games"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://playrix.com/games"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.main-menu__link",
+        "page": "https://playrix.com/",
+        "ts": 3147
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://playrix.com/games",
+        "current": "https://playrix.com/games",
+        "writer": null,
+        "page": "https://playrix.com/",
+        "ts": 3149
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/company",
+      "href": "https://playrix.com/company",
+      "text": "Company"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://playrix.com/company"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://playrix.com/company"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.main-menu__link",
+        "page": "https://playrix.com/",
+        "ts": 3221
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://playrix.com/company",
+        "current": "https://playrix.com/company",
+        "writer": null,
+        "page": "https://playrix.com/",
+        "ts": 3230
+       }
+      ],
+      "costs": [
+       2.5
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/job",
+      "href": "https://playrix.com/job",
+      "text": "Careers"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://playrix.com/job"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://playrix.com/job"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.main-menu__link",
+        "page": "https://playrix.com/",
+        "ts": 3160
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://playrix.com/job",
+        "current": "https://playrix.com/job",
+        "writer": null,
+        "page": "https://playrix.com/",
+        "ts": 3163
+       }
+      ],
+      "costs": [
+       7.5
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1023,
+   "domain": "intercom.com",
+   "ok": true,
+   "home": "https://www.intercom.com/",
+   "links": [
+    {
+     "raw": "/pricing",
+     "href": "https://www.intercom.com/pricing",
+     "text": "Pricing"
+    },
+    {
+     "raw": "https://app.intercom.com/admins/sign_in",
+     "href": "https://app.intercom.com/admins/sign_in",
+     "text": "Log in"
+    },
+    {
+     "raw": "/contact-sales",
+     "href": "https://www.intercom.com/contact-sales",
+     "text": "Contact sales"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1958.7000000001863,
+     "dcl": 1939.5999999996275,
+     "heapMB": 23.400257110595703,
+     "scriptSec": 0.000167,
+     "taskSec": 0.000428
+    },
+    {
+     "load": 1137.7000000001863,
+     "dcl": 1127.1000000005588,
+     "heapMB": 43.77322006225586,
+     "scriptSec": 0.012291,
+     "taskSec": 0.012497
+    },
+    {
+     "load": 1143.9000000003725,
+     "dcl": 1134.7999999998137,
+     "heapMB": 47.98305892944336,
+     "scriptSec": 0.003977,
+     "taskSec": 0.004887
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1955.2000000001863,
+     "dcl": 1921.5999999996275,
+     "heapMB": 25.150611877441406,
+     "scriptSec": 0,
+     "taskSec": 0.000034
+    },
+    {
+     "load": 1509.6000000005588,
+     "dcl": 1500.2000000001863,
+     "heapMB": 35.47782897949219,
+     "scriptSec": 0.015413,
+     "taskSec": 0.015486
+    },
+    {
+     "load": 1156.9000000003725,
+     "dcl": 1147.0999999996275,
+     "heapMB": 43.29286575317383,
+     "scriptSec": 0.00045,
+     "taskSec": 0.002371
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/pricing",
+      "href": "https://www.intercom.com/pricing",
+      "text": "Pricing"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.intercom.com/pricing"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.intercom.com/pricing"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME ",
+        "page": "https://www.intercom.com/",
+        "ts": 3477
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.font-sans",
+        "page": "https://www.intercom.com/",
+        "ts": 3909
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.intercom.com/pricing",
+        "current": "https://www.intercom.com/pricing",
+        "writer": null,
+        "page": "https://www.intercom.com/",
+        "ts": 3912
+       }
+      ],
+      "costs": [
+       2.2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://app.intercom.com/admins/sign_in",
+      "href": "https://app.intercom.com/admins/sign_in",
+      "text": "Log in"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.intercom.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.intercom.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME ",
+        "page": "https://www.intercom.com/",
+        "ts": 3132
+       }
+      ],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/contact-sales",
+      "href": "https://www.intercom.com/contact-sales",
+      "text": "Contact sales"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.intercom.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.intercom.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME ",
+        "page": "https://www.intercom.com/",
+        "ts": 2774
+       }
+      ],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1029,
+   "domain": "kahoot.it",
+   "ok": true,
+   "home": "https://kahoot.it/",
+   "links": [
+    {
+     "raw": "https://create.kahoot.it/discover",
+     "href": "https://create.kahoot.it/discover",
+     "text": "Discover"
+    },
+    {
+     "raw": "https://create.kahoot.it/page/learn",
+     "href": "https://create.kahoot.it/page/learn",
+     "text": "Study"
+    },
+    {
+     "raw": "https://create.kahoot.it/page/present",
+     "href": "https://create.kahoot.it/page/present",
+     "text": "Present"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2320,
+     "dcl": 1496.7999999998137,
+     "heapMB": 30.364768981933594,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 2211,
+     "dcl": 1461.1000000005588,
+     "heapMB": 31.815631866455078,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 1841.7999999998137,
+     "dcl": 1380.5,
+     "heapMB": 30.97559356689453,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2509.399999999441,
+     "dcl": 1485.7000000001863,
+     "heapMB": 32.40986633300781,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 2427.5999999996275,
+     "dcl": 1379.7000000001863,
+     "heapMB": 32.29905319213867,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 1478.0999999996275,
+     "dcl": 1471.3999999994412,
+     "heapMB": 32.26531219482422,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://create.kahoot.it/discover",
+      "href": "https://create.kahoot.it/discover",
+      "text": "Discover"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://create.kahoot.it/discover"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://create.kahoot.it/discover"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "DIV.styles_Text__wxv4t65",
+        "page": "https://kahoot.it/",
+        "ts": 3813
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://create.kahoot.it/discover",
+        "current": "https://create.kahoot.it/discover",
+        "writer": null,
+        "page": "https://kahoot.it/",
+        "ts": 3818
+       }
+      ],
+      "costs": [
+       14
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://create.kahoot.it/page/learn",
+      "href": "https://create.kahoot.it/page/learn",
+      "text": "Study"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://create.kahoot.it/page/learn"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://create.kahoot.it/page/learn"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "DIV.styles_Text__wxv4t65",
+        "page": "https://kahoot.it/",
+        "ts": 4291
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://create.kahoot.it/page/learn",
+        "current": "https://create.kahoot.it/page/learn",
+        "writer": null,
+        "page": "https://kahoot.it/",
+        "ts": 4295
+       }
+      ],
+      "costs": [
+       5.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://create.kahoot.it/page/present",
+      "href": "https://create.kahoot.it/page/present",
+      "text": "Present"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://create.kahoot.it/page/present"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://create.kahoot.it/page/present"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "DIV.styles_Text__wxv4t65",
+        "page": "https://kahoot.it/",
+        "ts": 4089
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://create.kahoot.it/page/present",
+        "current": "https://create.kahoot.it/page/present",
+        "writer": null,
+        "page": "https://kahoot.it/",
+        "ts": 4093
+       }
+      ],
+      "costs": [
+       3.7
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1032,
+   "domain": "nationalgeographic.com",
+   "ok": true,
+   "home": "https://www.nationalgeographic.com/",
+   "links": [
+    {
+     "raw": "https://www.nationalgeographic.com/animals",
+     "href": "https://www.nationalgeographic.com/animals",
+     "text": "Animals"
+    },
+    {
+     "raw": "https://www.nationalgeographic.com/history",
+     "href": "https://www.nationalgeographic.com/history",
+     "text": "History & Culture"
+    },
+    {
+     "raw": "https://www.nationalgeographic.com/travel",
+     "href": "https://www.nationalgeographic.com/travel",
+     "text": "Travel"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2166.5,
+     "dcl": 2043,
+     "heapMB": 40.69855880737305,
+     "scriptSec": 0.000999,
+     "taskSec": 0.013239
+    },
+    {
+     "load": 1749.4000000003725,
+     "dcl": 1359.6000000005588,
+     "heapMB": 64.4224624633789,
+     "scriptSec": 0,
+     "taskSec": 0.001156
+    },
+    {
+     "load": 1218.1000000005588,
+     "dcl": 954.8000000007451,
+     "heapMB": 50.98688888549805,
+     "scriptSec": 0.00009,
+     "taskSec": 0.000139
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2584,
+     "dcl": 1897.7999999998137,
+     "heapMB": 47.10284423828125,
+     "scriptSec": 0.016739,
+     "taskSec": 0.016778
+    },
+    {
+     "load": 1835.3999999994412,
+     "dcl": 1435.0999999996275,
+     "heapMB": 54.39543151855469,
+     "scriptSec": 0.001196,
+     "taskSec": 0.022027
+    },
+    {
+     "load": 1789.0999999996275,
+     "dcl": 1457.5,
+     "heapMB": 74.63772583007812,
+     "scriptSec": 0,
+     "taskSec": 0.002431
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.nationalgeographic.com/animals",
+      "href": "https://www.nationalgeographic.com/animals",
+      "text": "Animals"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.nationalgeographic.com/animals"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.nationalgeographic.com/animals"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.MegaMenu__Title",
+        "page": "https://www.nationalgeographic.com/",
+        "ts": 6204
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.nationalgeographic.com/animals",
+        "current": "https://www.nationalgeographic.com/animals",
+        "writer": null,
+        "page": "https://www.nationalgeographic.com/",
+        "ts": 6223
+       }
+      ],
+      "costs": [
+       3.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.nationalgeographic.com/history",
+      "href": "https://www.nationalgeographic.com/history",
+      "text": "History & Culture"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.nationalgeographic.com/history"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.nationalgeographic.com/history"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.MegaMenu__Title",
+        "page": "https://www.nationalgeographic.com/",
+        "ts": 6235
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.nationalgeographic.com/history",
+        "current": "https://www.nationalgeographic.com/history",
+        "writer": null,
+        "page": "https://www.nationalgeographic.com/",
+        "ts": 6248
+       }
+      ],
+      "costs": [
+       3.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.nationalgeographic.com/travel",
+      "href": "https://www.nationalgeographic.com/travel",
+      "text": "Travel"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.nationalgeographic.com/travel"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.nationalgeographic.com/travel"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.MegaMenu__Title",
+        "page": "https://www.nationalgeographic.com/",
+        "ts": 6379
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.nationalgeographic.com/travel",
+        "current": "https://www.nationalgeographic.com/travel",
+        "writer": null,
+        "page": "https://www.nationalgeographic.com/",
+        "ts": 6390
+       }
+      ],
+      "costs": [
+       7.4
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1034,
+   "domain": "onesignal.com",
+   "ok": true,
+   "home": "https://onesignal.com/",
+   "links": [
+    {
+     "raw": "https://documentation.onesignal.com",
+     "href": "https://documentation.onesignal.com/",
+     "text": "Documentation"
+    },
+    {
+     "raw": "/pricing",
+     "href": "https://onesignal.com/pricing",
+     "text": "Pricing"
+    },
+    {
+     "raw": "/contact",
+     "href": "https://onesignal.com/contact",
+     "text": "Talk to sales"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1416.5999999996275,
+     "dcl": 1314.0999999996275,
+     "heapMB": 44.82081604003906,
+     "scriptSec": 0.000657,
+     "taskSec": 0.00218
+    },
+    {
+     "load": 1174.9000000003725,
+     "dcl": 417.70000000018626,
+     "heapMB": 43.332801818847656,
+     "scriptSec": 0.001386,
+     "taskSec": 0.001391
+    },
+    {
+     "load": 613,
+     "dcl": 237.09999999962747,
+     "heapMB": 49.697044372558594,
+     "scriptSec": 0.000285,
+     "taskSec": 0.000987
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2113.0999999996275,
+     "dcl": 1140,
+     "heapMB": 48.4068603515625,
+     "scriptSec": 0.002568,
+     "taskSec": 0.003073
+    },
+    {
+     "load": 1290.5,
+     "dcl": 689.8000000007451,
+     "heapMB": 53.08787536621094,
+     "scriptSec": 0.000611,
+     "taskSec": 0.003684
+    },
+    {
+     "load": 601.5,
+     "dcl": 501,
+     "heapMB": 51.7954216003418,
+     "scriptSec": 0.001503,
+     "taskSec": 0.003511
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://documentation.onesignal.com",
+      "href": "https://documentation.onesignal.com/",
+      "text": "Documentation"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://onesignal.com/",
+       "https://documentation.onesignal.com/docs/en/home"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://onesignal.com/",
+       "https://documentation.onesignal.com/docs/en/home"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.nav-link",
+        "page": "https://onesignal.com/",
+        "ts": 4061
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://documentation.onesignal.com/",
+        "current": "https://documentation.onesignal.com/?_gl=1*urvm9p*_gcl_au*MTU2NjUzOTI5Mi4xNzk2ODkzNzQ0*_ga*MTQ0OTg1ODEyNy4xNzk2ODkzNzQ1*_ga_Z6LSTXWLPN*czE3OTY4OTM3NDQkbzEkZzEkdDE3OTY4OTM3NzIkajMyJGwwJGgxODE0MjIwNjU3JGQ3dUdQcGFaemkybWoxRzBXeHEzNmIyRTljdnRkVkdTZzVB",
+        "writer": "https://onesignal.com/f7by/gtm.js?id=GTM-KXG7RT5",
+        "page": "https://onesignal.com/",
+        "ts": 4086
+       }
+      ],
+      "costs": [
+       5.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/pricing",
+      "href": "https://onesignal.com/pricing",
+      "text": "Pricing"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://onesignal.com/pricing"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://onesignal.com/pricing"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.nav-link",
+        "page": "https://onesignal.com/",
+        "ts": 4445
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://onesignal.com/pricing",
+        "current": "https://onesignal.com/pricing",
+        "writer": null,
+        "page": "https://onesignal.com/",
+        "ts": 4453
+       }
+      ],
+      "costs": [
+       2.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/contact",
+      "href": "https://onesignal.com/contact",
+      "text": "Talk to sales"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://onesignal.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://onesignal.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1038,
+   "domain": "statcounter.com",
+   "ok": true,
+   "home": "https://statcounter.com/",
+   "links": [
+    {
+     "raw": "/features/",
+     "href": "https://statcounter.com/features/",
+     "text": "Features"
+    },
+    {
+     "raw": "/pricing/",
+     "href": "https://statcounter.com/pricing/",
+     "text": "Pricing"
+    },
+    {
+     "raw": "/demo/summary/",
+     "href": "https://statcounter.com/demo/summary/",
+     "text": "Demo"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1663.5,
+     "dcl": 1615.5,
+     "heapMB": 6.684104919433594,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    },
+    {
+     "load": 624.6999999992549,
+     "dcl": 571.6999999992549,
+     "heapMB": 6.350353240966797,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 717.2999999998137,
+     "dcl": 677.8999999994412,
+     "heapMB": 6.322338104248047,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1041.7000000001863,
+     "dcl": 978.2999999998137,
+     "heapMB": 6.5841522216796875,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 843.5999999996275,
+     "dcl": 837.2999999998137,
+     "heapMB": 6.362693786621094,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 676.5,
+     "dcl": 631.1999999992549,
+     "heapMB": 6.890644073486328,
+     "scriptSec": 0,
+     "taskSec": 0.000064
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/features/",
+      "href": "https://statcounter.com/features/",
+      "text": "Features"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://statcounter.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://statcounter.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/pricing/",
+      "href": "https://statcounter.com/pricing/",
+      "text": "Pricing"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://statcounter.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://statcounter.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/demo/summary/",
+      "href": "https://statcounter.com/demo/summary/",
+      "text": "Demo"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://statcounter.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://statcounter.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1039,
+   "domain": "amazon.com.mx",
+   "ok": true,
+   "home": "https://www.amazon.com.mx/",
+   "links": [
+    {
+     "raw": "/ref=nav_logo",
+     "href": "https://www.amazon.com.mx/ref=nav_logo",
+     "text": ".com.mx"
+    },
+    {
+     "raw": "/gp/css/order-history?ref_=nav_orders_first",
+     "href": "https://www.amazon.com.mx/gp/css/order-history?ref_=nav_orders_first",
+     "text": "Devoluciones\ny Pedidos"
+    },
+    {
+     "raw": "/gp/cart/view.html?ref_=nav_cart",
+     "href": "https://www.amazon.com.mx/gp/cart/view.html?ref_=nav_cart",
+     "text": "0\nCarrito"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1440.9000000003725,
+     "dcl": 1055.4000000003725,
+     "heapMB": 10.384296417236328,
+     "scriptSec": 0,
+     "taskSec": 0.000011
+    },
+    {
+     "load": 1059.2999999998137,
+     "dcl": 785.0999999996275,
+     "heapMB": 12.25210952758789,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 796.4000000003725,
+     "dcl": 561.4000000003725,
+     "heapMB": 12.900768280029297,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    }
+   ],
+   "mCig": [
+    {
+     "load": 542.5,
+     "dcl": 120.6000000005588,
+     "heapMB": 5.604152679443359,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 1177.5,
+     "dcl": 827.8999999994412,
+     "heapMB": 14.596923828125,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 2189.5999999996275,
+     "dcl": 586.7000000001863,
+     "heapMB": 15.5418701171875,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/ref=nav_logo",
+      "href": "https://www.amazon.com.mx/ref=nav_logo",
+      "text": ".com.mx"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazon.com.mx/ref=nav_logo"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazon.com.mx/ref=nav_logo"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A#nav-logo-sprites.nav-logo-link",
+        "page": "https://www.amazon.com.mx/",
+        "ts": 4385
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.amazon.com.mx/ref=nav_logo",
+        "current": "https://www.amazon.com.mx/ref=nav_logo",
+        "writer": null,
+        "page": "https://www.amazon.com.mx/",
+        "ts": 4408
+       }
+      ],
+      "costs": [
+       10.5
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/gp/css/order-history?ref_=nav_orders_first",
+      "href": "https://www.amazon.com.mx/gp/css/order-history?ref_=nav_orders_first",
+      "text": "Devoluciones\ny Pedidos"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazon.com.mx/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.com.mx%2Fyour-orders%2Forders%3Fref_%3Dnav_orders_first&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=amzn_retail_yourorders_mx&openid.mode=checkid_setup&language=es_MX&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazon.com.mx/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.com.mx%2Fyour-orders%2Forders%3Fref_%3Dnav_orders_first&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=amzn_retail_yourorders_mx&openid.mode=checkid_setup&language=es_MX&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.nav-line-2",
+        "page": "https://www.amazon.com.mx/",
+        "ts": 3513
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.amazon.com.mx/gp/css/order-history?ref_=nav_orders_first",
+        "current": "https://www.amazon.com.mx/gp/css/order-history?ref_=nav_orders_first",
+        "writer": null,
+        "page": "https://www.amazon.com.mx/",
+        "ts": 3529
+       }
+      ],
+      "costs": [
+       7.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/gp/cart/view.html?ref_=nav_cart",
+      "href": "https://www.amazon.com.mx/gp/cart/view.html?ref_=nav_cart",
+      "text": "0\nCarrito"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazon.com.mx/gp/cart/view.html?ref_=nav_cart"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.amazon.com.mx/gp/cart/view.html?ref_=nav_cart"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.nav-line-2",
+        "page": "https://www.amazon.com.mx/",
+        "ts": 3416
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.amazon.com.mx/gp/cart/view.html?ref_=nav_cart",
+        "current": "https://www.amazon.com.mx/gp/cart/view.html?ref_=nav_cart",
+        "writer": null,
+        "page": "https://www.amazon.com.mx/",
+        "ts": 3428
+       }
+      ],
+      "costs": [
+       6.2
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1040,
+   "domain": "crazygames.com",
+   "ok": true,
+   "home": "https://www.crazygames.com/",
+   "links": [
+    {
+     "raw": "https://www.crazygames.com/new",
+     "href": "https://www.crazygames.com/new",
+     "text": "New"
+    },
+    {
+     "raw": "https://www.crazygames.com/hot",
+     "href": "https://www.crazygames.com/hot",
+     "text": "Hot Games"
+    },
+    {
+     "raw": "https://www.crazygames.com/updated",
+     "href": "https://www.crazygames.com/updated",
+     "text": "Updated"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2111.5,
+     "dcl": 1242.5999999996275,
+     "heapMB": 23.018585205078125,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 1177.2000000001863,
+     "dcl": 392.30000000074506,
+     "heapMB": 23.07733917236328,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 1041.300000000745,
+     "dcl": 336.30000000074506,
+     "heapMB": 23.213172912597656,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2036.7999999998137,
+     "dcl": 852.2999999998137,
+     "heapMB": 27.31678009033203,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 1468.5,
+     "dcl": 496.70000000018626,
+     "heapMB": 27.59646224975586,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 1257.7000000001863,
+     "dcl": 263.80000000074506,
+     "heapMB": 27.741527557373047,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.crazygames.com/new",
+      "href": "https://www.crazygames.com/new",
+      "text": "New"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.crazygames.com/new"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.crazygames.com/new"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.Icon_icon__LojDM",
+        "page": "https://www.crazygames.com/",
+        "ts": 4257
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.crazygames.com/new",
+        "current": "https://www.crazygames.com/new",
+        "writer": null,
+        "page": "https://www.crazygames.com/",
+        "ts": 4260
+       }
+      ],
+      "costs": [
+       2.8
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.crazygames.com/hot",
+      "href": "https://www.crazygames.com/hot",
+      "text": "Hot Games"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.crazygames.com/hot"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.crazygames.com/hot"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.Icon_icon__LojDM",
+        "page": "https://www.crazygames.com/",
+        "ts": 3744
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.crazygames.com/hot",
+        "current": "https://www.crazygames.com/hot",
+        "writer": null,
+        "page": "https://www.crazygames.com/",
+        "ts": 3746
+       }
+      ],
+      "costs": [
+       2.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.crazygames.com/updated",
+      "href": "https://www.crazygames.com/updated",
+      "text": "Updated"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.crazygames.com/updated"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.crazygames.com/updated"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.Icon_icon__LojDM",
+        "page": "https://www.crazygames.com/",
+        "ts": 4018
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.crazygames.com/updated",
+        "current": "https://www.crazygames.com/updated",
+        "writer": null,
+        "page": "https://www.crazygames.com/",
+        "ts": 4020
+       }
+      ],
+      "costs": [
+       2.6
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1041,
+   "domain": "whitehouse.gov",
+   "ok": true,
+   "home": "https://www.whitehouse.gov/",
+   "links": [
+    {
+     "raw": "https://www.whitehouse.gov/app",
+     "href": "https://www.whitehouse.gov/app",
+     "text": "Download the Official White House App • "
+    },
+    {
+     "raw": "https://www.whitehouse.gov/news/",
+     "href": "https://www.whitehouse.gov/news/",
+     "text": "NEWS"
+    },
+    {
+     "raw": "https://www.whitehouse.gov/gallery/",
+     "href": "https://www.whitehouse.gov/gallery/",
+     "text": "GALLERY"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2331.0999999996275,
+     "dcl": 1570,
+     "heapMB": 11.561939239501953,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 1978.0999999996275,
+     "dcl": 583.8999999994412,
+     "heapMB": 11.20071792602539,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 1292.5,
+     "dcl": 719.5,
+     "heapMB": 10.85390853881836,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2398.5,
+     "dcl": 1251.8999999994412,
+     "heapMB": 11.456817626953125,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    },
+    {
+     "load": 1743.800000000745,
+     "dcl": 578.5,
+     "heapMB": 11.245532989501953,
+     "scriptSec": 0,
+     "taskSec": 0.000135
+    },
+    {
+     "load": 1649,
+     "dcl": 542.8999999994412,
+     "heapMB": 11.202262878417969,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.whitehouse.gov/app",
+      "href": "https://www.whitehouse.gov/app",
+      "text": "Download the Official White House App • "
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.whitehouse.gov/app/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.whitehouse.gov/app/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.announcement-bar__text",
+        "page": "https://www.whitehouse.gov/",
+        "ts": 3972
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.whitehouse.gov/app",
+        "current": "https://www.whitehouse.gov/app",
+        "writer": null,
+        "page": "https://www.whitehouse.gov/",
+        "ts": 3974
+       }
+      ],
+      "costs": [
+       2.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.whitehouse.gov/news/",
+      "href": "https://www.whitehouse.gov/news/",
+      "text": "NEWS"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.whitehouse.gov/news/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.whitehouse.gov/news/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://www.whitehouse.gov/",
+        "ts": 3988
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.whitehouse.gov/news/",
+        "current": "https://www.whitehouse.gov/news/",
+        "writer": null,
+        "page": "https://www.whitehouse.gov/",
+        "ts": 3995
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.whitehouse.gov/gallery/",
+      "href": "https://www.whitehouse.gov/gallery/",
+      "text": "GALLERY"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.whitehouse.gov/gallery/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.whitehouse.gov/gallery/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://www.whitehouse.gov/",
+        "ts": 4307
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.whitehouse.gov/gallery/",
+        "current": "https://www.whitehouse.gov/gallery/",
+        "writer": null,
+        "page": "https://www.whitehouse.gov/",
+        "ts": 4312
+       }
+      ],
+      "costs": [
+       8.1
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1044,
+   "domain": "wise.com",
+   "ok": true,
+   "home": "https://wise.com/",
+   "links": [
+    {
+     "raw": "/us/business/",
+     "href": "https://wise.com/us/business/",
+     "text": "Business"
+    },
+    {
+     "raw": "/platform/",
+     "href": "https://wise.com/platform/",
+     "text": "Platform"
+    },
+    {
+     "raw": "/help/",
+     "href": "https://wise.com/help/",
+     "text": "Help"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 5750.700000000186,
+     "dcl": 2306,
+     "heapMB": 44.99370193481445,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 4765,
+     "dcl": 2024.0999999996275,
+     "heapMB": 44.68526077270508,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    },
+    {
+     "load": 3850.7000000001863,
+     "dcl": 1660.3999999994412,
+     "heapMB": 45.18648910522461,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "mCig": [
+    {
+     "load": 5964.5999999996275,
+     "dcl": 2242.2999999998137,
+     "heapMB": 54.63404846191406,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 4803.700000000186,
+     "dcl": 1642.6000000005588,
+     "heapMB": 60.740623474121094,
+     "scriptSec": 0.000238,
+     "taskSec": 0.001495
+    },
+    {
+     "load": 4528.299999999814,
+     "dcl": 1503.0999999996275,
+     "heapMB": 61.27432632446289,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/us/business/",
+      "href": "https://wise.com/us/business/",
+      "text": "Business"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://wise.com/us/business/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://wise.com/us/business/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.wds-Button-labelText",
+        "page": "https://wise.com/",
+        "ts": 6827
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://wise.com/us/business/",
+        "current": "https://wise.com/us/business/",
+        "writer": null,
+        "page": "https://wise.com/",
+        "ts": 6904
+       }
+      ],
+      "costs": [
+       4.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/platform/",
+      "href": "https://wise.com/platform/",
+      "text": "Platform"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://wise.com/platform/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://wise.com/platform/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.wds-Button-labelText",
+        "page": "https://wise.com/",
+        "ts": 5761
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://wise.com/platform/",
+        "current": "https://wise.com/platform/",
+        "writer": null,
+        "page": "https://wise.com/",
+        "ts": 5830
+       }
+      ],
+      "costs": [
+       4.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/help/",
+      "href": "https://wise.com/help/",
+      "text": "Help"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://wise.com/",
+       "https://wise.com/help/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://wise.com/",
+       "https://wise.com/help/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.wds-Button-labelText",
+        "page": "https://wise.com/",
+        "ts": 5781
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://wise.com/help/",
+        "current": "https://wise.com/help/",
+        "writer": null,
+        "page": "https://wise.com/",
+        "ts": 5788
+       }
+      ],
+      "costs": [
+       4.8
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1045,
+   "domain": "ovhcloud.com",
+   "ok": true,
+   "home": "https://us.ovhcloud.com/",
+   "links": [
+    {
+     "raw": "https://console.us.ovhcloud.com",
+     "href": "https://console.us.ovhcloud.com/",
+     "text": "My Account"
+    },
+    {
+     "raw": "https://us.ovhcloud.com/contact-sales/",
+     "href": "https://us.ovhcloud.com/contact-sales/",
+     "text": "Contact Sales"
+    },
+    {
+     "raw": "https://us.ovhcloud.com/support/",
+     "href": "https://us.ovhcloud.com/support/",
+     "text": "Support"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2600.199999999255,
+     "dcl": 1170.2999999998137,
+     "heapMB": 7.155437469482422,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 591.7999999998137,
+     "dcl": 397.20000000018626,
+     "heapMB": 7.179996490478516,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 542.2000000001863,
+     "dcl": 380.1000000005588,
+     "heapMB": 6.9269561767578125,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2163.7000000001863,
+     "dcl": 790.2999999998137,
+     "heapMB": 7.497539520263672,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 622.5,
+     "dcl": 506.8999999994412,
+     "heapMB": 7.4124755859375,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 601.5999999996275,
+     "dcl": 494.8999999994412,
+     "heapMB": 7.2975616455078125,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://console.us.ovhcloud.com",
+      "href": "https://console.us.ovhcloud.com/",
+      "text": "My Account"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://auth.us.ovhcloud.com/signin/?onsuccess=https%3A%2F%2Fconsole.us.ovhcloud.com%2F"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://auth.us.ovhcloud.com/signin/?onsuccess=https%3A%2F%2Fconsole.us.ovhcloud.com%2F"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.ods-header-topbar__content__menu__item__link__title",
+        "page": "https://us.ovhcloud.com/",
+        "ts": 3229
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://console.us.ovhcloud.com/",
+        "current": "https://console.us.ovhcloud.com/",
+        "writer": null,
+        "page": "https://us.ovhcloud.com/",
+        "ts": 3233
+       }
+      ],
+      "costs": [
+       8.5
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://us.ovhcloud.com/contact-sales/",
+      "href": "https://us.ovhcloud.com/contact-sales/",
+      "text": "Contact Sales"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://us.ovhcloud.com/contact-sales/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://us.ovhcloud.com/contact-sales/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.ods-header-topbar__content__menu__item__link__title",
+        "page": "https://us.ovhcloud.com/",
+        "ts": 3185
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://us.ovhcloud.com/contact-sales/",
+        "current": "https://us.ovhcloud.com/contact-sales/",
+        "writer": null,
+        "page": "https://us.ovhcloud.com/",
+        "ts": 3188
+       }
+      ],
+      "costs": [
+       9.2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://us.ovhcloud.com/support/",
+      "href": "https://us.ovhcloud.com/support/",
+      "text": "Support"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://us.ovhcloud.com/support/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://us.ovhcloud.com/support/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.ods-header-topbar__content__menu__item__link__title",
+        "page": "https://us.ovhcloud.com/",
+        "ts": 3138
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://us.ovhcloud.com/support/",
+        "current": "https://us.ovhcloud.com/support/",
+        "writer": null,
+        "page": "https://us.ovhcloud.com/",
+        "ts": 3142
+       }
+      ],
+      "costs": [
+       10
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 1046,
+   "domain": "umich.edu",
+   "ok": true,
+   "home": "https://umich.edu/",
+   "links": [
+    {
+     "raw": "https://report.ecrt.umich.edu/",
+     "href": "https://report.ecrt.umich.edu/",
+     "text": "Report Sexual Misconduct, Discrimination"
+    },
+    {
+     "raw": "/prospective-students/",
+     "href": "https://umich.edu/prospective-students/",
+     "text": "PROSPECTIVE STUDENTS"
+    },
+    {
+     "raw": "/current-students/",
+     "href": "https://umich.edu/current-students/",
+     "text": "CURRENT STUDENTS"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 628.7999999998137,
+     "dcl": 428.20000000018626,
+     "heapMB": 11.401927947998047,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 1126.7099999999627,
+     "dcl": 67.5449999999255,
+     "heapMB": 15.808364868164062,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 377.77500000037253,
+     "dcl": 69.23000000044703,
+     "heapMB": 14.2884521484375,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "mCig": [
+    {
+     "load": 691.9000000003725,
+     "dcl": 454.29999999981374,
+     "heapMB": 10.846477508544922,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    },
+    {
+     "load": 498.6450000004843,
+     "dcl": 147.37999999988824,
+     "heapMB": 14.05978012084961,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 386.16500000003725,
+     "dcl": 76.42499999981374,
+     "heapMB": 14.957378387451172,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://report.ecrt.umich.edu/",
+      "href": "https://report.ecrt.umich.edu/",
+      "text": "Report Sexual Misconduct, Discrimination"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://umich.edu/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://umich.edu/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/prospective-students/",
+      "href": "https://umich.edu/prospective-students/",
+      "text": "PROSPECTIVE STUDENTS"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://umich.edu/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://umich.edu/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/current-students/",
+      "href": "https://umich.edu/current-students/",
+      "text": "CURRENT STUDENTS"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://umich.edu/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://umich.edu/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  }
+ ]
+}
