@@ -6,9 +6,9 @@ mostly because of one ad-recovery script (content-loader.com) or affiliate scrip
 This script puts every site into one of two groups by hand-checked category and recomputes the results
 from the SAME per-click data. No site is visited again; each click keeps its own truth label.
 
-  high-risk   free streaming / anime / manga / novel / APK-mod / torrent / file-hosting sites (28)
+  high-risk   free streaming / anime / manga / novel / APK-mod / torrent / file-hosting sites + 2 gambling sites (30)
   mainstream  the 34 mainstream sites from the old ad-heavy list + the 50 normal Tranco sites (84)
-  dropped     2 gambling sites (babu88q.com: casino + sportsbook; 77w19.com: online slots), user's rule
+  The 2 gambling sites (babu88q.com: casino + sportsbook; 77w19.com: online slots) are kept in high-risk (user's choice, 21 Dec).
 
 Click truth (unchanged, same as before):
   lenient positive = an unwanted tab/redirect to another site appeared without OR with TruthClick,
@@ -17,7 +17,7 @@ Click truth (unchanged, same as before):
   predicted        = TruthClick neutralised something on that click. Normal-site clicks are negatives.
 
 Usage: python eval/regroup_s73.py <easylist.txt>   (download: https://easylist.to/easylist/easylist.txt)
-Writes results/split73/REGROUPED-S73.md and results/split73/sites-112-regrouped.csv
+Writes results/split73/REGROUPED-S73.md and results/split73/sites-114-regrouped.csv
 """
 import csv, json, os, re, sys
 from urllib.parse import urlparse
@@ -26,10 +26,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = os.path.join(ROOT, 'results', 'split73')
 
 HIGH_RISK = set('''liteapks.com naijaprey.tv animevost.org manwa.me katfile.com animesdigital.org animeallstar30.com
-mtl-novel.com klmanga.chat streamruby.com apksum.com mangayi.com smartpelis.tv todaytvseries.one episodebd.com
+mtl-novel.com klmanga.chat babu88q.com 77w19.com streamruby.com apksum.com mangayi.com smartpelis.tv todaytvseries.one episodebd.com
 devilnovels.com torrentkitty.tv filmyhit.com ridomovies.org watchlakorn.in worldofmods.ru comichubfree.com
 farsi4hd.com shademanga.com filmezek.com torfiles.ru fsharetv.com moviebaztv.com'''.split())
-GAMBLING = {'babu88q.com', '77w19.com'}
+GAMBLING = set()  # none dropped
 
 # known ad domains: every ||domain^ rule in EasyList without a domain= restriction
 AD = set()
@@ -88,9 +88,8 @@ def nsites(rows, g): return sum(1 for r in old if r['new_group'] == g)
 md = ['# Real-world results, regrouped by site type (7:3-split weights)\n',
       'Same per-click data as `REALWORLD-S73.md` (no site was visited again). Produced by `eval/regroup_s73.py`. '
       'Sites are grouped by what they are (checked by hand from the home page and the clicked links), not by which ad script they load.\n',
-      f"- **High-risk sites** ({nsites(old, 'high-risk')}): free streaming, anime, manga, novel, APK/mod, torrent and file-hosting sites that load a pop-up / pop-under ad network.",
+      f"- **High-risk sites** ({nsites(old, 'high-risk')}): free streaming, anime, manga, novel, APK/mod, torrent and file-hosting sites, plus 2 gambling sites (babu88q.com, 77w19.com), that load a pop-up / pop-under ad network.",
       f"- **Mainstream sites** ({nsites(old, 'mainstream')}): the 50 normal Tranco sites plus 34 mainstream sites (news, shops, airline, VPN, cinemas, forums) that were in the old ad-heavy list only because their page loads a script listed in EasyList's pop-up section (mostly content-loader.com, an ad-recovery script).",
-      f"- **Dropped** ({nsites(old, 'dropped (gambling)')}): babu88q.com and 77w19.com are gambling sites (no hijack and no block on either).\n",
       '## Detection (click level)\n',
       '| Set | Sites | Clicks | Def | TP | FN | FP | TN | Precision | Recall | F1 | FPR | FNR |', '|---|---|---|---|---|---|---|---|---|---|---|---|---|']
 for name, xs, ns in [('High-risk', hr, nsites(old, 'high-risk')), ('Mainstream', ms, nsites(old, 'mainstream')), ('**All (high-risk + mainstream)**', kept, nsites(old, 'high-risk') + nsites(old, 'mainstream'))]:
@@ -111,11 +110,11 @@ md += ['\n## Protection\n',
        f"- Mainstream sites: {sum(1 for c in ms_old if c['none']['unwanted'] > 0)} hijacked clicks; TruthClick blocked on {sum(1 for x in ms if x['pred'])}/{len(ms)} clicks (false alarms); "
        f"breakage {sum(1 for c in ms_old if c['none']['reached'] and not c['cig']['reached'])}/{len(ms_old)} on the 34 former ad-heavy mainstream sites.",
        '- Every hijack destination was an advert (casino sign-up, game and shop affiliate links, notification-spam and adult-ad pages); none was a news site opening another news page.\n',
-       '## Per site\n', 'Full list: `sites-112-regrouped.csv` (column `new_group`; the 2 gambling sites are marked dropped).\n']
+       '## Per site\n', 'Full list: `sites-114-regrouped.csv` (column `new_group`).\n']
 open(os.path.join(R, 'REGROUPED-S73.md'), 'w', encoding='utf-8').write('\n'.join(md) + '\n')
 
 cols = ['site', 'new_group', 'type', 'tranco_rank', 'clicks_compared', 'hijacked_without_extension', 'hijacked_clicks', 'blocked_by_TruthClick', 'missed', 'blocks_on_no_ad_clicks', 'TruthClick_outcome']
-with open(os.path.join(R, 'sites-112-regrouped.csv'), 'w', newline='', encoding='utf-8') as f:
+with open(os.path.join(R, 'sites-114-regrouped.csv'), 'w', newline='', encoding='utf-8') as f:
     w = csv.writer(f); w.writerow([c if c != 'type' else 'old_type' for c in cols])
     for row in sorted(old, key=lambda r: ({'high-risk': 0, 'mainstream': 1}.get(r['new_group'], 2), int(r['tranco_rank']))):
         w.writerow([row[c] for c in cols])
