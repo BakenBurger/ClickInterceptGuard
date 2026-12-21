@@ -13,7 +13,7 @@ import { chromium } from 'playwright-core';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { startServer } from '../bench/server.mjs';
 import { ALL_AD } from '../bench/cases.mjs';
 
@@ -23,7 +23,9 @@ const MODE = args.mode || 'cig';
 const SPLIT = args.split || 'test';
 const PORT = Number(args.port || 8080);
 const OUT = args.out || path.join(ROOT, 'results', `bench-${MODE}-${SPLIT}.json`);
-const CHROME = process.env.CHROME || '/usr/bin/google-chrome';
+// Chrome to use. Set the CHROME environment variable to point at Chrome for Testing (see README: normal Google
+// Chrome 137+ ignores --load-extension, which this script needs).
+const CHROME = process.env.CHROME || (process.platform === 'win32' ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : '/usr/bin/google-chrome');
 
 // buildCigCopy: copy the extension folder to a temporary folder and write a new config.js into it with the
 // chosen mode (log or enforce) and weights. The real extension folder is not changed.
@@ -177,4 +179,5 @@ async function main() {
   fs.writeFileSync(OUT, JSON.stringify({ mode: MODE, split: SPLIT, date: new Date().toISOString(), results: out }, null, 1));
   console.log('wrote', OUT);
 }
-if (import.meta.url === `file://${process.argv[1]}`) main().catch((e) => { console.error(e); process.exit(1); });
+// run main() only when this file is started directly (works on Windows paths too)
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main().catch((e) => { console.error(e); process.exit(1); });
