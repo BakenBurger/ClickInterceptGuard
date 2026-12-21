@@ -2,7 +2,9 @@ site,new_group,old_type,tranco_rank,clicks_compared,hijacked_without_extension,h
 liteapks.com,high-risk,ad-heavy,1497,3,N,0,0,0,0,"no hijack, no action"
 naijaprey.tv,high-risk,ad-heavy,9867,2,N,0,0,0,0,"no hijack, no action"
 animevost.org,high-risk,ad-heavy,10111,3,N,0,0,0,0,"no hijack, no action"
+77w19.com,high-risk,ad-heavy,10167,3,N,0,0,0,0,"no hijack, no action"
 manwa.me,high-risk,ad-heavy,10532,3,Y,2,2,0,1,blocked 2/2 hijacks; 1 block(s) on clicks with no ad seen without extension
+babu88q.com,high-risk,ad-heavy,10533,3,N,0,0,0,0,"no hijack, no action"
 katfile.com,high-risk,ad-heavy,41995,1,N,0,0,0,0,"no hijack, no action"
 animesdigital.org,high-risk,ad-heavy,75483,3,N,0,0,0,0,"no hijack, no action"
 animeallstar30.com,high-risk,ad-heavy,83367,3,Y,2,2,0,1,blocked 2/2 hijacks; 1 block(s) on clicks with no ad seen without extension
@@ -111,5 +113,3 @@ cappingthegame.com,mainstream,ad-heavy,463085,3,N,0,0,0,0,"no hijack, no action"
 freetogame.com,mainstream,ad-heavy,496753,1,N,0,0,0,0,"no hijack, no action"
 youmodo.shop,mainstream,ad-heavy,524088,3,N,0,0,0,0,"no hijack, no action"
 everycrack.com,mainstream,ad-heavy,629468,2,N,0,0,0,0,"no hijack, no action"
-77w19.com,dropped (gambling),ad-heavy,10167,3,N,0,0,0,0,"no hijack, no action"
-babu88q.com,dropped (gambling),ad-heavy,10533,3,N,0,0,0,0,"no hijack, no action"
