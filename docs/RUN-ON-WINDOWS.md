@@ -34,7 +34,8 @@ Tip: use a new `--out` file name when you re-run something, so the files the rep
 | Script | What it does | Needs | Command |
 |---|---|---|---|
 | `bench/server.mjs` | serves the 240 generated test pages | Node | `node bench/server.mjs 8080` |
-| `eval/run-bench.mjs` | tests TruthClick / no extension / the 5 other tools on the generated pages | Chrome for Testing (`$env:CHROME`), `baselines\` for the other tools | `node eval/run-bench.mjs --mode cig --split test --out results/my-bench-cig.json` (modes: cig, cig-log, none, ubol, popupguard, popupstrict, redirectblocker-on, redirectshield-on) |
+| `eval/run-bench.mjs` | tests TruthClick / no extension / the 5 other tools on the generated pages | Chrome for Testing (`$env:CHROME`), `baselines\` for the other tools | `node eval/run-bench.mjs --mode cig --split val73 --out results/my-cig.json` (72 validation pages; modes: cig, none, ubol, popupguard, popupstrict, redirectblocker-on, redirectshield-on, cig-log) |
+| `eval/compare73.mjs` | prints blocked / restored / breakage for run-bench result files (the comparison table) | Node | `node eval/compare73.mjs results/my-cig.json results/my-popupguard.json` (no files = the saved results) |
 | `eval/make_split73.py` | makes the 168 : 72 split (seed 2026) | Python | `python eval/make_split73.py 2026 data/my-split.json` |
 | `eval/calibrate.py` + `calibrate_split.py` | grid search for the weights | Python + numpy | `python eval/calibrate_split.py data/split73.json results/my-calib` (gives the same config.json) |
 | `eval/pick-adsites.mjs` | finds pop-up-ad sites in the Tranco list (HTML only) | Node, internet, `easylist.txt`, `top-1m.csv` | `node eval/pick-adsites.mjs --nonadult --want 10 --out data/my-candidates.csv` |

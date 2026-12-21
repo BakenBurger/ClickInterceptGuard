@@ -8,7 +8,7 @@
 // the grid search in eval/calibrate.py. Other modes run TruthClick for real, no extension, or other blockers.
 // Automated evaluation on the self-built benchmark in headless Chrome with an extension loaded.
 // Usage: node eval/run-bench.mjs --mode cig|cig-log|none|ubol|popupguard|popupstrict|redirectblocker|redirectshield
-//                                --split pilot|test|all [--config results/split73/config.json] [--port 8080] [--out file.json]
+//                                --split val73|train73|pilot|test|all [--config results/split73/config.json] [--port 8080] [--out file.json]
 import { chromium } from 'playwright-core';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -152,7 +152,9 @@ process.on('unhandledRejection', (e) => console.error('unhandled', String(e).sli
 // main: start the test server, pick the pages of the chosen split, run runCase on each, and save all results to a JSON file.
 async function main() {
   const { srv, cases } = await startServer(PORT);
-  const sel = cases.filter((c) => SPLIT === 'all' || c.split === SPLIT).filter((c) => !args.only || args.only.split(',').some((o) => c.id.startsWith(o)));
+  // val73 / train73 = the 72 validation / 168 training pages of the 7:3 split (data/split73.json)
+  const S73 = SPLIT === 'val73' || SPLIT === 'train73' ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'split73.json'), 'utf8')).split : null;
+  const sel = cases.filter((c) => (S73 ? S73[c.id] === (SPLIT === 'val73' ? 'test' : 'pilot') : SPLIT === 'all' || c.split === SPLIT)).filter((c) => !args.only || args.only.split(',').some((o) => c.id.startsWith(o)));
   const cfgPath = args.config ? path.resolve(args.config) : path.join(ROOT, 'results', 'split73', 'config.json');
   let ctx = await launch(MODE, cfgPath);
   const out = [];
