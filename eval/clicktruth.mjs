@@ -19,7 +19,7 @@
 //   5. one CSV row per click (TP/FP/FN/TN) and a summary with precision, recall, F1, FPR, FNR.
 //
 // Two modes:
-//   Real websites:   node eval/clicktruth.mjs --list results/split73/sites-114.csv [--group ad-heavy] [--k 3] [--n 200]
+//   Real websites:   node eval/clicktruth.mjs --list results/split73/sites-200.csv [--k 3] [--n 200]
 //   Generated pages: node eval/clicktruth.mjs --bench test|pilot|all
 //                    (the 240 self-built pages; their correct label is known by construction, so this
 //                     measures how often the automatic truth label agrees with it)

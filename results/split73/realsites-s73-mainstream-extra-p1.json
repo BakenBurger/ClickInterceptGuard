@@ -1,0 +1,5343 @@
+{
+ "tranco_list": "382KL",
+ "version": "v2",
+ "date": "2026-12-21T10:58:45.743Z",
+ "sites": [
+  {
+   "rank": 2132,
+   "domain": "elegantthemes.com",
+   "ok": true,
+   "home": "https://www.elegantthemes.com/",
+   "links": [
+    {
+     "raw": "/gallery/divi/",
+     "href": "https://www.elegantthemes.com/gallery/divi/",
+     "text": "Learn More"
+    },
+    {
+     "raw": "/freelancers/",
+     "href": "https://www.elegantthemes.com/freelancers/",
+     "text": "DIVI FOR"
+    },
+    {
+     "raw": "/products/",
+     "href": "https://www.elegantthemes.com/products/",
+     "text": "ALL PRODUCTS"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2088.6999999999534,
+     "dcl": 916.6000000000931,
+     "heapMB": 14.490985870361328,
+     "scriptSec": 0.000006,
+     "taskSec": 0.000896
+    },
+    {
+     "load": 934.6000000000931,
+     "dcl": 418.39999999990687,
+     "heapMB": 15.350475311279297,
+     "scriptSec": 0.00005,
+     "taskSec": 0.000062
+    },
+    {
+     "load": 1284.8000000000466,
+     "dcl": 426.30000000004657,
+     "heapMB": 18.01055145263672,
+     "scriptSec": 0.000007,
+     "taskSec": 0.000687
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2046.6000000000931,
+     "dcl": 908.6000000000931,
+     "heapMB": 15.1298828125,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 1548.7000000001863,
+     "dcl": 649.2000000001863,
+     "heapMB": 17.957393646240234,
+     "scriptSec": 0.000036,
+     "taskSec": 0.012322
+    },
+    {
+     "load": 1011.8000000000466,
+     "dcl": 512.3000000000466,
+     "heapMB": 15.56982421875,
+     "scriptSec": 0.000016,
+     "taskSec": 0.000245
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0,
+     "decision": "allow",
+     "gated": true,
+     "element": "IFRAME widget.trustpilot.com/trustboxes/5419b6ffb0d04a076446a9af/index.html",
+     "page": "https://www.elegantthemes.com/",
+     "ts": 1398
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/gallery/divi/",
+      "href": "https://www.elegantthemes.com/gallery/divi/",
+      "text": "Learn More"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.elegantthemes.com/gallery/divi/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.elegantthemes.com/gallery/divi/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME widget.trustpilot.com/trustboxes/5419b6ffb0d04a076446a9af/index.html",
+        "page": "https://www.elegantthemes.com/",
+        "ts": 1303
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.btn",
+        "page": "https://www.elegantthemes.com/",
+        "ts": 4623
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.elegantthemes.com/gallery/divi/",
+        "current": "https://www.elegantthemes.com/gallery/divi/",
+        "writer": null,
+        "page": "https://www.elegantthemes.com/",
+        "ts": 4638
+       }
+      ],
+      "costs": [
+       5.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/freelancers/",
+      "href": "https://www.elegantthemes.com/freelancers/",
+      "text": "DIVI FOR"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.elegantthemes.com/freelancers/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.elegantthemes.com/freelancers/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME widget.trustpilot.com/trustboxes/5419b6ffb0d04a076446a9af/index.html",
+        "page": "https://www.elegantthemes.com/",
+        "ts": 1664
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.menu-item",
+        "page": "https://www.elegantthemes.com/",
+        "ts": 4696
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.elegantthemes.com/freelancers/",
+        "current": "https://www.elegantthemes.com/freelancers/",
+        "writer": null,
+        "page": "https://www.elegantthemes.com/",
+        "ts": 4702
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/products/",
+      "href": "https://www.elegantthemes.com/products/",
+      "text": "ALL PRODUCTS"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.elegantthemes.com/products/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.elegantthemes.com/products/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME widget.trustpilot.com/trustboxes/5419b6ffb0d04a076446a9af/index.html",
+        "page": "https://www.elegantthemes.com/",
+        "ts": 725
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.menu-item",
+        "page": "https://www.elegantthemes.com/",
+        "ts": 3565
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.elegantthemes.com/products/",
+        "current": "https://www.elegantthemes.com/products/",
+        "writer": null,
+        "page": "https://www.elegantthemes.com/",
+        "ts": 3568
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2134,
+   "domain": "wunderground.com",
+   "ok": true,
+   "home": "https://www.wunderground.com/",
+   "links": [
+    {
+     "raw": "/member/favorites",
+     "href": "https://www.wunderground.com/member/favorites",
+     "text": "FAVORITES"
+    },
+    {
+     "raw": "/weather/us/tx/oak-lawn/32.79,-96.80",
+     "href": "https://www.wunderground.com/weather/us/tx/oak-lawn/32.79,-96.80",
+     "text": "Full Forecast"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3050.100000000093,
+     "dcl": 1646.2000000001863,
+     "heapMB": 40.30387496948242,
+     "scriptSec": 0.015933,
+     "taskSec": 0.078868
+    },
+    {
+     "load": 1683.5999999998603,
+     "dcl": 796,
+     "heapMB": 73.5632095336914,
+     "scriptSec": 0.001121,
+     "taskSec": 0.001422
+    },
+    {
+     "load": 1284.1000000000931,
+     "dcl": 666.7000000001863,
+     "heapMB": 75.46074676513672,
+     "scriptSec": 0.000713,
+     "taskSec": 0.003134
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1371.1000000000931,
+     "dcl": 1187.3000000000466,
+     "heapMB": 34.97331619262695,
+     "scriptSec": 0.003706,
+     "taskSec": 0.003817
+    },
+    {
+     "load": 733.8999999999069,
+     "dcl": 555.6999999999534,
+     "heapMB": 30.103118896484375,
+     "scriptSec": 0.000332,
+     "taskSec": 0.018118
+    },
+    {
+     "load": 893.2999999998137,
+     "dcl": 842.8999999999069,
+     "heapMB": 26.45586395263672,
+     "scriptSec": 0.000066,
+     "taskSec": 0.005365
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/member/favorites",
+      "href": "https://www.wunderground.com/member/favorites",
+      "text": "FAVORITES"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.wunderground.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.wunderground.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME ",
+        "page": "https://www.wunderground.com/",
+        "ts": 3948
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME ",
+        "page": "https://www.wunderground.com/",
+        "ts": 3948
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.title",
+        "page": "https://www.wunderground.com/",
+        "ts": 4460
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.wunderground.com/member/favorites",
+        "current": "https://www.wunderground.com/member/favorites",
+        "writer": null,
+        "page": "https://www.wunderground.com/",
+        "ts": 4462
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/weather/us/tx/oak-lawn/32.79,-96.80",
+      "href": "https://www.wunderground.com/weather/us/tx/oak-lawn/32.79,-96.80",
+      "text": "Full Forecast"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.wunderground.com/weather/us/tx/oak-lawn/32.79,-96.80"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.wunderground.com/weather/us/tx/oak-lawn/32.79,-96.80"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.blue",
+        "page": "https://www.wunderground.com/",
+        "ts": 3303
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.wunderground.com/weather/us/tx/oak-lawn/32.79,-96.80",
+        "current": "https://www.wunderground.com/weather/us/tx/oak-lawn/32.79,-96.80",
+        "writer": null,
+        "page": "https://www.wunderground.com/",
+        "ts": 3305
+       }
+      ],
+      "costs": [
+       3.7
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2135,
+   "domain": "globenewswire.com",
+   "ok": true,
+   "home": "https://www.globenewswire.com/",
+   "links": [
+    {
+     "raw": "https://www.globenewswire.com/newsroom",
+     "href": "https://www.globenewswire.com/newsroom",
+     "text": "Newsroom"
+    },
+    {
+     "raw": "https://www.globenewswire.com/services",
+     "href": "https://www.globenewswire.com/services",
+     "text": "Services"
+    },
+    {
+     "raw": "https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw",
+     "href": "https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw",
+     "text": "Contact Us"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2034.8999999999069,
+     "dcl": 1014.3999999999069,
+     "heapMB": 21.39221954345703,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 507.20000000018626,
+     "dcl": 117.10000000009313,
+     "heapMB": 19.933612823486328,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 404.3000000002794,
+     "dcl": 119.10000000009313,
+     "heapMB": 19.94211196899414,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1146.7000000001863,
+     "dcl": 663.6000000000931,
+     "heapMB": 21.654541015625,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 542.8999999999069,
+     "dcl": 165.3000000002794,
+     "heapMB": 22.11844253540039,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    },
+    {
+     "load": 418.8000000002794,
+     "dcl": 162.10000000009313,
+     "heapMB": 22.484359741210938,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.globenewswire.com/newsroom",
+      "href": "https://www.globenewswire.com/newsroom",
+      "text": "Newsroom"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.globenewswire.com/newsroom"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.globenewswire.com/newsroom"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.item-title",
+        "page": "https://www.globenewswire.com/",
+        "ts": 3108
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.globenewswire.com/newsroom",
+        "current": "https://www.globenewswire.com/newsroom",
+        "writer": null,
+        "page": "https://www.globenewswire.com/",
+        "ts": 3110
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.globenewswire.com/services",
+      "href": "https://www.globenewswire.com/services",
+      "text": "Services"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.globenewswire.com/services"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.globenewswire.com/services"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.item-title",
+        "page": "https://www.globenewswire.com/",
+        "ts": 2967
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.globenewswire.com/services",
+        "current": "https://www.globenewswire.com/services",
+        "writer": null,
+        "page": "https://www.globenewswire.com/",
+        "ts": 2970
+       }
+      ],
+      "costs": [
+       3.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw",
+      "href": "https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw",
+      "text": "Contact Us"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.item-title",
+        "page": "https://www.globenewswire.com/",
+        "ts": 3130
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw",
+        "current": "https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw",
+        "writer": null,
+        "page": "https://www.globenewswire.com/",
+        "ts": 3132
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME js.hsforms.net/ui-forms-embed-components-app/frame.html",
+        "page": "https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw",
+        "ts": 1717
+       }
+      ],
+      "costs": [
+       1.9
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2138,
+   "domain": "jino.ru",
+   "ok": true,
+   "home": "https://jino.ru/",
+   "links": [
+    {
+     "raw": "/help/",
+     "href": "https://jino.ru/help/",
+     "text": "Помощь"
+    },
+    {
+     "raw": "https://cp.jino.ru",
+     "href": "https://cp.jino.ru/",
+     "text": "Аккаунт"
+    },
+    {
+     "raw": "/russia-colors-2027/",
+     "href": "https://jino.ru/russia-colors-2027/",
+     "text": "Подробнее →"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 17731.30000000028,
+     "dcl": 1758.3000000002794,
+     "heapMB": 16.127941131591797,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 771.1999999997206,
+     "dcl": 572.6999999997206,
+     "heapMB": 15.316680908203125,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 812.7999999998137,
+     "dcl": 657.3999999999069,
+     "heapMB": 15.65633773803711,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    }
+   ],
+   "mCig": [
+    {
+     "load": 4798.600000000093,
+     "dcl": 1770.2000000001863,
+     "heapMB": 17.935283660888672,
+     "scriptSec": 0,
+     "taskSec": 0.000169
+    },
+    {
+     "load": 952.2000000001863,
+     "dcl": 627.7000000001863,
+     "heapMB": 19.041866302490234,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 1055,
+     "dcl": 978.1000000000931,
+     "heapMB": 16.916889190673828,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/help/",
+      "href": "https://jino.ru/help/",
+      "text": "Помощь"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://jino.ru/help/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://jino.ru/help/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.header-help",
+        "page": "https://jino.ru/",
+        "ts": 3541
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://jino.ru/help/",
+        "current": "https://jino.ru/help/",
+        "writer": null,
+        "page": "https://jino.ru/",
+        "ts": 3544
+       }
+      ],
+      "costs": [
+       8
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://cp.jino.ru",
+      "href": "https://cp.jino.ru/",
+      "text": "Аккаунт"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://jino.ru/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://jino.ru/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.text-m",
+        "page": "https://jino.ru/",
+        "ts": 3542
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://cp.jino.ru/",
+        "current": "https://cp.jino.ru/",
+        "writer": null,
+        "page": "https://jino.ru/",
+        "ts": 3550
+       }
+      ],
+      "costs": [
+       8.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/russia-colors-2027/",
+      "href": "https://jino.ru/russia-colors-2027/",
+      "text": "Подробнее →"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://jino.ru/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://jino.ru/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2139,
+   "domain": "bootstrapcdn.com",
+   "ok": true,
+   "home": "https://www.bootstrapcdn.com/",
+   "links": [
+    {
+     "raw": "/fontawesome/",
+     "href": "https://www.bootstrapcdn.com/fontawesome/",
+     "text": "Font Awesome CDN"
+    },
+    {
+     "raw": "/bootstrapicons/",
+     "href": "https://www.bootstrapcdn.com/bootstrapicons/",
+     "text": "Bootstrap Icons CDN"
+    },
+    {
+     "raw": "/bootswatch/",
+     "href": "https://www.bootstrapcdn.com/bootswatch/",
+     "text": "Bootswatch CDN"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1297.3000000002794,
+     "dcl": 983.4000000003725,
+     "heapMB": 3.6003456115722656,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 778.6000000000931,
+     "dcl": 259.10000000009313,
+     "heapMB": 3.5310630798339844,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 491.89999999990687,
+     "dcl": 253.29999999981374,
+     "heapMB": 3.5611610412597656,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1183.2000000001863,
+     "dcl": 659.7000000001863,
+     "heapMB": 3.957763671875,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 1174.5,
+     "dcl": 315.29999999981374,
+     "heapMB": 4.077732086181641,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 523.3000000002794,
+     "dcl": 197.60000000009313,
+     "heapMB": 3.9848251342773438,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "gated": true,
+     "element": "IFRAME github.com/sponsors/jsdelivr/button",
+     "page": "https://www.bootstrapcdn.com/",
+     "ts": 660
+    },
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0,
+     "decision": "allow",
+     "gated": true,
+     "element": "IFRAME platform.twitter.com/widgets/follow_button.1227a5674072e080ffb1ba14ac0c1079.en.html",
+     "page": "https://www.bootstrapcdn.com/",
+     "ts": 1768
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/fontawesome/",
+      "href": "https://www.bootstrapcdn.com/fontawesome/",
+      "text": "Font Awesome CDN"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.bootstrapcdn.com/fontawesome/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.bootstrapcdn.com/fontawesome/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME github.com/sponsors/jsdelivr/button",
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 193
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME platform.twitter.com/widgets/follow_button.1227a5674072e080ffb1ba14ac0c1079.en.html",
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 753
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.nav-link",
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 3324
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.bootstrapcdn.com/fontawesome/",
+        "current": "https://www.bootstrapcdn.com/fontawesome/",
+        "writer": null,
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 3329
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME github.com/sponsors/jsdelivr/button",
+        "page": "https://www.bootstrapcdn.com/fontawesome/",
+        "ts": 234
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME platform.twitter.com/widgets/follow_button.1227a5674072e080ffb1ba14ac0c1079.en.html",
+        "page": "https://www.bootstrapcdn.com/fontawesome/",
+        "ts": 671
+       }
+      ],
+      "costs": [
+       4.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/bootstrapicons/",
+      "href": "https://www.bootstrapcdn.com/bootstrapicons/",
+      "text": "Bootstrap Icons CDN"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.bootstrapcdn.com/bootstrapicons/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.bootstrapcdn.com/bootstrapicons/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME github.com/sponsors/jsdelivr/button",
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 137
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME platform.twitter.com/widgets/follow_button.1227a5674072e080ffb1ba14ac0c1079.en.html",
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 585
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.nav-link",
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 3359
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.bootstrapcdn.com/bootstrapicons/",
+        "current": "https://www.bootstrapcdn.com/bootstrapicons/",
+        "writer": null,
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 3365
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME github.com/sponsors/jsdelivr/button",
+        "page": "https://www.bootstrapcdn.com/bootstrapicons/",
+        "ts": 226
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME platform.twitter.com/widgets/follow_button.1227a5674072e080ffb1ba14ac0c1079.en.html",
+        "page": "https://www.bootstrapcdn.com/bootstrapicons/",
+        "ts": 1125
+       }
+      ],
+      "costs": [
+       1.5
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/bootswatch/",
+      "href": "https://www.bootstrapcdn.com/bootswatch/",
+      "text": "Bootswatch CDN"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.bootstrapcdn.com/bootswatch/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.bootstrapcdn.com/bootswatch/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME github.com/sponsors/jsdelivr/button",
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 267
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME platform.twitter.com/widgets/follow_button.1227a5674072e080ffb1ba14ac0c1079.en.html",
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 1080
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.nav-link",
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 3104
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.bootstrapcdn.com/bootswatch/",
+        "current": "https://www.bootstrapcdn.com/bootswatch/",
+        "writer": null,
+        "page": "https://www.bootstrapcdn.com/",
+        "ts": 3113
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME github.com/sponsors/jsdelivr/button",
+        "page": "https://www.bootstrapcdn.com/bootswatch/",
+        "ts": 186
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME platform.twitter.com/widgets/follow_button.1227a5674072e080ffb1ba14ac0c1079.en.html",
+        "page": "https://www.bootstrapcdn.com/bootswatch/",
+        "ts": 1103
+       }
+      ],
+      "costs": [
+       2.7
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2140,
+   "domain": "1password.com",
+   "ok": true,
+   "home": "https://1password.com/",
+   "links": [
+    {
+     "raw": "/personal-ai-agent-integrations",
+     "href": "https://1password.com/personal-ai-agent-integrations",
+     "text": "1Password for Agents: Give AI Agents acc"
+    },
+    {
+     "raw": "/developer-security",
+     "href": "https://1password.com/developer-security",
+     "text": "Developers"
+    },
+    {
+     "raw": "/pricing/enterprise",
+     "href": "https://1password.com/pricing/enterprise",
+     "text": "Pricing"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 934.5999999996275,
+     "dcl": 931.0999999996275,
+     "heapMB": 20.14630889892578,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 849.1000000000931,
+     "dcl": 847.5,
+     "heapMB": 17.684906005859375,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 477.89999999990687,
+     "dcl": 472.79999999981374,
+     "heapMB": 17.71253204345703,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    }
+   ],
+   "mCig": [
+    {
+     "load": 961.8999999999069,
+     "dcl": 960,
+     "heapMB": 31.987232208251953,
+     "scriptSec": 0,
+     "taskSec": 0.000026
+    },
+    {
+     "load": 789.2999999998137,
+     "dcl": 788.5999999996275,
+     "heapMB": 34.69486618041992,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 707.3999999999069,
+     "dcl": 704.3999999999069,
+     "heapMB": 34.031494140625,
+     "scriptSec": 0.001881,
+     "taskSec": 0.002611
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/personal-ai-agent-integrations",
+      "href": "https://1password.com/personal-ai-agent-integrations",
+      "text": "1Password for Agents: Give AI Agents acc"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://1password.com/personal-ai-agent-integrations"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://1password.com/personal-ai-agent-integrations"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.box-decoration-clone",
+        "page": "https://1password.com/",
+        "ts": 4048
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://1password.com/personal-ai-agent-integrations",
+        "current": "https://1password.com/personal-ai-agent-integrations",
+        "writer": null,
+        "page": "https://1password.com/",
+        "ts": 4061
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/developer-security",
+      "href": "https://1password.com/developer-security",
+      "text": "Developers"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://1password.com/developer-security"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://1password.com/developer-security"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.py-0.5",
+        "page": "https://1password.com/",
+        "ts": 3622
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://1password.com/developer-security",
+        "current": "https://1password.com/developer-security",
+        "writer": null,
+        "page": "https://1password.com/",
+        "ts": 3650
+       }
+      ],
+      "costs": [
+       11.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/pricing/enterprise",
+      "href": "https://1password.com/pricing/enterprise",
+      "text": "Pricing"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://1password.com/pricing/enterprise"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://1password.com/pricing/enterprise"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.py-0.5",
+        "page": "https://1password.com/",
+        "ts": 3757
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://1password.com/pricing/enterprise",
+        "current": "https://1password.com/pricing/enterprise",
+        "writer": null,
+        "page": "https://1password.com/",
+        "ts": 3804
+       }
+      ],
+      "costs": [
+       8.2
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2142,
+   "domain": "asu.edu",
+   "ok": true,
+   "home": "https://www.asu.edu/",
+   "links": [
+    {
+     "raw": "https://asu.edu",
+     "href": "https://asu.edu/",
+     "text": "ASU Home"
+    },
+    {
+     "raw": "https://www.asu.edu/academics/colleges-schools",
+     "href": "https://www.asu.edu/academics/colleges-schools",
+     "text": "Colleges and Schools"
+    },
+    {
+     "raw": "https://giving.asu.edu",
+     "href": "https://giving.asu.edu/",
+     "text": "Giving"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3282.3000000002794,
+     "dcl": 1963.5,
+     "heapMB": 26.594562530517578,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    },
+    {
+     "load": 2628.6999999997206,
+     "dcl": 1120,
+     "heapMB": 20.063434600830078,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 1541.0999999996275,
+     "dcl": 700.8999999999069,
+     "heapMB": 20.158348083496094,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2854.1999999997206,
+     "dcl": 1354.6000000000931,
+     "heapMB": 25.668121337890625,
+     "scriptSec": 0,
+     "taskSec": 0.006781
+    },
+    {
+     "load": 2053.100000000093,
+     "dcl": 1132.5,
+     "heapMB": 25.417606353759766,
+     "scriptSec": 0,
+     "taskSec": 0.000032
+    },
+    {
+     "load": 1678.3999999999069,
+     "dcl": 1025.3999999999069,
+     "heapMB": 25.395328521728516,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://asu.edu",
+      "href": "https://asu.edu/",
+      "text": "ASU Home"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.asu.edu/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.asu.edu/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.uds-hdr-nav-link",
+        "page": "https://www.asu.edu/",
+        "ts": 4085
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://asu.edu/",
+        "current": "https://asu.edu/",
+        "writer": null,
+        "page": "https://www.asu.edu/",
+        "ts": 4093
+       }
+      ],
+      "costs": [
+       18
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.asu.edu/academics/colleges-schools",
+      "href": "https://www.asu.edu/academics/colleges-schools",
+      "text": "Colleges and Schools"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.asu.edu/academics/colleges-schools"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.asu.edu/academics/colleges-schools"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.uds-hdr-nav-link",
+        "page": "https://www.asu.edu/",
+        "ts": 3742
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.asu.edu/academics/colleges-schools",
+        "current": "https://www.asu.edu/academics/colleges-schools",
+        "writer": null,
+        "page": "https://www.asu.edu/",
+        "ts": 3746
+       }
+      ],
+      "costs": [
+       2.8
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://giving.asu.edu",
+      "href": "https://giving.asu.edu/",
+      "text": "Giving"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.asufoundation.org/home"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.asufoundation.org/home"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.uds-hdr-nav-link",
+        "page": "https://www.asu.edu/",
+        "ts": 4409
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://giving.asu.edu/",
+        "current": "https://giving.asu.edu/",
+        "writer": null,
+        "page": "https://www.asu.edu/",
+        "ts": 4416
+       }
+      ],
+      "costs": [
+       5.7
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2153,
+   "domain": "semrush.com",
+   "ok": true,
+   "home": "https://www.semrush.com/",
+   "links": [
+    {
+     "raw": "/signup/?src=main_banner&custom=ai-seo&redirect_to=%2Fseo%2F&trial=force",
+     "href": "https://www.semrush.com/signup/?src=main_banner&custom=ai-seo&redirect_to=%2Fseo%2F&trial=force",
+     "text": "TRY SEMRUSH FOR FREE\nThe unified SEO and"
+    },
+    {
+     "raw": "/pricing/",
+     "href": "https://www.semrush.com/pricing/",
+     "text": "Pricing"
+    },
+    {
+     "raw": "https://enterprise.semrush.com/",
+     "href": "https://enterprise.semrush.com/",
+     "text": "Enterprise"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3240.7999999998137,
+     "dcl": 1095.0999999996275,
+     "heapMB": 48.156734466552734,
+     "scriptSec": 0,
+     "taskSec": 0.005197
+    },
+    {
+     "load": 2268.600000000093,
+     "dcl": 563.5,
+     "heapMB": 37.5022087097168,
+     "scriptSec": 0,
+     "taskSec": 0.000187
+    },
+    {
+     "load": 2896.399999999907,
+     "dcl": 460.70000000018626,
+     "heapMB": 39.0195198059082,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2885.2000000001863,
+     "dcl": 773.1000000000931,
+     "heapMB": 43.12690353393555,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 2500.5,
+     "dcl": 710.0999999996275,
+     "heapMB": 43.937015533447266,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 2820.7000000001863,
+     "dcl": 655.4000000003725,
+     "heapMB": 47.5020637512207,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/signup/?src=main_banner&custom=ai-seo&redirect_to=%2Fseo%2F&trial=force",
+      "href": "https://www.semrush.com/signup/?src=main_banner&custom=ai-seo&redirect_to=%2Fseo%2F&trial=force",
+      "text": "TRY SEMRUSH FOR FREE\nThe unified SEO and"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.semrush.com/",
+       "https://www.semrush.com/signup/?src=main_banner&custom=ai-seo&redirect_to=%2Fseo%2F&trial=force"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.semrush.com/",
+       "https://www.semrush.com/signup/?src=main_banner&custom=ai-seo&redirect_to=%2Fseo%2F&trial=force"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.srf_top_banner__description",
+        "page": "https://www.semrush.com/",
+        "ts": 6025
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.semrush.com/signup/?src=main_banner&custom=ai-seo&redirect_to=%2Fseo%2F&trial=force",
+        "current": "https://www.semrush.com/signup/?src=main_banner&custom=ai-seo&redirect_to=%2Fseo%2F&trial=force",
+        "writer": null,
+        "page": "https://www.semrush.com/",
+        "ts": 6028
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/pricing/",
+      "href": "https://www.semrush.com/pricing/",
+      "text": "Pricing"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.semrush.com/pricing/seo-ai-search/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.semrush.com/pricing/seo-ai-search/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.srf-header__menu-item",
+        "page": "https://www.semrush.com/",
+        "ts": 5805
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.semrush.com/pricing/",
+        "current": "https://www.semrush.com/pricing/",
+        "writer": null,
+        "page": "https://www.semrush.com/",
+        "ts": 5809
+       }
+      ],
+      "costs": [
+       8.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://enterprise.semrush.com/",
+      "href": "https://enterprise.semrush.com/",
+      "text": "Enterprise"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.semrush.com/",
+       "https://enterprise.semrush.com/?_gl=1*sexxvc*_gcl_au*MjAzNzIyMTA5NS4xNzk3ODQ5Nzc3*_ga*MTU5NTY3OTk4NC4xNzk3ODQ5Nzc3*_ga_HYWKMHR981*czE3OTc4NDk3NzQkbzEkZzEkdDE3OTc4NDk4NDQkajUwJGwwJGgw*_ga_BPNLXP3JQG*czE3OTc4NDk3NzQkbzEkZzEkdDE3OTc4NDk4NDQkajUwJGwwJGgxODAwNzAyMTIx"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.semrush.com/",
+       "https://enterprise.semrush.com/?_gl=1*d5w8kd*_gcl_au*MjA0ODQyNjQuMTc5Nzg0OTc4Mg..*_ga*MjE2NjMwNjA3LjE3OTc4NDk3ODI.*_ga_HYWKMHR981*czE3OTc4NDk3NzkkbzEkZzEkdDE3OTc4NDk4NTUkajQ1JGwwJGgw*_ga_BPNLXP3JQG*czE3OTc4NDk3NzkkbzEkZzEkdDE3OTc4NDk4NTUkajQ1JGwwJGgxODQ5ODg2NTA2"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.srf-header__menu-item",
+        "page": "https://www.semrush.com/",
+        "ts": 6706
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://enterprise.semrush.com/",
+        "current": "https://enterprise.semrush.com/?_gl=1*d5w8kd*_gcl_au*MjA0ODQyNjQuMTc5Nzg0OTc4Mg..*_ga*MjE2NjMwNjA3LjE3OTc4NDk3ODI.*_ga_HYWKMHR981*czE3OTc4NDk3NzkkbzEkZzEkdDE3OTc4NDk4NTUkajQ1JGwwJGgw*_ga_BPNLXP3JQG*czE3OTc4NDk3NzkkbzEkZzEkdDE3OTc4NDk4NTUkajQ1JGwwJGgxODQ5ODg2NTA2",
+        "writer": "https://www.googletagmanager.com/gtm.js?id=GTM-5K82J2",
+        "page": "https://www.semrush.com/",
+        "ts": 6723
+       }
+      ],
+      "costs": [
+       4.4
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2154,
+   "domain": "proofpoint.com",
+   "ok": true,
+   "home": "https://www.proofpoint.com/us",
+   "links": [
+    {
+     "raw": "/us/products/how-to-buy",
+     "href": "https://www.proofpoint.com/us/products/how-to-buy",
+     "text": "HOW TO BUY"
+    },
+    {
+     "raw": "/us/free-demo-request",
+     "href": "https://www.proofpoint.com/us/free-demo-request",
+     "text": "REQUEST A DEMO"
+    },
+    {
+     "raw": "/us/blog/corporate-news/securing-ai-future-starts-protecting-enterprise-data",
+     "href": "https://www.proofpoint.com/us/blog/corporate-news/securing-ai-future-starts-protecting-enterprise-data",
+     "text": "Learn more"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1791.5,
+     "dcl": 1346.1000000000931,
+     "heapMB": 4.638813018798828,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 638.1999999997206,
+     "dcl": 505.29999999981374,
+     "heapMB": 4.559574127197266,
+     "scriptSec": 0,
+     "taskSec": 0.000032
+    },
+    {
+     "load": 699.2999999998137,
+     "dcl": 486.39999999990687,
+     "heapMB": 4.484836578369141,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1242.5,
+     "dcl": 806.1000000000931,
+     "heapMB": 5.377922058105469,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 770.8000000002794,
+     "dcl": 695.6000000000931,
+     "heapMB": 5.313865661621094,
+     "scriptSec": 0,
+     "taskSec": 0.000075
+    },
+    {
+     "load": 724.3999999999069,
+     "dcl": 542.5,
+     "heapMB": 5.267047882080078,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/us/products/how-to-buy",
+      "href": "https://www.proofpoint.com/us/products/how-to-buy",
+      "text": "HOW TO BUY"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.proofpoint.com/us/products/how-to-buy"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.proofpoint.com/us/products/how-to-buy"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.btn",
+        "page": "https://www.proofpoint.com/us",
+        "ts": 3174
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.proofpoint.com/us/products/how-to-buy",
+        "current": "https://www.proofpoint.com/us/products/how-to-buy",
+        "writer": null,
+        "page": "https://www.proofpoint.com/us",
+        "ts": 3183
+       }
+      ],
+      "costs": [
+       3.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/us/free-demo-request",
+      "href": "https://www.proofpoint.com/us/free-demo-request",
+      "text": "REQUEST A DEMO"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.proofpoint.com/us/free-demo-request"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.proofpoint.com/us/free-demo-request"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.btn",
+        "page": "https://www.proofpoint.com/us",
+        "ts": 2945
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.proofpoint.com/us/free-demo-request",
+        "current": "https://www.proofpoint.com/us/free-demo-request",
+        "writer": null,
+        "page": "https://www.proofpoint.com/us",
+        "ts": 2965
+       }
+      ],
+      "costs": [
+       3.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/us/blog/corporate-news/securing-ai-future-starts-protecting-enterprise-data",
+      "href": "https://www.proofpoint.com/us/blog/corporate-news/securing-ai-future-starts-protecting-enterprise-data",
+      "text": "Learn more"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.proofpoint.com/us/blog/corporate-news/securing-ai-future-starts-protecting-enterprise-data"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.proofpoint.com/us/blog/corporate-news/securing-ai-future-starts-protecting-enterprise-data"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.announcement-block__link",
+        "page": "https://www.proofpoint.com/us",
+        "ts": 3060
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.proofpoint.com/us/blog/corporate-news/securing-ai-future-starts-protecting-enterprise-data",
+        "current": "https://www.proofpoint.com/us/blog/corporate-news/securing-ai-future-starts-protecting-enterprise-data",
+        "writer": null,
+        "page": "https://www.proofpoint.com/us",
+        "ts": 3073
+       }
+      ],
+      "costs": [
+       1.4
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2156,
+   "domain": "tenda.com.cn",
+   "ok": true,
+   "home": "https://tenda.com.cn/",
+   "links": [
+    {
+     "raw": "/store/products?categoryId=55",
+     "href": "https://tenda.com.cn/store/products?categoryId=55",
+     "text": "了解更多"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 4305.799999999814,
+     "dcl": 3121.2999999998137,
+     "heapMB": 10.38016128540039,
+     "scriptSec": 0,
+     "taskSec": 0.000048
+    },
+    {
+     "load": 530,
+     "dcl": 499.20000000018626,
+     "heapMB": 10.291980743408203,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 562.3999999999069,
+     "dcl": 556.0999999996275,
+     "heapMB": 10.262435913085938,
+     "scriptSec": 0,
+     "taskSec": 0.000031
+    }
+   ],
+   "mCig": [
+    {
+     "load": 7330.799999999814,
+     "dcl": 3004.899999999907,
+     "heapMB": 11.818885803222656,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 367.3000000002794,
+     "dcl": 342.90000000037253,
+     "heapMB": 11.349494934082031,
+     "scriptSec": 0.000046,
+     "taskSec": 0.002032
+    },
+    {
+     "load": 643,
+     "dcl": 634.3000000002794,
+     "heapMB": 11.06784439086914,
+     "scriptSec": 0.000054,
+     "taskSec": 0.001303
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/store/products?categoryId=55",
+      "href": "https://tenda.com.cn/store/products?categoryId=55",
+      "text": "了解更多"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://tenda.com.cn/store/products?categoryId=55"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://tenda.com.cn/store/products?categoryId=55"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.tenda-home__product-action",
+        "page": "https://tenda.com.cn/",
+        "ts": 2927
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://tenda.com.cn/store/products?categoryId=55",
+        "current": "https://tenda.com.cn/store/products?categoryId=55",
+        "writer": null,
+        "page": "https://tenda.com.cn/",
+        "ts": 2928
+       }
+      ],
+      "costs": [
+       1.5
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2157,
+   "domain": "segment.com",
+   "ok": true,
+   "home": "https://www.twilio.com/en-us/segment",
+   "links": [
+    {
+     "raw": "/en-us",
+     "href": "https://www.twilio.com/en-us",
+     "text": "Twilio"
+    },
+    {
+     "raw": "https://www.twilio.com/en-us/help/sales",
+     "href": "https://www.twilio.com/en-us/help/sales",
+     "text": "Contact sales"
+    },
+    {
+     "raw": "https://www.twilio.com/en-us/legal/privacy",
+     "href": "https://www.twilio.com/en-us/legal/privacy",
+     "text": "Privacy Notice"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 4800.4000000003725,
+     "dcl": 1722.6000000000931,
+     "heapMB": 30.549514770507812,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 2580.7000000001863,
+     "dcl": 364.3000000002794,
+     "heapMB": 32.40426254272461,
+     "scriptSec": 0,
+     "taskSec": 0.000031
+    },
+    {
+     "load": 2396.2999999998137,
+     "dcl": 318.29999999981374,
+     "heapMB": 38.56105422973633,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    }
+   ],
+   "mCig": [
+    {
+     "load": 4320.600000000093,
+     "dcl": 913.2000000001863,
+     "heapMB": 30.258747100830078,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 2149.6999999997206,
+     "dcl": 545.5999999996275,
+     "heapMB": 32.602989196777344,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 2693.2999999998137,
+     "dcl": 517.1000000000931,
+     "heapMB": 33.830711364746094,
+     "scriptSec": 0,
+     "taskSec": 0.000056
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/en-us",
+      "href": "https://www.twilio.com/en-us",
+      "text": "Twilio"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.twilio.com/en-us"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.twilio.com/en-us"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "path",
+        "page": "https://www.twilio.com/en-us/segment",
+        "ts": 6155
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.twilio.com/en-us",
+        "current": "https://www.twilio.com/en-us",
+        "writer": null,
+        "page": "https://www.twilio.com/en-us/segment",
+        "ts": 6166
+       }
+      ],
+      "costs": [
+       5.5
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.twilio.com/en-us/help/sales",
+      "href": "https://www.twilio.com/en-us/help/sales",
+      "text": "Contact sales"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.twilio.com/en-us/help/contact-sales?s_tnt=358957%3A1%3A0&adobe_mc_sdid=SDID%3D3BFBA56C1A8459B3-075CC4DD4542BEB4%7CMCORGID%3D32523BB96217F7B60A495CB6%40AdobeOrg%7CTS%3D1797850027&adobe_mc_ref=https%3A%2F%2Fwww.twilio.com%2Fen-us%2Fsegment"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.twilio.com/en-us/help/contact-sales?s_tnt=358957%3A1%3A0&adobe_mc_sdid=SDID%3D7C89FDB6FC8C237E-486AB981DEC91ABD%7CMCORGID%3D32523BB96217F7B60A495CB6%40AdobeOrg%7CTS%3D1797850037&adobe_mc_ref=https%3A%2F%2Fwww.twilio.com%2Fen-us%2Fsegment"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.button-text",
+        "page": "https://www.twilio.com/en-us/segment",
+        "ts": 4659
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.twilio.com/en-us/help/sales",
+        "current": "https://www.twilio.com/en-us/help/sales",
+        "writer": null,
+        "page": "https://www.twilio.com/en-us/segment",
+        "ts": 4665
+       }
+      ],
+      "costs": [
+       4.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.twilio.com/en-us/legal/privacy",
+      "href": "https://www.twilio.com/en-us/legal/privacy",
+      "text": "Privacy Notice"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.twilio.com/en-us/segment",
+       "https://www.twilio.com/en-us/legal/privacy"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.twilio.com/en-us/segment",
+       "https://www.twilio.com/en-us/legal/privacy"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.truste-banner-links",
+        "page": "https://www.twilio.com/en-us/segment",
+        "ts": 6440
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.twilio.com/en-us/legal/privacy",
+        "current": "https://www.twilio.com/en-us/legal/privacy",
+        "writer": null,
+        "page": "https://www.twilio.com/en-us/segment",
+        "ts": 6445
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2158,
+   "domain": "acronis.com",
+   "ok": true,
+   "home": "https://www.acronis.com/en/",
+   "links": [
+    {
+     "raw": "/en/msp/",
+     "href": "https://www.acronis.com/en/msp/",
+     "text": "For MSPs"
+    },
+    {
+     "raw": "/en/acronis-ai/",
+     "href": "https://www.acronis.com/en/acronis-ai/",
+     "text": "AI-Native"
+    },
+    {
+     "raw": "/en/search/",
+     "href": "https://www.acronis.com/en/search/",
+     "text": "Search in acronis websites"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1297.5,
+     "dcl": 1294.8999999999069,
+     "heapMB": 41.236297607421875,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 601,
+     "dcl": 600.5,
+     "heapMB": 45.23081970214844,
+     "scriptSec": 0.001931,
+     "taskSec": 0.002002
+    },
+    {
+     "load": 586.1000000000931,
+     "dcl": 585,
+     "heapMB": 49.82579040527344,
+     "scriptSec": 0.004266,
+     "taskSec": 0.005761
+    }
+   ],
+   "mCig": [
+    {
+     "load": 768.7999999998137,
+     "dcl": 768,
+     "heapMB": 41.957820892333984,
+     "scriptSec": 0.002565,
+     "taskSec": 0.00973
+    },
+    {
+     "load": 742.5,
+     "dcl": 741.8999999999069,
+     "heapMB": 56.5932731628418,
+     "scriptSec": 0.002109,
+     "taskSec": 0.002425
+    },
+    {
+     "load": 575.8999999999069,
+     "dcl": 575.1000000000931,
+     "heapMB": 50.309818267822266,
+     "scriptSec": 0.000929,
+     "taskSec": 0.005269
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/en/msp/",
+      "href": "https://www.acronis.com/en/msp/",
+      "text": "For MSPs"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.acronis.com/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.acronis.com/en/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "DIV.onetrust-overlay",
+        "page": "https://www.acronis.com/en/",
+        "ts": 3032
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/en/acronis-ai/",
+      "href": "https://www.acronis.com/en/acronis-ai/",
+      "text": "AI-Native"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.acronis.com/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.acronis.com/en/acronis-ai/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN.s-main-header__menu-text",
+        "page": "https://www.acronis.com/en/",
+        "ts": 3135
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.acronis.com/en/acronis-ai/",
+        "current": "https://www.acronis.com/en/acronis-ai/",
+        "writer": null,
+        "page": "https://www.acronis.com/en/",
+        "ts": 3154
+       }
+      ],
+      "costs": [
+       10.1
+      ]
+     },
+     "same": false
+    },
+    {
+     "link": {
+      "raw": "/en/search/",
+      "href": "https://www.acronis.com/en/search/",
+      "text": "Search in acronis websites"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.acronis.com/en/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.acronis.com/en/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "DIV.onetrust-overlay",
+        "page": "https://www.acronis.com/en/",
+        "ts": 3186
+       }
+      ],
+      "costs": [
+       1.4
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2159,
+   "domain": "fyber.com",
+   "ok": true,
+   "home": "https://www.digitalturbine.com/",
+   "links": [
+    {
+     "raw": "https://digitalturbine.com/legal/cookie-policy",
+     "href": "https://digitalturbine.com/legal/cookie-policy",
+     "text": "Cookie Policy"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2095.600000000093,
+     "dcl": 1745.8000000002794,
+     "heapMB": 14.225578308105469,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 829.9000000003725,
+     "dcl": 732.1000000000931,
+     "heapMB": 14.157859802246094,
+     "scriptSec": 0.000041,
+     "taskSec": 0.000495
+    },
+    {
+     "load": 451,
+     "dcl": 393.8000000002794,
+     "heapMB": 13.774555206298828,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1065.3999999999069,
+     "dcl": 884.2999999998137,
+     "heapMB": 17.73897933959961,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 981.3999999999069,
+     "dcl": 721.8999999999069,
+     "heapMB": 17.225772857666016,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 538.7999999998137,
+     "dcl": 484.59999999962747,
+     "heapMB": 17.518917083740234,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://digitalturbine.com/legal/cookie-policy",
+      "href": "https://digitalturbine.com/legal/cookie-policy",
+      "text": "Cookie Policy"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.digitalturbine.com/",
+       "https://digitalturbine.com/legal/cookie-policy"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.digitalturbine.com/",
+       "https://digitalturbine.com/legal/cookie-policy"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.cky-policy",
+        "page": "https://www.digitalturbine.com/",
+        "ts": 3000
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://digitalturbine.com/legal/cookie-policy",
+        "current": "https://digitalturbine.com/legal/cookie-policy",
+        "writer": null,
+        "page": "https://www.digitalturbine.com/",
+        "ts": 3002
+       }
+      ],
+      "costs": [
+       2.6
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2161,
+   "domain": "ed.gov",
+   "ok": true,
+   "home": "https://www.ed.gov/",
+   "links": [
+    {
+     "raw": "/about/contact-us",
+     "href": "https://www.ed.gov/about/contact-us",
+     "text": "Contact Us"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1535.9000000003725,
+     "dcl": 1104.6000000000931,
+     "heapMB": 14.07650375366211,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 690.3000000002794,
+     "dcl": 479.40000000037253,
+     "heapMB": 13.073326110839844,
+     "scriptSec": 0,
+     "taskSec": 0.000033
+    },
+    {
+     "load": 643.7999999998137,
+     "dcl": 446.5,
+     "heapMB": 14.277931213378906,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1786.1999999997206,
+     "dcl": 1098.5,
+     "heapMB": 14.812030792236328,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 642,
+     "dcl": 451.1999999997206,
+     "heapMB": 14.233612060546875,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 588.2999999998137,
+     "dcl": 451.5,
+     "heapMB": 14.188297271728516,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/about/contact-us",
+      "href": "https://www.ed.gov/about/contact-us",
+      "text": "Contact Us"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.ed.gov/about/contact-us"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.ed.gov/about/contact-us"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.link",
+        "page": "https://www.ed.gov/",
+        "ts": 3362
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.ed.gov/about/contact-us",
+        "current": "https://www.ed.gov/about/contact-us",
+        "writer": null,
+        "page": "https://www.ed.gov/",
+        "ts": 3365
+       }
+      ],
+      "costs": [
+       2
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2164,
+   "domain": "ign.com",
+   "ok": true,
+   "home": "https://www.ign.com/",
+   "links": [
+    {
+     "raw": "https://www.ign.com/privacy-policy",
+     "href": "https://www.ign.com/privacy-policy",
+     "text": "Privacy Policy"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3640.399999999907,
+     "dcl": 1374.1000000000931,
+     "heapMB": 97.43182373046875,
+     "scriptSec": 0.000016,
+     "taskSec": 0.0001
+    },
+    {
+     "load": 3997.2999999998137,
+     "dcl": 858,
+     "heapMB": 79.64923477172852,
+     "scriptSec": 0.001443,
+     "taskSec": 0.002878
+    },
+    {
+     "load": 3313.399999999907,
+     "dcl": 552.7999999998137,
+     "heapMB": 91.36543655395508,
+     "scriptSec": 0.000043,
+     "taskSec": 0.000386
+    }
+   ],
+   "mCig": [
+    {
+     "load": 6411.300000000279,
+     "dcl": 1653.1000000000931,
+     "heapMB": 94.15283203125,
+     "scriptSec": 0,
+     "taskSec": 0.00039
+    },
+    {
+     "load": 3924,
+     "dcl": 784.6000000000931,
+     "heapMB": 83.76667404174805,
+     "scriptSec": 0.000043,
+     "taskSec": 0.000092
+    },
+    {
+     "load": 4180.100000000093,
+     "dcl": 818,
+     "heapMB": 72.897705078125,
+     "scriptSec": 0,
+     "taskSec": 0.000253
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 1,
+      "cross_site_action": 0,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 0,
+     "decision": "allow",
+     "gated": true,
+     "element": "IFRAME ",
+     "page": "https://www.ign.com/",
+     "ts": 5483
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.ign.com/privacy-policy",
+      "href": "https://www.ign.com/privacy-policy",
+      "text": "Privacy Policy"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.ign.com/",
+       "https://www.ign.com/privacy-policy?_gl=1*9bzea5*_up*MQ..*_ga*MTk1NDg5MjU4LjE3OTc4NTAyNDA.*_ga_736S6FVMCL*czE3OTc4NTAyMzgkbzEkZzAkdDE3OTc4NTAyMzgkajYwJGwwJGgw*_ga_BBZCZLHBF6*czE3OTc4NTAyMzkkbzEkZzAkdDE3OTc4NTAyMzkkajYwJGwwJGgw"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.ign.com/",
+       "https://www.ign.com/privacy-policy?_gl=1*1ez50x8*_up*MQ..*_ga*MTQzNTI4MzA5Ny4xNzk3ODUwMjUw*_ga_736S6FVMCL*czE3OTc4NTAyNDkkbzEkZzAkdDE3OTc4NTAyNDkkajYwJGwwJGgw*_ga_BBZCZLHBF6*czE3OTc4NTAyNDkkbzEkZzAkdDE3OTc4NTAyNDkkajYwJGwwJGgw"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME ",
+        "page": "https://www.ign.com/",
+        "ts": 4272
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.ot-cookie-policy-link",
+        "page": "https://www.ign.com/",
+        "ts": 6360
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.ign.com/privacy-policy",
+        "current": "https://www.ign.com/privacy-policy?_gl=1*1ez50x8*_up*MQ..*_ga*MTQzNTI4MzA5Ny4xNzk3ODUwMjUw*_ga_736S6FVMCL*czE3OTc4NTAyNDkkbzEkZzAkdDE3OTc4NTAyNDkkajYwJGwwJGgw*_ga_BBZCZLHBF6*czE3OTc4NTAyNDkkbzEkZzAkdDE3OTc4NTAyNDkkajYwJGwwJGgw",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-736S6FVMCL&cx=c&gtm=4e6cg1h1",
+        "page": "https://www.ign.com/",
+        "ts": 6363
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2165,
+   "domain": "census.gov",
+   "ok": true,
+   "home": "https://www.census.gov/",
+   "links": [
+    {
+     "raw": "https://www.census.gov/partners.html",
+     "href": "https://www.census.gov/partners.html",
+     "text": "Partners"
+    },
+    {
+     "raw": "https://www.census.gov/topics/research.html",
+     "href": "https://www.census.gov/topics/research.html",
+     "text": "Researchers"
+    },
+    {
+     "raw": "https://www.census.gov/programs-surveys/sis.html",
+     "href": "https://www.census.gov/programs-surveys/sis.html",
+     "text": "Educators"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2232.7999999998137,
+     "dcl": 1578.0999999996275,
+     "heapMB": 23.637908935546875,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 892.6999999997206,
+     "dcl": 821.1999999997206,
+     "heapMB": 24.36237335205078,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 997.1999999997206,
+     "dcl": 932.7999999998137,
+     "heapMB": 24.54928207397461,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1601.7999999998137,
+     "dcl": 1096,
+     "heapMB": 24.24701690673828,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 952,
+     "dcl": 916,
+     "heapMB": 25.106243133544922,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 738.7000000001863,
+     "dcl": 638.6000000000931,
+     "heapMB": 21.777896881103516,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 1,
+      "no_visible_content": 1,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 1
+     },
+     "score": 0,
+     "decision": "allow",
+     "gated": true,
+     "element": "IFRAME data.census.gov/searchwidget",
+     "page": "https://www.census.gov/",
+     "ts": 1077
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.census.gov/partners.html",
+      "href": "https://www.census.gov/partners.html",
+      "text": "Partners"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.census.gov/partners.html"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.census.gov/partners.html"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME data.census.gov/searchwidget",
+        "page": "https://www.census.gov/",
+        "ts": 825
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://www.census.gov/",
+        "ts": 3607
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.census.gov/partners.html",
+        "current": "https://www.census.gov/partners.html",
+        "writer": null,
+        "page": "https://www.census.gov/",
+        "ts": 3622
+       }
+      ],
+      "costs": [
+       7.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.census.gov/topics/research.html",
+      "href": "https://www.census.gov/topics/research.html",
+      "text": "Researchers"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.census.gov/topics/research.html"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.census.gov/topics/research.html"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME data.census.gov/searchwidget",
+        "page": "https://www.census.gov/",
+        "ts": 734
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://www.census.gov/",
+        "ts": 3467
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.census.gov/topics/research.html",
+        "current": "https://www.census.gov/topics/research.html",
+        "writer": null,
+        "page": "https://www.census.gov/",
+        "ts": 3471
+       }
+      ],
+      "costs": [
+       1.2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.census.gov/programs-surveys/sis.html",
+      "href": "https://www.census.gov/programs-surveys/sis.html",
+      "text": "Educators"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.census.gov/programs-surveys/sis.html"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.census.gov/programs-surveys/sis.html"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "IFRAME data.census.gov/searchwidget",
+        "page": "https://www.census.gov/",
+        "ts": 690
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://www.census.gov/",
+        "ts": 3444
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.census.gov/programs-surveys/sis.html",
+        "current": "https://www.census.gov/programs-surveys/sis.html",
+        "writer": null,
+        "page": "https://www.census.gov/",
+        "ts": 3448
+       }
+      ],
+      "costs": [
+       1.3
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2166,
+   "domain": "wikihow.com",
+   "ok": true,
+   "home": "https://www.wikihow.com/Main-Page",
+   "links": [
+    {
+     "raw": "/Pro",
+     "href": "https://www.wikihow.com/Pro",
+     "text": "PRO"
+    },
+    {
+     "raw": "/Quizzes",
+     "href": "https://www.wikihow.com/Quizzes",
+     "text": "QUIZZES"
+    },
+    {
+     "raw": "/Special:Randomizer",
+     "href": "https://www.wikihow.com/Special:Randomizer",
+     "text": "Surprise Me"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 1120.7999999998137,
+     "dcl": 1031.3999999999069,
+     "heapMB": 19.055397033691406,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 769,
+     "dcl": 683.5,
+     "heapMB": 16.813358306884766,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 596.2999999998137,
+     "dcl": 581.7999999998137,
+     "heapMB": 16.976318359375,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    }
+   ],
+   "mCig": [
+    {
+     "load": 749.5,
+     "dcl": 732.3000000002794,
+     "heapMB": 22.10120391845703,
+     "scriptSec": 0.000109,
+     "taskSec": 0.000155
+    },
+    {
+     "load": 636.2999999998137,
+     "dcl": 589.5,
+     "heapMB": 18.038341522216797,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 616.6000000000931,
+     "dcl": 584.3999999999069,
+     "heapMB": 19.712440490722656,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/Pro",
+      "href": "https://www.wikihow.com/Pro",
+      "text": "PRO"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.wikihow.com/Pro"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.wikihow.com/Pro"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "DIV.label",
+        "page": "https://www.wikihow.com/Main-Page",
+        "ts": 4109
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.wikihow.com/Pro",
+        "current": "https://www.wikihow.com/Pro",
+        "writer": null,
+        "page": "https://www.wikihow.com/Main-Page",
+        "ts": 4110
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/Quizzes",
+      "href": "https://www.wikihow.com/Quizzes",
+      "text": "QUIZZES"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.wikihow.com/Main-Page"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.wikihow.com/Main-Page"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/Special:Randomizer",
+      "href": "https://www.wikihow.com/Special:Randomizer",
+      "text": "Surprise Me"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.wikihow.com/Main-Page"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.wikihow.com/Main-Page"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2167,
+   "domain": "lenta.com",
+   "ok": true,
+   "home": "https://lenta.com/",
+   "links": [
+    {
+     "raw": "https://lenta.com/action/?source=header",
+     "href": "https://lenta.com/action/?source=header",
+     "text": "Акции"
+    },
+    {
+     "raw": "https://lenta.com/basket/",
+     "href": "https://lenta.com/basket/",
+     "text": "Корзина"
+    },
+    {
+     "raw": "https://career.lenta.com/",
+     "href": "https://career.lenta.com/",
+     "text": "Работа в Ленте"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3095.600000000093,
+     "dcl": 3088.5,
+     "heapMB": 31.695499420166016,
+     "scriptSec": 0.002284,
+     "taskSec": 0.003491
+    },
+    {
+     "load": 1479.3000000002794,
+     "dcl": 1442.8000000002794,
+     "heapMB": 41.3077392578125,
+     "scriptSec": 0.000327,
+     "taskSec": 0.00235
+    },
+    {
+     "load": 1368.6000000000931,
+     "dcl": 1328.5,
+     "heapMB": 40.805824279785156,
+     "scriptSec": 0.000496,
+     "taskSec": 0.000533
+    }
+   ],
+   "mCig": [
+    {
+     "load": 12183.5,
+     "dcl": 3783.5,
+     "heapMB": 50.44499969482422,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    },
+    {
+     "load": 3170.9000000003725,
+     "dcl": 893.1000000000931,
+     "heapMB": 46.66911315917969,
+     "scriptSec": 0.004294,
+     "taskSec": 0.009786
+    },
+    {
+     "load": 5158.899999999907,
+     "dcl": 1481.5,
+     "heapMB": 48.34530258178711,
+     "scriptSec": 0.000368,
+     "taskSec": 0.000978
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://lenta.com/action/?source=header",
+      "href": "https://lenta.com/action/?source=header",
+      "text": "Акции"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://lenta.com/action/?source=header"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://lenta.com/action/?source=header"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "path",
+        "page": "https://lenta.com/",
+        "ts": 7971
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://lenta.com/action/?source=header",
+        "current": "https://lenta.com/action/?source=header",
+        "writer": "https://sitecdn.api.lenta.com/main-5CQDWS7F.js",
+        "page": "https://lenta.com/",
+        "ts": 7976
+       }
+      ],
+      "costs": [
+       3.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://lenta.com/basket/",
+      "href": "https://lenta.com/basket/",
+      "text": "Корзина"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://lenta.com/basket/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://lenta.com/basket/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "svg",
+        "page": "https://lenta.com/",
+        "ts": 6538
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://lenta.com/basket/",
+        "current": "https://lenta.com/basket/",
+        "writer": "https://sitecdn.api.lenta.com/main-5CQDWS7F.js",
+        "page": "https://lenta.com/",
+        "ts": 6540
+       }
+      ],
+      "costs": [
+       2.2
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://career.lenta.com/",
+      "href": "https://career.lenta.com/",
+      "text": "Работа в Ленте"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://lenta.com/",
+       "https://career.lenta.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://lenta.com/",
+       "https://career.lenta.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.lenta-work",
+        "page": "https://lenta.com/",
+        "ts": 7364
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://career.lenta.com/",
+        "current": "https://career.lenta.com/",
+        "writer": "https://sitecdn.api.lenta.com/main-5CQDWS7F.js",
+        "page": "https://lenta.com/",
+        "ts": 7368
+       }
+      ],
+      "costs": [
+       5.3
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2169,
+   "domain": "constellix.com",
+   "ok": true,
+   "home": "https://constellix.digicert.com/",
+   "links": [
+    {
+     "raw": "https://www.digicert.com/dns",
+     "href": "https://www.digicert.com/dns",
+     "text": "LEARN MORE ABOUT DIGICERT DNS"
+    },
+    {
+     "raw": "https://www.digicert.com/contact-us",
+     "href": "https://www.digicert.com/contact-us",
+     "text": "CONTACT US"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2541.7999999998137,
+     "dcl": 1531.5999999996275,
+     "heapMB": 25.440410614013672,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 1404.6000000000931,
+     "dcl": 1017,
+     "heapMB": 28.679935455322266,
+     "scriptSec": 0,
+     "taskSec": 0.000042
+    },
+    {
+     "load": 865.8999999999069,
+     "dcl": 504.6999999997206,
+     "heapMB": 21.582324981689453,
+     "scriptSec": 0,
+     "taskSec": 0.000026
+    }
+   ],
+   "mCig": [
+    {
+     "load": 3211.7000000001863,
+     "dcl": 1894.5,
+     "heapMB": 27.404022216796875,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 1015.6000000000931,
+     "dcl": 581,
+     "heapMB": 24.246768951416016,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    },
+    {
+     "load": 664.5999999996275,
+     "dcl": 479.79999999981374,
+     "heapMB": 23.14124298095703,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.digicert.com/dns",
+      "href": "https://www.digicert.com/dns",
+      "text": "LEARN MORE ABOUT DIGICERT DNS"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://constellix.digicert.com/",
+       "https://www.digicert.com/dns"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://constellix.digicert.com/",
+       "https://www.digicert.com/dns"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.button",
+        "page": "https://constellix.digicert.com/",
+        "ts": 3330
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.digicert.com/dns",
+        "current": "https://www.digicert.com/dns",
+        "writer": "https://transcend-cdn.com/cm/11d09020-8c40-4962-b7b6-e4f2271d297e/airgap.js",
+        "page": "https://constellix.digicert.com/",
+        "ts": 3333
+       }
+      ],
+      "costs": [
+       2.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.digicert.com/contact-us",
+      "href": "https://www.digicert.com/contact-us",
+      "text": "CONTACT US"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://constellix.digicert.com/",
+       "https://www.digicert.com/contact-us"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://constellix.digicert.com/",
+       "https://www.digicert.com/contact-us"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.button",
+        "page": "https://constellix.digicert.com/",
+        "ts": 3537
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.digicert.com/contact-us",
+        "current": "https://www.digicert.com/contact-us",
+        "writer": "https://transcend-cdn.com/cm/11d09020-8c40-4962-b7b6-e4f2271d297e/airgap.js",
+        "page": "https://constellix.digicert.com/",
+        "ts": 3548
+       }
+      ],
+      "costs": [
+       3.6
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2170,
+   "domain": "adthrive.com",
+   "ok": true,
+   "home": "https://raptive.com/",
+   "links": [
+    {
+     "raw": "https://dashboard.raptive.com/apply/site-info",
+     "href": "https://dashboard.raptive.com/apply/site-info",
+     "text": "Apply now"
+    },
+    {
+     "raw": "https://dashboard.raptive.com/apply",
+     "href": "https://dashboard.raptive.com/apply",
+     "text": "Apply to join now"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2724.100000000093,
+     "dcl": 1606.1000000000931,
+     "heapMB": 17.736305236816406,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    },
+    {
+     "load": 1172.1000000000931,
+     "dcl": 725.1000000000931,
+     "heapMB": 18.729290008544922,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 1268.2000000001863,
+     "dcl": 744.4000000003725,
+     "heapMB": 18.151161193847656,
+     "scriptSec": 0,
+     "taskSec": 0.000042
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2263.399999999907,
+     "dcl": 940,
+     "heapMB": 20.555076599121094,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 1031,
+     "dcl": 568.2999999998137,
+     "heapMB": 19.444843292236328,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 792.8999999999069,
+     "dcl": 490.5,
+     "heapMB": 19.29778289794922,
+     "scriptSec": 0,
+     "taskSec": 0.000022
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://dashboard.raptive.com/apply/site-info",
+      "href": "https://dashboard.raptive.com/apply/site-info",
+      "text": "Apply now"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://raptive.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://raptive.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://dashboard.raptive.com/apply",
+      "href": "https://dashboard.raptive.com/apply",
+      "text": "Apply to join now"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://dashboard.raptive.com/apply/site-info?_gl=1*735a64*_ga*Nzk3NjcyMjMzLjE3OTc4NTA1NTM.*_ga_RQ2JQB61WM*czE3OTc4NTA1NTIkbzEkZzEkdDE3OTc4NTA1ODQkajU1JGwwJGgw"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://dashboard.raptive.com/apply/site-info?_gl=1*1mbmfr*_ga*MjMwMzU2NDU1LjE3OTc4NTA1NTg.*_ga_RQ2JQB61WM*czE3OTc4NTA1NTckbzEkZzEkdDE3OTc4NTA1OTIkajUxJGwwJGgw"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A.homepage-26-button",
+        "page": "https://raptive.com/",
+        "ts": 4430
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://dashboard.raptive.com/apply",
+        "current": "https://dashboard.raptive.com/apply?_gl=1*1mbmfr*_ga*MjMwMzU2NDU1LjE3OTc4NTA1NTg.*_ga_RQ2JQB61WM*czE3OTc4NTA1NTckbzEkZzEkdDE3OTc4NTA1OTIkajUxJGwwJGgw",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-RQ2JQB61WM&cx=c&gtm=4e6ch0h2",
+        "page": "https://raptive.com/",
+        "ts": 4441
+       }
+      ],
+      "costs": [
+       1.8
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2174,
+   "domain": "hhs.gov",
+   "ok": true,
+   "home": "https://www.hhs.gov/",
+   "links": [
+    {
+     "raw": "/freedom250/index.html",
+     "href": "https://www.hhs.gov/freedom250/index.html",
+     "text": "Join HHS in Celebrating Freedom 250"
+    },
+    {
+     "raw": "/maha/index.html",
+     "href": "https://www.hhs.gov/maha/index.html",
+     "text": "MAHA"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2257.899999999907,
+     "dcl": 1704.5999999996275,
+     "heapMB": 16.328983306884766,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 871.8999999999069,
+     "dcl": 545,
+     "heapMB": 15.198883056640625,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    },
+    {
+     "load": 982.5,
+     "dcl": 815.2000000001863,
+     "heapMB": 15.691211700439453,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1689.1000000000931,
+     "dcl": 1110.3000000002794,
+     "heapMB": 21.26633071899414,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 1094.2999999998137,
+     "dcl": 749.6999999997206,
+     "heapMB": 20.84227752685547,
+     "scriptSec": 0,
+     "taskSec": 0.00003
+    },
+    {
+     "load": 853.5,
+     "dcl": 662.2999999998137,
+     "heapMB": 20.85820770263672,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/freedom250/index.html",
+      "href": "https://www.hhs.gov/freedom250/index.html",
+      "text": "Join HHS in Celebrating Freedom 250"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.hhs.gov/freedom250/index.html"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.hhs.gov/freedom250/index.html"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://www.hhs.gov/",
+        "ts": 3322
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.hhs.gov/freedom250/index.html",
+        "current": "https://www.hhs.gov/freedom250/index.html",
+        "writer": null,
+        "page": "https://www.hhs.gov/",
+        "ts": 3330
+       }
+      ],
+      "costs": [
+       4.4
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/maha/index.html",
+      "href": "https://www.hhs.gov/maha/index.html",
+      "text": "MAHA"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.hhs.gov/maha/index.html"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.hhs.gov/maha/index.html"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "SPAN",
+        "page": "https://www.hhs.gov/",
+        "ts": 3395
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.hhs.gov/maha/index.html",
+        "current": "https://www.hhs.gov/maha/index.html",
+        "writer": null,
+        "page": "https://www.hhs.gov/",
+        "ts": 3409
+       }
+      ],
+      "costs": [
+       4
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 2175,
+   "domain": "msu.edu",
+   "ok": true,
+   "home": "https://msu.edu/",
+   "links": [
+    {
+     "raw": "/future-students",
+     "href": "https://msu.edu/future-students",
+     "text": "Future Students"
+    },
+    {
+     "raw": "/students",
+     "href": "https://msu.edu/students",
+     "text": "Current Students"
+    },
+    {
+     "raw": "/alumni",
+     "href": "https://msu.edu/alumni",
+     "text": "Alumni"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2744.1999999997206,
+     "dcl": 959.7999999998137,
+     "heapMB": 23.43248748779297,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 1001.7000000001863,
+     "dcl": 524.9000000003725,
+     "heapMB": 29.637115478515625,
+     "scriptSec": 0,
+     "taskSec": 0.000514
+    },
+    {
+     "load": 515.3000000002794,
+     "dcl": 299.8000000002794,
+     "heapMB": 22.82040786743164,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "mCig": [
+    {
+     "load": 1305.1000000000931,
+     "dcl": 1205.1000000000931,
+     "heapMB": 24.068553924560547,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 544.9000000003725,
+     "dcl": 404.8000000002794,
+     "heapMB": 23.698516845703125,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 712.6999999997206,
+     "dcl": 665.7999999998137,
+     "heapMB": 23.50275421142578,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/future-students",
+      "href": "https://msu.edu/future-students",
+      "text": "Future Students"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://msu.edu/future-students"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://msu.edu/future-students"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://msu.edu/",
+        "ts": 3101
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://msu.edu/future-students",
+        "current": "https://msu.edu/future-students",
+        "writer": null,
+        "page": "https://msu.edu/",
+        "ts": 3107
+       }
+      ],
+      "costs": [
+       2.3
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/students",
+      "href": "https://msu.edu/students",
+      "text": "Current Students"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://msu.edu/students"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://msu.edu/students"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://msu.edu/",
+        "ts": 3363
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://msu.edu/students",
+        "current": "https://msu.edu/students",
+        "writer": null,
+        "page": "https://msu.edu/",
+        "ts": 3369
+       }
+      ],
+      "costs": [
+       4.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/alumni",
+      "href": "https://msu.edu/alumni",
+      "text": "Alumni"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://msu.edu/alumni"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://msu.edu/alumni"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "gated": true,
+        "element": "A",
+        "page": "https://msu.edu/",
+        "ts": 3050
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://msu.edu/alumni",
+        "current": "https://msu.edu/alumni",
+        "writer": null,
+        "page": "https://msu.edu/",
+        "ts": 3062
+       }
+      ],
+      "costs": [
+       3.9
+      ]
+     },
+     "same": true
+    }
+   ]
+  }
+ ]
+}

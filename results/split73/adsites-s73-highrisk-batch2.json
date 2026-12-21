@@ -1,0 +1,750 @@
+{
+ "tranco_list": "382KL",
+ "version": "v3",
+ "chrome": "158.0.8127.88",
+ "date": "2026-12-21T10:28:58.719Z",
+ "selection": "# split73 high-risk batch 2 (hand-checked titles 21 Dec 2026; modelsintro.com left out: model photo gallery)",
+ "k": 3,
+ "group": null,
+ "sites": [
+  {
+   "rank": 633614,
+   "domain": "broodingmovies.com",
+   "popNetworks": [
+    "profitablecpmratenetwork.com"
+   ],
+   "ok": true,
+   "home": "https://broodingmovies.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/movies",
+      "href": "https://broodingmovies.com/movies",
+      "area": 74901.75,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://broodingmovies.com/movies",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://broodingmovies.com/movies",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.8
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/tv-shows",
+      "href": "https://broodingmovies.com/tv-shows",
+      "area": 74901.75,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://broodingmovies.com/tv-shows",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://broodingmovies.com/tv-shows",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/episodes",
+      "href": "https://broodingmovies.com/episodes",
+      "area": 74901.75,
+      "covered": true,
+      "text": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://broodingmovies.com/episodes",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://broodingmovies.com/episodes",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 639790,
+   "domain": "iwatchtheoffice.cc",
+   "popNetworks": [
+    "adskeeper.co.uk"
+   ],
+   "ok": true,
+   "home": "https://iwatchtheoffice.cc/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://iwatchtheoffice.cc/episodes/",
+      "href": "https://iwatchtheoffice.cc/episodes/",
+      "area": 7650,
+      "covered": false,
+      "text": "EPISODES"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://iwatchtheoffice.cc/episodes/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://iwatchtheoffice.cc/episodes/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://iwatchtheoffice.cc/seasons/",
+      "href": "https://iwatchtheoffice.cc/seasons/",
+      "area": 7650,
+      "covered": false,
+      "text": "SEASONS"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://iwatchtheoffice.cc/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://iwatchtheoffice.cc/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       3
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "/series/the-office-extended/",
+      "href": "https://iwatchtheoffice.cc/series/the-office-extended/",
+      "area": 7650,
+      "covered": false,
+      "text": "EXTENDED"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://iwatchtheoffice.cc/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://iwatchtheoffice.cc/",
+        "main": true,
+        "kind": "same-site-other"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 661357,
+   "domain": "fmovies.today",
+   "popNetworks": [
+    "popads.net"
+   ],
+   "ok": true,
+   "home": "https://fmovies.today/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "/details?type=movie&id=1003596",
+      "href": "https://fmovies.today/details?type=movie&id=1003596",
+      "area": 11877.1875,
+      "covered": false,
+      "text": "Watch Now"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fmovies.today/details?type=movie&id=1003596",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fmovies.today/details?type=movie&id=1003596",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 702491,
+   "domain": "jojolandsmanga.com",
+   "popNetworks": [
+    "adskeeper.com",
+    "pemsrv.com",
+    "exdynsrv.com",
+    "exosrv.com",
+    "exoclick.com",
+    "opoxv.com"
+   ],
+   "ok": true,
+   "home": "https://w9.jojolandsmanga.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://w9.jojolandsmanga.com/manga/jojolands-chapter-43/",
+      "href": "https://w9.jojolandsmanga.com/manga/jojolands-chapter-43/",
+      "area": 15623.359375,
+      "covered": false,
+      "text": "JOJOLANDS, CHAPTER 43"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://ajudeoplaneta.com/en/less-single-use-plastic-daily-life-where-to-start",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://w9.jojolandsmanga.com/manga/jojolands-chapter-43/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://educacaoemfinancas.com/en/fine-mesh-audit-ir-problems-avoid",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://w9.jojolandsmanga.com/manga/jojolands-chapter-43/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 712093,
+   "domain": "gogasports.com",
+   "popNetworks": [
+    "aglobally.com"
+   ],
+   "ok": true,
+   "home": "https://gogasports.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "live.html",
+      "href": "https://gogasports.com/live.html",
+      "area": 11076.265625,
+      "covered": false,
+      "text": "Games currently live\nonline. Click HERE\n"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://gogasports.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://toonlust.loyalnuggets.com/watch/inaka-ni-wa-kore-kurai-shika-goraku-ga-nai-1?click_id=clk_Q8oiIAweGrtTb6nw&site=1727237&age=false&campaign_id=85154837",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://gogasports.com/live.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://werefilledwit.org/MUExWHcOIkJlLmklAAwafxZgDSEGFl0wNmUZAAogZA90PjFkZ1A6AwxxFyoSVXwAfgRcfABuUVp8QigYQzVCfUUBJ0M9EhRzATQeRyQUakdCNUM9FlwyFGpHQjFeKgMUcwEuHkEjXiBRR3wAdkQFbwJgWQZnQiwEDHMXKAVffAF%2BElwjDGhRRShVZUYGcwZqRAZnQyAODHADYEdueQFoUVgvUmVHFzQMdUUXJ0JlRhczVD5KWTVFKAQUcnB9RXdkAx4QXiZQKwdeM0UrWVIuXH1Fd2dVKwNdfFksA0EyFGs2FHN3fUV3Jl4%2FFkIxXioDQm9SNxoUc3c0HkckHzADXC0XMgRFfAF%2BEl8zDGhRXSJEOUpcLksxG10gFGoxBG8BfUUBaUYxGVUuRitSA3FfLFIDcQBoWQFkAhpSA3FGMRkHdRRrNRRzASBBBWgUakdQMUE0EkYkUzMeRWQDHkICdh9rQRRzAXAcWTVcNFIDAhRqR10oWj1SA3FWPRRaLhh9RQEiWSoYXCQUajEAdAl2Rx95AGpAH3kJfUUBMlA%2BFkMoFGoxBHIGdkQHZ0I9FEEtUCxKZihfPBhGMhcrElIxXTkDRyRDZUYBbwF%2BBFQiVy4bDGQDajleNR8ZUgMHcyoWXyUUakUUcnMuUgIFFGpFA3UfaFkBbwF9RQNkAxtSA3EUakVyKUM3Glg0XH1FA2QCGgEUcnV9RQNwBGBZAW8JaUUGbwlgUgNzFysSUixePBJdfBcsDVV8AX4CXS5SZVFYJwxoUVI1DGlRUjVSZUEXHnIaOXR8AG9OBnkFYE8FcARtRhc0RSpGDHEBYkcBewFrUUQ1Q2pKA2dELAUCfAF%2BAkUzBWVHFzRFKkIMcRctA0N3DGhRRDVDb0oBZ0c5G1glDGk%3D",
+        "initiator": "https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1727237"
+       }
+      ],
+      "costs": [
+       1.2
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "soccer.html",
+      "href": "https://gogasports.com/soccer.html",
+      "area": 8512,
+      "covered": false,
+      "text": "Football"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://gogasports.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://store.steampowered.com/app/2139460/Once_Human/?gsid=1f1fd2922bd66b268dcc6987deafbef6&gsc=1",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://gogasports.com/soccer.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://werefilledwit.org/YVl5TVpeOgpwAAw%2BSSwPFQ4hKiICPz90CCMfCXkMDT47GhJZfxgvLlxpXz8%2FBWRIaykMZEh7fApkCj01Ey0KaGhRPwsoP0RrSSEzFzxcf2oSLQsoOwwqXH9qEikWPy5Ea0k7MxE7FjV8F2RIY2lVd0p1dFZ%2FCjkpXGtfPSgPZElrPww7RH18FTAdcGtWa05%2FaVZ%2FCzUjXGhLdWo%2BYUl9fAg3GnBqRyxEYGhHPwpwa0crHCtnCS0NPSlEajhoaCd8Sws9Dj4YPioOKw0%2BdAI2FGhoJ38dPi4NZBE5LhEqXH4bRGs%2FaGgnPhYqOxIpFj8uEncaIjdEaz8%2BNQI6HD90CS0UIXwLKg1wakc8Fz9nUX8VLi8AZBQiIAg1FSx%2FUx9MY2pEa0llLQg3HSItEnxLfTQVfEt9a1F3SWhpI3xLfS0IN095f1IbXH9qGW9NZH9TaRg9Kg08Dig4CjANaGgnbEp6dFJvXH9qSTIROTcNfEsOf1NpFSQxBHxLfT0EOhIic0RrSS4yEzYUKH9TH0h4Yk9pV3VrU25XdWJEa0k%2BOwc4CyR%2FUx9Mfm1Pak9rKQQ6CSE7FWQuJDQFNg4%2BfBI8Gj02AC0PKChcaEljakcqHC48FzVEaGhTFxY5dCB8SwsYEzgXKX9Ta1x%2BGBd8Sgl%2FU2tLeXRRd0ljakRrS2hoInxLfX9TazolKA40EDg3RGtLaGkjL1x%2BHkRrS3xvWXdJY2JQa05jYll8S398EjwaIDUFPBVwfBUjHXBqRywVIjlcfxArZ1F%2FGjlnUH8aOTlcbl8SYzE4PnBrVmBOdW5ZYU9%2FbFdgXzguE2hEfWpbaUl3alJ%2FDDkoU2RLay8VK0pwakcsDT9uXGlfOC4TbER9fBQtC3tnUX8MOShWZElrLAA1EClnUA%3D%3D",
+        "initiator": "https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1727237"
+       }
+      ],
+      "costs": [
+       2.4
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "football.html",
+      "href": "https://gogasports.com/football.html",
+      "area": 8512,
+      "covered": false,
+      "text": "Am.Football"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://gogasports.com/",
+        "main": true,
+        "kind": "same-site-other"
+       },
+       {
+        "url": "https://toonlust.loyalnuggets.com/watch/inaka-ni-wa-kore-kurai-shika-goraku-ga-nai-1?click_id=clk_E9WpeI0EXoD4lY2S&site=1727237&age=false&campaign_id=85154837",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://gogasports.com/football.html",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 0,
+         "new_window": 1,
+         "deferred": 0
+        },
+        "target": "https://werefilledwit.org/N2VsTkwIBh9zKFwNPy0hRyMJGR50MAcUeW1VCC8eBFAdHBp6Qw0sOApVSjwpU1hdaD9aWF14alxYHz4jRREfa34HAx4rKRJXXCIlQQBJfHxEER4rLVoWSXx8RBUDPDgSV1w4JUcHAzZqQVhdYH8DS192YgBDHzo%2FCldKPj5ZWFxoKVoHUX5qQwwIc30AV1t8fwBDHjY1ClRednxoXVx%2Bal4LD3N8ERBRY34RAx9zfREXCShxXxEYPj8SVi1rfnFAXggrWAINPTxYFxg9YlQKAWt%2BcUMIPThbWAQ6OEcWSX0NElcqa35xAgMpLUQVAzw4REsPISESVyooI1gRDi8gW0sEOiFbQwY9OApVSisiRVhcaCBUEA1zIVgfBSIgVkBeCHkZVUl8fB8SBSAoWBIfa34HCxhrfgdUXGB8ElYua34HEgUgegNAXwxpBVUUeHgeQF5%2BLUcVACs7UgcHJzgSVyp7fwBLX3hpBVVEJSRDCABrfnRAXn4gXg4Ja34HAgktJ1hMSXx8VA0eISFSQF4IfQJdQn5iD1ReeWIPXUl8fEQECi8%2BXkBeCHkEUkJ9ehEWCS08WwQYcxteCwghO0RDHysvRwkNOjpSF1F%2FfBlVSj0pVAMaInESV14AI0NLLWt%2BcSceLyJTQF58aQQnGmt%2Fc0BefH4DS1xgfBlVSXx%2BElcva34HQF58D18XAyMlQghJfH4SVi44aQQhSXx%2BBlBUYHwZXV18exldVGt%2BBUMfKy9aCggrIApDGDQoClVKOyBYBlFoJVFYXGgvQ1hdaC9DBlF5amghWwgIClRbd3sPUVR2dANXXH9qQhEef3EHVVZ%2BfA1VX2g5Qxdec34REBg8fwpVSjs4RVFRfmpCER57cQdDGTo%2BAVhcaDlDF1tzfBETDSIlU1hd",
+        "initiator": "https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1727237"
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 714718,
+   "domain": "jojolionmanga.com",
+   "popNetworks": [
+    "pemsrv.com",
+    "exdynsrv.com",
+    "exosrv.com",
+    "exoclick.com",
+    "opoxv.com"
+   ],
+   "ok": true,
+   "home": "https://jojolionmanga.com/",
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://jojolionmanga.com/manga/jojos-bizarre-adventure-part-9-the-jojolands/",
+      "href": "https://jojolionmanga.com/manga/jojos-bizarre-adventure-part-9-the-jojolands/",
+      "area": 32493.90625,
+      "covered": false,
+      "text": "🔥 JOJO’S BIZARRE ADVENTURE PART 9: THE "
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.gptgirlfriend.online/landing/v1-2/gptg?rtkcid=000000000000000000000000&clickid=000000000000000000000000&cmpid=6973616f3c914c6043c08192&utm_source=exoclick&utm_campaign=7970242&utm_content=126067812",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://w9.jojolandsmanga.com/",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 2,
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://w9.jojolandsmanga.com/",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://w9.jojolandsmanga.com/",
+        "main": false,
+        "kind": "unwanted"
+       }
+      ],
+      "toast": [],
+      "unwanted": 2,
+      "reached": false,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 1
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5858188&type=8&p=https%3A%2F%2Fjojolionmanga.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=804694882&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "link": {
+      "raw": "https://jojolionmanga.com/privacy-policy/",
+      "href": "https://jojolionmanga.com/privacy-policy/",
+      "area": 11320.15625,
+      "covered": false,
+      "text": "PRIVACY POLICY"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.gptgirlfriend.online/landing/v1-2/gptg?rtkcid=000000000000000000000000&clickid=000000000000000000000000&cmpid=6973616f3c914c6043c08192&utm_source=exoclick&utm_campaign=7970242&utm_content=126067812",
+        "main": true,
+        "kind": "unwanted"
+       },
+       {
+        "url": "https://jojolionmanga.com/privacy-policy/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 1,
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://jojolionmanga.com/privacy-policy/",
+        "main": true,
+        "kind": "intended"
+       },
+       {
+        "url": "https://jojolionmanga.com/privacy-policy/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "unwanted": 0,
+      "reached": true,
+      "cig": [
+       {
+        "module": "E",
+        "src": "open",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "third_party": 1,
+         "cross_site_target": 1,
+         "broad_scope": 1,
+         "suppresses_default": 1,
+         "new_window": 1,
+         "deferred": 1
+        },
+        "target": "https://s.pemsrv.com/v1/link.php?cat=&idzone=5858188&type=8&p=https%3A%2F%2Fjojolionmanga.com%2F&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=217194346&cookieconsent=true",
+        "initiator": "https://a.pemsrv.com/popunder1000.js"
+       }
+      ],
+      "costs": [
+       1.2
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "unusable": []
+}
