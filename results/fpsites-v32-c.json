@@ -1,0 +1,7455 @@
+{
+ "tranco_list": "382KL",
+ "version": "v3.2",
+ "chrome": "159.0.8154.58",
+ "date": "2026-12-11T04:08:12.088Z",
+ "list": "fpsites-c.csv",
+ "k": 3,
+ "sites": [
+  {
+   "rank": 2130,
+   "domain": "truste.com",
+   "home": "https://trustarc.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.g2.com/products/trustarc/reviews/",
+      "href": "https://www.g2.com/products/trustarc/reviews/",
+      "text": "Read more testimonials",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://trustarc.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.g2.com/products/trustarc/reviews/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://trustarc.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.g2.com/products/trustarc/reviews/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2132,
+   "domain": "elegantthemes.com",
+   "home": "https://www.elegantthemes.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/elegantthemes/",
+      "href": "https://www.facebook.com/elegantthemes/",
+      "text": "Facebook 156k Followers",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.elegantthemes.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/elegantthemes/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.elegantthemes.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/elegantthemes/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://x.com/elegantthemes/",
+      "href": "https://x.com/elegantthemes/",
+      "text": "X 64k Followers",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.elegantthemes.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/elegantthemes",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.elegantthemes.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/elegantthemes",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/elegantthemes/",
+      "href": "https://www.linkedin.com/company/elegantthemes/",
+      "text": "LinkedIn 16k Followers",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.elegantthemes.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/elegantthemes/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.elegantthemes.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/elegantthemes/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2134,
+   "domain": "wunderground.com",
+   "home": "https://www.wunderground.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://app.appsflyer.com/id486154808?pid=Web&c=AppPage",
+      "href": "https://app.appsflyer.com/id486154808?pid=Web&c=AppPage",
+      "text": "",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.wunderground.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.wunderground.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.levelaccess.com/a/the-weather-channel/?utm_source=theweatherchannelhomepage&utm_medium=iconlarge&utm_term=eachannelpage&utm_content=header&utm_campaign=theweatherchannel",
+      "href": "https://www.levelaccess.com/a/the-weather-channel/?utm_source=theweatherchannelhomepage&utm_medium=iconlarge&utm_term=eachannelpage&utm_content=header&utm_campaign=theweatherchannel",
+      "text": "Accessibility",
+      "target": "_self"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.levelaccess.com/a/the-weather-company/?utm_source=theweatherchannelhomepage&utm_medium=iconlarge&utm_term=eachannelpage&utm_content=header&utm_campaign=theweatherchannel",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.levelaccess.com/a/the-weather-company/?utm_source=theweatherchannelhomepage&utm_medium=iconlarge&utm_term=eachannelpage&utm_content=header&utm_campaign=theweatherchannel",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://discord.gg/SNp7Z29Ahx",
+      "href": "https://discord.gg/SNp7Z29Ahx",
+      "text": "",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.wunderground.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.wunderground.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2135,
+   "domain": "globenewswire.com",
+   "home": "https://www.globenewswire.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/1006947",
+      "href": "https://www.linkedin.com/company/1006947",
+      "text": "GlobeNewswire Linkedin, opens a new tab",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.globenewswire.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.globenewswire.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://globenewswire.gcs-web.com/sites/g/files/knoqqb99866/files/2026-10/gnw_video_edit_r0_3.mp4",
+      "href": "https://globenewswire.gcs-web.com/sites/g/files/knoqqb99866/files/2026-10/gnw_video_edit_r0_3.mp4",
+      "text": "Play video: Make an impact with press release distribution",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.globenewswire.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.globenewswire.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://twitter.com/Notified",
+      "href": "https://twitter.com/Notified",
+      "text": "Notified Twitter, opens a new tab",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.globenewswire.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.globenewswire.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2136,
+   "domain": "bitbucket.org",
+   "home": "https://bitbucket.org/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://play.goconsensus.com/a677ed675",
+      "href": "https://play.goconsensus.com/a677ed675",
+      "text": "Watch demo",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://bitbucket.org/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://play.goconsensus.com/a677ed675",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://bitbucket.org/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://play.goconsensus.com/a677ed675",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.atlassian.com/",
+      "href": "https://www.atlassian.com/",
+      "text": "Atlassian logo",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.atlassian.com/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.atlassian.com/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.facebook.com/Atlassian",
+      "href": "https://www.facebook.com/Atlassian",
+      "text": "Atlassian on Facebook",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.facebook.com/Atlassian",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.facebook.com/Atlassian",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2138,
+   "domain": "jino.ru",
+   "home": "https://jino.ru/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://hosting101.ru/rating-popular.html",
+      "href": "https://hosting101.ru/rating-popular.html",
+      "text": "источник",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://jino.ru/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://hosting101.ru/rating-popular.html",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://jino.ru/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://hosting101.ru/rating-popular.html",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.1
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://clck.ru/3KZSR2",
+      "href": "https://clck.ru/3KZSR2",
+      "text": "absolute inset-0 z-10",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://my.onlinepatent.ru/client/registration/jino?context=Claim&type=TradeMark&utm_source=partner_jino&utm_medium=cpl&utm_campaign=land&clckid=1aeeef50",
+        "main": true,
+        "kind": "other"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://jino.ru/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed"
+      ],
+      "reached": false,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "target": "A.absolute"
+       }
+      ],
+      "costs": [
+       53.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.gosuslugi.ru/itorgs",
+      "href": "https://www.gosuslugi.ru/itorgs",
+      "text": "Проверить на Госуслугах",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://jino.ru/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.gosuslugi.ru/itorgs",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://jino.ru/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.gosuslugi.ru/itorgs",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2139,
+   "domain": "bootstrapcdn.com",
+   "home": "https://www.bootstrapcdn.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://github.com/jsdelivr/bootstrapcdn",
+      "href": "https://github.com/jsdelivr/bootstrapcdn",
+      "text": "GitHub Project",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bootstrapcdn.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://github.com/jsdelivr/bootstrapcdn",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bootstrapcdn.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://github.com/jsdelivr/bootstrapcdn",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://globalping.io/",
+      "href": "https://globalping.io/",
+      "text": "Globalping network testing platform",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://globalping.io/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://globalping.io/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.jsdelivr.com",
+      "href": "https://www.jsdelivr.com/",
+      "text": "CDN",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bootstrapcdn.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.jsdelivr.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.bootstrapcdn.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.jsdelivr.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2140,
+   "domain": "1password.com",
+   "home": "https://1password.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.studentbeans.com/en-us/us/beansid-connect/hosted/1password",
+      "href": "https://www.studentbeans.com/en-us/us/beansid-connect/hosted/1password",
+      "text": "Students",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://1password.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.studentbeans.com/en-us/us/beansid-connect/hosted/1password/multi-ccg",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://1password.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.studentbeans.com/en-us/us/beansid-connect/hosted/1password/multi-ccg",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       5.6
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://1password.dev/",
+      "href": "https://1password.dev/",
+      "text": "Developer documentation",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://1password.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://1password.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       3.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://hackerone.com/1password",
+      "href": "https://hackerone.com/1password",
+      "text": "Bug bounty",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://1password.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://hackerone.com/users/sign_in",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://1password.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://hackerone.com/users/sign_in",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2142,
+   "domain": "asu.edu",
+   "home": "https://www.asu.edu/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.facebook.com/arizonastateuniversity",
+      "href": "https://www.facebook.com/arizonastateuniversity",
+      "text": "nav-link",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.facebook.com/arizonastateuniversity",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.facebook.com/arizonastateuniversity",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.instagram.com/arizonastateuniversity",
+      "href": "https://www.instagram.com/arizonastateuniversity",
+      "text": "nav-link",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.instagram.com/arizonastateuniversity",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.instagram.com/arizonastateuniversity",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       7.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.youtube.com/asu",
+      "href": "https://www.youtube.com/asu",
+      "text": "nav-link",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.youtube.com/asu",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.youtube.com/asu",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2144,
+   "domain": "badoo.com",
+   "home": "https://badoo.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/badoo/",
+      "href": "https://www.facebook.com/badoo/",
+      "text": "Facebook (opens in new window)",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://badoo.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/badoo/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://badoo.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/badoo/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://team.bumble.com",
+      "href": "https://team.bumble.com/",
+      "text": "Kerjaya",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://team.bumble.com/en_US",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://team.bumble.com/en_US",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/badoo/",
+      "href": "https://www.linkedin.com/company/badoo/",
+      "text": "LinkedIn (opens in new window)",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://badoo.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/badoo/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://badoo.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/badoo/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2147,
+   "domain": "jhu.edu",
+   "home": "https://www.jhu.edu/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.hopkinsmedicine.org/som/offices/research-scholarship",
+      "href": "https://www.hopkinsmedicine.org/som/offices/research-scholarship",
+      "text": "Office of Medical Student Research and Scholarship",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.jhu.edu/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.hopkinsmedicine.org/som/offices/research-scholarship",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.jhu.edu/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.hopkinsmedicine.org/som/offices/research-scholarship",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "http://www.twitter.com/JohnsHopkins",
+      "href": "http://www.twitter.com/JohnsHopkins",
+      "text": "X",
+      "target": "_self"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.jhu.edu/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.jhu.edu/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/p/Dc31wXlMJTM/?hl=en",
+      "href": "https://www.instagram.com/p/Dc31wXlMJTM/?hl=en",
+      "text": "gtm-link-click",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.jhu.edu/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.jhu.edu/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2149,
+   "domain": "privacymanager.io",
+   "home": "https://liveramp.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "share",
+      "tag": "btn",
+      "aria": "Play Video: LiveRamp_RampUp25_Pinterest_StageFinal_NoJess_V3",
+      "cls": "w-big-play-button.w-css-reset-button-important.w-vulcan-v2-button",
+      "text": "Play Video: LiveRamp_RampUp25_Pinterest_StageFinal_NoJess_V3"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://liveramp.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://liveramp.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://rampedup.us",
+      "href": "https://rampedup.us/",
+      "text": "RampUp",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://liveramp.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.rampedup.us/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://liveramp.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.rampedup.us/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.greatplacetowork.com/certified-company/7004900",
+      "href": "https://www.greatplacetowork.com/certified-company/7004900",
+      "text": "LiveRamp receives Fortune Great Place to Work Certification",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://liveramp.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://liveramp.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2153,
+   "domain": "semrush.com",
+   "home": "https://www.semrush.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://business.adobe.com/",
+      "href": "https://business.adobe.com/",
+      "text": "Adobe",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.semrush.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://business.adobe.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.semrush.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://business.adobe.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/semrush",
+      "href": "https://www.linkedin.com/company/semrush",
+      "text": "Semrush linkedin",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.linkedin.com/company/semrush?original_referer=https%3A%2F%2Fwww.semrush.com%2F",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.linkedin.com/company/semrush",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.1
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://instagram.com/semrush/",
+      "href": "https://instagram.com/semrush/",
+      "text": "Semrush instagram",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.instagram.com/semrush/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.instagram.com/semrush/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2154,
+   "domain": "proofpoint.com",
+   "home": "https://www.proofpoint.com/us",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.proofpoint-total-protection.com/",
+      "href": "https://www.proofpoint-total-protection.com/",
+      "text": "Hornetsecurity",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.proofpoint.com/us",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.proofpoint-total-protection.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.proofpoint.com/us",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.proofpoint-total-protection.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://player.vimeo.com/1234210693",
+      "href": "https://player.vimeo.com/1234210693",
+      "text": "WATCH THE VIDEO",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.proofpoint.com/us",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.proofpoint.com/us",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/proofpoint",
+      "href": "https://www.facebook.com/proofpoint",
+      "text": "Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.proofpoint.com/us",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/proofpoint",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.proofpoint.com/us",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/proofpoint",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2157,
+   "domain": "segment.com",
+   "home": "https://www.twilio.com/en-us/segment",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://chatgpt.com/?q=Give%20me%20an%20easy-to-understand%20breakdown%20of%20this%20page%20https://www.twilio.com/en-us/segment.%20Explain%20its%20main%20purpose,%20key%20offerings,%20and%20most%20important%20takeaways.%20Use%20https://www.twilio.com/en-us/segment%20as%20the%20primary%20source.",
+      "href": "https://chatgpt.com/?q=Give%20me%20an%20easy-to-understand%20breakdown%20of%20this%20page%20https://www.twilio.com/en-us/segment.%20Explain%20its%20main%20purpose,%20key%20offerings,%20and%20most%20important%20takeaways.%20Use%20https://www.twilio.com/en-us/segment%20as%20the%20primary%20source.",
+      "text": "Get a summary from ChatGPT",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.twilio.com/en-us/segment",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://chatgpt.com/uc/6b1b6d6b-2594-83ea-b583-3847495b4ddd",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.twilio.com/en-us/segment",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://chatgpt.com/uc/6b1b6d75-b8bc-83ea-bfeb-0038cfead636",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://github.com/segmentio",
+      "href": "https://github.com/segmentio",
+      "text": "GitHub",
+      "target": "_self"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/segmentio",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/segmentio",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.google.com/search?udm=50&aep=11&q=Give%20me%20an%20easy-to-understand%20breakdown%20of%20this%20page%20https://www.twilio.com/en-us/segment.%20Explain%20its%20main%20purpose,%20key%20offerings,%20and%20most%20important%20takeaways.%20Use%20https://www.twilio.com/en-us/segment%20as%20the%20primary%20source.",
+      "href": "https://www.google.com/search?udm=50&aep=11&q=Give%20me%20an%20easy-to-understand%20breakdown%20of%20this%20page%20https://www.twilio.com/en-us/segment.%20Explain%20its%20main%20purpose,%20key%20offerings,%20and%20most%20important%20takeaways.%20Use%20https://www.twilio.com/en-us/segment%20as%20the%20primary%20source.",
+      "text": "Get a summary from Gemini",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.twilio.com/en-us/segment",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fudm%3D50%26aep%3D11%26q%3DGive%2520me%2520an%2520easy-to-understand%2520breakdown%2520of%2520this%2520page%2520https://www.twilio.com/en-us/segment.%2520Explain%2520its%2520main%2520purpose,%2520key%2520offerings,%2520and%2520most%2520important%2520takeaways.%2520Use%2520https://www.twilio.com/en-us/segment%2520as%2520the%2520primary%2520source.%26sei%3Dk20ba_b5CsrlseMPnN2f0AY&q=EhAgAQ0IAMLeUOE4xIfIi0XCGJPb7dgGIjBXV6gBwm-vx-ZXlnLqRb7muzxaoWFyx6Oju8Zo7OQpOBA2kVZzOOpAYCaFmveq6GcyAVJaAUNguq2u5Izv1dm8AQ",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.twilio.com/en-us/segment",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fudm%3D50%26aep%3D11%26q%3DGive%2520me%2520an%2520easy-to-understand%2520breakdown%2520of%2520this%2520page%2520https://www.twilio.com/en-us/segment.%2520Explain%2520its%2520main%2520purpose,%2520key%2520offerings,%2520and%2520most%2520important%2520takeaways.%2520Use%2520https://www.twilio.com/en-us/segment%2520as%2520the%2520primary%2520source.%26sei%3DnW0ba7jwKKvaseMP48WR4Qw&q=EhAgAQ0IAMLeUOE4xIfIi0XCGJ3b7dgGIjAtJUTXSOwhjCicpgN6Gs8NldVufFico6TIaPO7nMoH7OlfWMYEUw4WfJ1rb8dEboYyAVJaAUNgi-uuqcPK2413",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2158,
+   "domain": "acronis.com",
+   "home": "https://www.acronis.com/en/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://acronis.org/",
+      "href": "https://acronis.org/",
+      "text": "Acronis Cyber Foundation",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.acronis.com/en/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.acronis.com/en/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://twitter.com/Acronis",
+      "href": "https://twitter.com/Acronis",
+      "text": "twitter",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.acronis.com/en/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/Acronis",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.acronis.com/en/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/Acronis",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.youtube.com/user/Acronis",
+      "href": "https://www.youtube.com/user/Acronis",
+      "text": "yt",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.acronis.com/en/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.youtube.com/user/Acronis",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.acronis.com/en/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.youtube.com/user/Acronis",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2161,
+   "domain": "ed.gov",
+   "home": "https://www.ed.gov/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.collegesavings.org/",
+      "href": "https://www.collegesavings.org/",
+      "text": "529 Plans",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ed.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ed.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       4.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://studentaid.gov/",
+      "href": "https://studentaid.gov/",
+      "text": "Visit StudentAid.gov",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ed.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ed.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/ED.gov",
+      "href": "https://www.facebook.com/ED.gov",
+      "text": "",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ed.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ed.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2165,
+   "domain": "census.gov",
+   "home": "https://www.census.gov/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "share",
+      "tag": "btn",
+      "aria": "",
+      "cls": "uscb-footer-social-icon.o-facebook-1",
+      "text": "uscb-footer-social-icon o-facebook-1"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.census.gov/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/uscensusbureau",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.census.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed"
+      ],
+      "reached": false,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "target": "I.uscb-footer-social-icon"
+       }
+      ],
+      "costs": [
+       33.9
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/uscensusbureau",
+      "href": "https://www.facebook.com/uscensusbureau",
+      "text": "Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.census.gov/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/uscensusbureau",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.census.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed"
+      ],
+      "reached": false,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "target": "A.uscb-share-icon"
+       }
+      ],
+      "costs": [
+       35.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.oig.doc.gov",
+      "href": "https://www.oig.doc.gov/",
+      "text": "Inspector General",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.oig.doc.gov/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.oig.doc.gov/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2166,
+   "domain": "wikihow.com",
+   "home": "https://www.wikihow.com/Main-Page",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.pinterest.com/wikihow/_created/",
+      "href": "https://www.pinterest.com/wikihow/_created/",
+      "text": "Pinterest",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.wikihow.com/Main-Page",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.wikihow.com/Main-Page",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.wikihow.cz",
+      "href": "https://www.wikihow.cz/",
+      "text": "Čeština",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.wikihow.cz/Hlavn%C3%AD-strana",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.wikihow.cz/Hlavn%C3%AD-strana",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/wikihow/",
+      "href": "https://www.instagram.com/wikihow/",
+      "text": "Instagram",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.wikihow.com/Main-Page",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.wikihow.com/Main-Page",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2168,
+   "domain": "beeline.ru",
+   "home": "https://moskva.beeline.ru/customers/products/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://myapelsincard.ru/debit-cards/mir/?platformId=offline_partners_xplatformform_beeline_dk_mainbanner_baseoffer&utm_source=sm&utm_medium=partners&utm_campaign=offline_partners_xplatformform_beeline_dk_mainbanner_baseoffer",
+      "href": "https://myapelsincard.ru/debit-cards/mir/?platformId=offline_partners_xplatformform_beeline_dk_mainbanner_baseoffer&utm_source=sm&utm_medium=partners&utm_campaign=offline_partners_xplatformform_beeline_dk_mainbanner_baseoffer",
+      "text": "7% кешбэка в «Пятёрочке» и «Перекрёстке»",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moskva.beeline.ru/customers/products/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://myapelsincard.ru/debit-cards/mir/?platformId=offline_partners_xplatformform_beeline_dk_mainbanner_baseoffer&utm_source=sm&utm_medium=partners&utm_campaign=offline_partners_xplatformform_beeline_dk_mainbanner_baseoffer",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moskva.beeline.ru/customers/products/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://myapelsincard.ru/debit-cards/mir/?platformId=offline_partners_xplatformform_beeline_dk_mainbanner_baseoffer&utm_source=sm&utm_medium=partners&utm_campaign=offline_partners_xplatformform_beeline_dk_mainbanner_baseoffer",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://cloudbeeline.ru/",
+      "href": "https://cloudbeeline.ru/",
+      "text": "облако",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://moskva.beeline.ru/customers/products/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://moskva.beeline.ru/customers/products/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://apps.apple.com/ru/app/moj-bilajn/id569251594",
+      "href": "https://apps.apple.com/ru/app/moj-bilajn/id569251594",
+      "text": "Apple Store",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moskva.beeline.ru/customers/products/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://apps.apple.com/ru/app/%D0%B1%D0%B8%D0%BB%D0%B0%D0%B9%D0%BD/id569251594",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moskva.beeline.ru/customers/products/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://apps.apple.com/ru/app/%D0%B1%D0%B8%D0%BB%D0%B0%D0%B9%D0%BD/id569251594",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2169,
+   "domain": "constellix.com",
+   "home": "https://constellix.digicert.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://support.constellix.com/",
+      "href": "https://support.constellix.com/",
+      "text": "Web Support",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://support.constellix.com/hc/en-us",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://support.constellix.com/hc/en-us",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [
+       {
+        "module": "H",
+        "src": "write",
+        "score": 0.647,
+        "decision": "warn",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "target": "https://support.constellix.com/?adobe_mc=MCMID%3D78181948224408600387491045239983263330%7CMCORGID%3D9A343704532966210A490D44%2540AdobeOrg%7CTS%3D1796960087",
+        "initiator": "https://transcend-cdn.com/cm/11d09020-8c40-4962-b7b6-e4f2271d297e/airgap.js"
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "score": 0.647,
+        "decision": "warn",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "target": "https://support.constellix.com/?adobe_mc=MCMID%3D78181948224408600387491045239983263330%7CMCORGID%3D9A343704532966210A490D44%2540AdobeOrg%7CTS%3D1796960087",
+        "initiator": "https://transcend-cdn.com/cm/11d09020-8c40-4962-b7b6-e4f2271d297e/airgap.js"
+       },
+       {
+        "module": "H",
+        "src": "navigate",
+        "score": 0.647,
+        "decision": "warn",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "target": "https://support.constellix.com/?adobe_mc=MCMID%3D78181948224408600387491045239983263330%7CMCORGID%3D9A343704532966210A490D44%2540AdobeOrg%7CTS%3D1796960087",
+        "initiator": "https://transcend-cdn.com/cm/11d09020-8c40-4962-b7b6-e4f2271d297e/airgap.js"
+       }
+      ],
+      "costs": [
+       2.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.dnsstatus.com/",
+      "href": "https://www.dnsstatus.com/",
+      "text": "DNS Status",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://constellix.digicert.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://constellix.digicert.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2170,
+   "domain": "adthrive.com",
+   "home": "https://raptive.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.remarkable-voices.com/",
+      "href": "https://www.remarkable-voices.com/",
+      "text": "Remarkable Voices",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://raptive.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.remarkable-voices.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://raptive.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.remarkable-voices.com/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/WeAreRaptive/",
+      "href": "https://www.facebook.com/WeAreRaptive/",
+      "text": "Raptive on Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://raptive.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/WeAreRaptive/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://raptive.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/WeAreRaptive/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/weareraptive/",
+      "href": "https://www.instagram.com/weareraptive/",
+      "text": "Raptive on Instagram",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://raptive.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.instagram.com/weareraptive/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://raptive.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.instagram.com/weareraptive/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2174,
+   "domain": "hhs.gov",
+   "home": "https://www.hhs.gov/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.fda.gov/about-fda/fda-commissioner",
+      "href": "https://www.fda.gov/about-fda/fda-commissioner",
+      "text": "Sara Brenner MD, MPH",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.fda.gov/about-fda/fda-commissioner",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.fda.gov/about-fda/fda-commissioner",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.cms.gov/about-cms/who-we-are/leadership",
+      "href": "https://www.cms.gov/about-cms/who-we-are/leadership",
+      "text": "Mehmet Oz, MD, MBA",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.cms.gov/about-cms/who-we-are/leadership",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.cms.gov/about-cms/who-we-are/leadership",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.nih.gov/about-nih/nih-director",
+      "href": "https://www.nih.gov/about-nih/nih-director",
+      "text": "Jay Bhattacharya, MD, PhD",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.nih.gov/about-nih/nih-director",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.nih.gov/about-nih/nih-director",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2175,
+   "domain": "msu.edu",
+   "home": "https://msu.edu/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
+      "href": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
+      "text": "Read more",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://msu.edu/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://msu.edu/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://msuspartans.com/",
+      "href": "https://msuspartans.com/",
+      "text": "Athletics",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://msuspartans.com/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://msuspartans.com/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.1
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://phys.org/news/2026-12-major-teen-social-media-panic.html",
+      "href": "https://phys.org/news/2026-12-major-teen-social-media-panic.html",
+      "text": "Read more",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://msu.edu/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://phys.org/news/2026-12-major-teen-social-media-panic.html",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://msu.edu/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://phys.org/news/2026-12-major-teen-social-media-panic.html",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2177,
+   "domain": "nip.io",
+   "home": "https://nip.io/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://github.com/cunnie/sslip.io/actions/workflows/nameservers.yml",
+      "href": "https://github.com/cunnie/sslip.io/actions/workflows/nameservers.yml",
+      "text": "",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/cunnie/sslip.io/actions/workflows/nameservers.yml",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://github.com/cunnie/sslip.io/actions/workflows/nameservers.yml",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://en.wikipedia.org/wiki/Domain_Name_System",
+      "href": "https://en.wikipedia.org/wiki/Domain_Name_System",
+      "text": "Domain Name System",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://docs.cloud.google.com/kubernetes-engine/enterprise/knative-serving/docs/default-domain",
+      "href": "https://docs.cloud.google.com/kubernetes-engine/enterprise/knative-serving/docs/default-domain",
+      "text": "Google Cloud Platform",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://docs.cloud.google.com/kubernetes-engine/enterprise/knative-serving/docs/default-domain",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://docs.cloud.google.com/kubernetes-engine/enterprise/knative-serving/docs/default-domain",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2178,
+   "domain": "ufl.edu",
+   "home": "https://www.ufl.edu/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://ufhealth.org/news/2026/two-diabetes-drug-classes-linked-to-lower-parkinsons-risk",
+      "href": "https://ufhealth.org/news/2026/two-diabetes-drug-classes-linked-to-lower-parkinsons-risk",
+      "text": "Two diabetes drug classes linked to lower Parkinson’s risk",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ufl.edu/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://ufhealth.org/news/2026/two-diabetes-drug-classes-linked-to-lower-parkinsons-risk",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ufl.edu/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://ufhealth.org/news/2026/two-diabetes-drug-classes-linked-to-lower-parkinsons-risk",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.newsweek.com/florida-county-may-face-195m-revenue-hit-weighs-park-and-library-fees-12784785",
+      "href": "https://www.newsweek.com/florida-county-may-face-195m-revenue-hit-weighs-park-and-library-fees-12784785",
+      "text": "Florida county may face $195 million revenue hit, weighs par",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.newsweek.com/florida-county-may-face-195m-revenue-hit-weighs-park-and-library-fees-12784785",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.newsweek.com/florida-county-may-face-195m-revenue-hit-weighs-park-and-library-fees-12784785",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.washingtonpost.com/opinions/2026/11/27/college-civics-education-programs-are-bolstering-democratic-values/",
+      "href": "https://www.washingtonpost.com/opinions/2026/11/27/college-civics-education-programs-are-bolstering-democratic-values/",
+      "text": "This campus movement is battling the decay of American civic",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ufl.edu/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ufl.edu/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.washingtonpost.com/opinions/2026/11/27/college-civics-education-programs-are-bolstering-democratic-values/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2179,
+   "domain": "typepad.com",
+   "home": "https://www.networksolutions.com/typepad?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/NetworkSolutions?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+      "href": "https://www.facebook.com/NetworkSolutions?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+      "text": "footerCenter__right__item__link",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.networksolutions.com/typepad?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/NetworkSolutions?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.networksolutions.com/typepad?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/NetworkSolutions?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.newfold.com/abuse?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+      "href": "https://www.newfold.com/abuse?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+      "text": "Report Abuse",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.newfold.com/abuse?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.newfold.com/abuse?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/networksolutionsbrand/?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+      "href": "https://www.instagram.com/networksolutionsbrand/?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+      "text": "footerCenter__right__item__link",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.networksolutions.com/typepad?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.instagram.com/networksolutionsbrand/?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.networksolutions.com/typepad?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.instagram.com/networksolutionsbrand/?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2182,
+   "domain": "quantummetric.com",
+   "home": "https://www.quantummetric.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/quantum-metric",
+      "href": "https://www.linkedin.com/company/quantum-metric",
+      "text": "block text-neutral-70 hover:text-pink-400",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.quantummetric.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/quantum-metric",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.quantummetric.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.linkedin.com/company/quantum-metric",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.g2.com/products/quantum-metric/reviews",
+      "href": "https://www.g2.com/products/quantum-metric/reviews",
+      "text": "4.6/5 G2 · 276 verified reviews as of September 2026",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.g2.com/products/quantum-metric/reviews",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.g2.com/products/quantum-metric/reviews",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://twitter.com/quantummetric",
+      "href": "https://twitter.com/quantummetric",
+      "text": "block text-neutral-70 hover:text-pink-400",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.quantummetric.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/quantummetric",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.quantummetric.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/quantummetric",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2183,
+   "domain": "techtarget.com",
+   "home": "https://www.techtarget.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.brighttalk.com/webcast/21389/680742",
+      "href": "https://www.brighttalk.com/webcast/21389/680742",
+      "text": "Before the Storm Hits: Better Decisions, Faster Recovery",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.techtarget.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.techtarget.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.brighttalk.com/webcast/21389/680742",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - link was changed"
+      ],
+      "reached": true,
+      "cig": [
+       {
+        "module": "H",
+        "src": "write",
+        "score": 0.647,
+        "decision": "warn",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "target": "https://www.brighttalk.com/webcast/21389/680742?_sp=cac19e41-d336-4515-82b2-94e52c1614fc.1796960681074",
+        "initiator": "https://static.iris.informa.com/widgets/v3.0/iris-t.js"
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "score": 0.647,
+        "decision": "warn",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "target": "https://www.brighttalk.com/webcast/21389/680742?_sp=cac19e41-d336-4515-82b2-94e52c1614fc.1796960681074",
+        "initiator": "https://static.iris.informa.com/widgets/v3.0/iris-t.js"
+       },
+       {
+        "module": "H",
+        "src": "write",
+        "score": 0.647,
+        "decision": "warn",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "target": "https://www.brighttalk.com/webcast/21389/680742?_sp=cac19e41-d336-4515-82b2-94e52c1614fc.1796960681124",
+        "initiator": "https://static.iris.informa.com/widgets/v3.0/iris-t.js"
+       }
+      ],
+      "costs": [
+       2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.informatechtarget.com/",
+      "href": "https://www.informatechtarget.com/",
+      "text": "Informa TechTarget |",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.informatechtarget.com/?_sp=0cee3415-8960-428d-a957-2236746d13c8.1796960691086&_gl=1*1ryc4nu*_ga*MTI3MzcwMjkzNy4xNzk2OTYwNjg4*_ga_19CPV91QQK*czE3OTY5NjA2ODckbzEkZzAkdDE3OTY5NjA2ODckajYwJGwwJGgxNzE2ODU4MDg5*_fplc*UXJYWUxoMCUyRnklMkJVaDNhckdxb0hXcjZ2JTJCSERxWER1Y2VwOGt5b011ZzFHajloMEFYd0tsZCUyRllRc3clMkJic0gydlZ2QVJUQlYzU1FUdWVHSmc1MWVRSGtIeXFaenFUQnREMU5ReG1zSFdic3FJT2UzZTBYdmhsaGtIQVZvSENLUSUzRCUzRA..",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.informatechtarget.com/?_sp=ca10af12-f4ec-49c9-9383-073382b2344f.1796960702105",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden frame disabled"
+      ],
+      "reached": true,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "target": "SPAN.itt-brand-name"
+       },
+       {
+        "module": "H",
+        "src": "write",
+        "score": 0.647,
+        "decision": "warn",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "target": "https://www.informatechtarget.com/?_sp=ca10af12-f4ec-49c9-9383-073382b2344f.1796960702105",
+        "initiator": "https://static.iris.informa.com/widgets/v3.0/iris-t.js"
+       },
+       {
+        "module": "H",
+        "src": "navigate",
+        "score": 0.647,
+        "decision": "warn",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "target": "https://www.informatechtarget.com/?_sp=ca10af12-f4ec-49c9-9383-073382b2344f.1796960702105",
+        "initiator": "https://static.iris.informa.com/widgets/v3.0/iris-t.js"
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "target": "IFRAME players.brightcove.net/1367663370/Hy0Za2OJz_default/index.html"
+       }
+      ],
+      "costs": [
+       90
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "href": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "text": "Microsoft president asks Congress to pass AI safety regulati",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.techtarget.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html?_sp=7b167e3c-8bfa-4cb1-8cc8-3504ab96425e.1796960712070",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.techtarget.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2187,
+   "domain": "squareup.com",
+   "home": "https://squareup.com/us/en",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://square.fello.com/?utm_source=square&utm_medium=footer",
+      "href": "https://square.fello.com/?utm_source=square&utm_medium=footer",
+      "text": "Rent Hardware",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fello.com/catalog?utm_source=square&utm_medium=footer&site_id=SQ",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://fello.com/catalog?utm_source=square&utm_medium=footer&site_id=SQ",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://block.xyz/careers/jobs",
+      "href": "https://block.xyz/careers/jobs",
+      "text": "Careers",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://block.xyz/careers/jobs",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://block.xyz/careers/jobs",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.9
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://twitter.com/Square",
+      "href": "https://twitter.com/Square",
+      "text": "Square Twitter",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://x.com/Square",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://x.com/Square",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       4.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2189,
+   "domain": "justice.gov",
+   "home": "https://www.justice.gov/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.fcc.gov/consumers/guides/711-telecommunications-relay-service",
+      "href": "https://www.fcc.gov/consumers/guides/711-telecommunications-relay-service",
+      "text": "TTY: 711",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.justice.gov/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.fcc.gov/consumers/guides/711-telecommunications-relay-service",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.justice.gov/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.fcc.gov/consumers/guides/711-telecommunications-relay-service",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.fbi.gov/wanted/topten/ruja-ignatova",
+      "href": "https://www.fbi.gov/wanted/topten/ruja-ignatova",
+      "text": "More Details/Submit a Tip",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.justice.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.justice.gov/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://x.com/TheJusticeDept",
+      "href": "https://x.com/TheJusticeDept",
+      "text": "Visit DOJ on X (formerly Twitter)",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.justice.gov/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/TheJusticeDept",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.justice.gov/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/TheJusticeDept",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2190,
+   "domain": "timeanddate.com",
+   "home": "https://www.timeanddate.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.timeanddate.no",
+      "href": "https://www.timeanddate.no/",
+      "text": "timeanddate.no",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.timeanddate.no/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.timeanddate.no/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.timeanddate.de",
+      "href": "https://www.timeanddate.de/",
+      "text": "timeanddate.de",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.timeanddate.de/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.timeanddate.de/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.facebook.com/timeanddate/",
+      "href": "https://www.facebook.com/timeanddate/",
+      "text": "Facebook",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.facebook.com/timeanddate/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.facebook.com/timeanddate/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       4.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2192,
+   "domain": "aditude.io",
+   "home": "https://www.aditude.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.cpmstar.com/?__hstc=167523809.c844ab6bc186eb5815ccf04fa0496d08.1796961046928.1796961046928.1796961046928.1&__hssc=167523809.1.1796961046928&__hsfp=029dea843fdc27fc14e784795ba9c34a",
+      "href": "https://www.cpmstar.com/?__hstc=167523809.c844ab6bc186eb5815ccf04fa0496d08.1796961046928.1796961046928.1796961046928.1&__hssc=167523809.1.1796961046928&__hsfp=029dea843fdc27fc14e784795ba9c34a",
+      "text": "Advertisers",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.aditude.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.aditude.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://chromewebstore.google.com/detail/htl-debug/nhijejfjieloehdlkicfakfjfmnkgnlf?pli=1",
+      "href": "https://chromewebstore.google.com/detail/htl-debug/nhijejfjieloehdlkicfakfjfmnkgnlf?pli=1",
+      "text": "Debug Chrome Extension",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://chromewebstore.google.com/detail/publisher-debug/nhijejfjieloehdlkicfakfjfmnkgnlf?pli=1",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://chromewebstore.google.com/detail/publisher-debug/nhijejfjieloehdlkicfakfjfmnkgnlf?pli=1",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.admonsters.com/the-programmatic-pub-tech-partnership-that-paid-off/",
+      "href": "https://www.admonsters.com/the-programmatic-pub-tech-partnership-that-paid-off/",
+      "text": "\"It really felt like with [Aditude], we were building a Hear",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.aditude.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.admonsters.com/the-programmatic-pub-tech-partnership-that-paid-off/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.aditude.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.admonsters.com/the-programmatic-pub-tech-partnership-that-paid-off/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       5.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2193,
+   "domain": "house.gov",
+   "home": "https://www.house.gov/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://house.csodfed.com/ux/ats/careersite/11/home?c=house&source=House",
+      "href": "https://house.csodfed.com/ux/ats/careersite/11/home?c=house&source=House",
+      "text": "Green & Gold Congressional Aide Program (opens in a new wind",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.house.gov/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://house.csodfed.com/ux/ats/careersite/11/home?c=house&source=House",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.house.gov/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://house.csodfed.com/ux/ats/careersite/11/home?c=house&source=House",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2194,
+   "domain": "island.io",
+   "home": "https://www.island.io/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.gartner.com/reviews/market/secure-enterprise-browsers/vendor/island/reviews",
+      "href": "https://www.gartner.com/reviews/market/secure-enterprise-browsers/vendor/island/reviews",
+      "text": "View all reviews",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.gartner.com/reviews/market/secure-enterprise-browsers/vendor/island/reviews",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.gartner.com/reviews/market/secure-enterprise-browsers/vendor/island/reviews",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/island-io/",
+      "href": "https://www.linkedin.com/company/island-io/",
+      "text": "footer-new_social w-inline-block",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.linkedin.com/company/island-io/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.linkedin.com/company/island-io/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2196,
+   "domain": "apple.news",
+   "home": "https://www.apple.com/apple-news/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "share",
+      "tag": "btn",
+      "aria": "",
+      "cls": "accordion-button",
+      "text": "Can I share Apple News+ with my family?"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.apple.com/apple-news/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.apple.com/apple-news/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       2.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://offers.appleone.apple/new-device-offer",
+      "href": "https://offers.appleone.apple/new-device-offer",
+      "text": "Learn more, Apple One",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.apple.com/apple-news/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://offers.appleone.apple/new-device-offer",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.apple.com/apple-news/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://offers.appleone.apple/new-device-offer",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://apple.co/NewsPlusOffer",
+      "href": "https://apple.co/NewsPlusOffer",
+      "text": "Check eligibility, Apple News+ 3 months free",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://offers.applenews.apple/three-month-offer-us",
+        "main": true,
+        "kind": "other"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://offers.applenews.apple/three-month-offer-us",
+        "main": true,
+        "kind": "other"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       5.2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2197,
+   "domain": "unicef.org",
+   "home": "https://www.unicef.org/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/unicef/",
+      "href": "https://www.facebook.com/unicef/",
+      "text": "Visit us on Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.unicef.org/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/unicef/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.unicef.org/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/unicef/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.7
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.u-report.org/",
+      "href": "https://www.u-report.org/",
+      "text": "U-Report, for youth",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.unicef.org/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.unicef.org/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://twitter.com/unicef",
+      "href": "https://twitter.com/unicef",
+      "text": "Visit us on Twitter",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.unicef.org/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/unicef",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.unicef.org/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/unicef",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2199,
+   "domain": "wa.link",
+   "home": "https://walink.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "share",
+      "tag": "btn",
+      "aria": "",
+      "cls": "flex.w-full.cursor-pointer",
+      "text": "What is a WhatsApp link (wa.link)?"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://walink.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://walink.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       2.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "share",
+      "tag": "btn",
+      "aria": "",
+      "cls": "flex.w-full.cursor-pointer",
+      "text": "How do I create a WhatsApp link with a pre-filled message?"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://walink.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://walink.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       3.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "share",
+      "tag": "btn",
+      "aria": "",
+      "cls": "flex.w-full.cursor-pointer",
+      "text": "How do I add a WhatsApp link to my Instagram bio?"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://walink.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://walink.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       4.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2201,
+   "domain": "moe.video",
+   "home": "https://moe.video/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://t.me/moevideo",
+      "href": "https://t.me/moevideo",
+      "text": "@moe.video",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moe.video/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://t.me/moevideo",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://moe.video/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://t.me/moevideo",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       9.3
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://vk.com/moevideo_official",
+      "href": "https://vk.com/moevideo_official",
+      "text": "MOEVIDEO в ВКонтакте",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://vk.ru/moevideo_official",
+        "main": true,
+        "kind": "other"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://vk.ru/moevideo_official",
+        "main": true,
+        "kind": "other"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://dzen.ru/moevideo",
+      "href": "https://dzen.ru/moevideo",
+      "text": "MOEVIDEO в дзен",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://sso.dzen.ru/install?uuid=b983e832-4432-4382-bfc6-353e35b90890",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://dzen.ru/moevideo?utm_referrer=moe.video",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2202,
+   "domain": "nodejs.org",
+   "home": "https://nodejs.org/en",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://github.com/nodejs/node/blob/main/CONTRIBUTING.md",
+      "href": "https://github.com/nodejs/node/blob/main/CONTRIBUTING.md",
+      "text": "Contribute",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://nodejs.org/en",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://github.com/nodejs/node/blob/main/CONTRIBUTING.md",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://nodejs.org/en",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://github.com/nodejs/node/blob/main/CONTRIBUTING.md",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.6
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://discord.gg/nodejs",
+      "href": "https://discord.gg/nodejs",
+      "text": "EJ526G_navItem EJ526G_footer",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://discord.com/invite/nodejs",
+        "main": true,
+        "kind": "other"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://discord.com/invite/nodejs",
+        "main": true,
+        "kind": "other"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       2.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://macstadium.com/?utm_source=nodejs-website&utm_medium=Link",
+      "href": "https://macstadium.com/?utm_source=nodejs-website&utm_medium=Link",
+      "text": "MacStadium",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://nodejs.org/en",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://macstadium.com/?utm_source=nodejs-website&utm_medium=Link",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://nodejs.org/en",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://macstadium.com/?utm_source=nodejs-website&utm_medium=Link",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2203,
+   "domain": "cymru.com",
+   "home": "https://www.team-cymru.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/team-cymru/",
+      "href": "https://www.linkedin.com/company/team-cymru/",
+      "text": "Team Cymru on LinkedIn",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.linkedin.com/company/team-cymru/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.linkedin.com/company/team-cymru/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://x.com/teamcymru",
+      "href": "https://x.com/teamcymru",
+      "text": "Team Cymru on X",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://x.com/teamcymru",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://x.com/teamcymru",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.5
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.youtube.com/channel/UC8xFhiG1tn_Jo4QRBgm_aSQ",
+      "href": "https://www.youtube.com/channel/UC8xFhiG1tn_Jo4QRBgm_aSQ",
+      "text": "Team Cymru on YouTube",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.youtube.com/channel/UC8xFhiG1tn_Jo4QRBgm_aSQ",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.youtube.com/channel/UC8xFhiG1tn_Jo4QRBgm_aSQ",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2205,
+   "domain": "ahrefs.com",
+   "home": "https://ahrefs.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://letaido.com?utm_source=ahrefs_website&utm_content=header-letaido-testimonial-banner",
+      "href": "https://letaido.com/?utm_source=ahrefs_website&utm_content=header-letaido-testimonial-banner",
+      "text": "css-4g6ai3-link css-17esnuy-link",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://ahrefs.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://letaido.com/?utm_source=ahrefs_website&utm_content=header-letaido-testimonial-banner",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://ahrefs.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://radar.cloudflare.com/traffic/verified-bots",
+      "href": "https://radar.cloudflare.com/traffic/verified-bots",
+      "text": "css-4g6ai3-link css-17esnuy-link",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://radar.cloudflare.com/bots/directory",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://radar.cloudflare.com/bots/directory",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       3.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.youtube.com/c/AhrefsCom",
+      "href": "https://www.youtube.com/c/AhrefsCom",
+      "text": "css-4g6ai3-link css-17esnuy-link",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://ahrefs.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://ahrefs.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2209,
+   "domain": "useinsider.com",
+   "home": "https://insiderone.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://academy.useinsider.com/",
+      "href": "https://academy.useinsider.com/",
+      "text": "Insider One Academy",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://insiderone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://academy.insiderone.com/",
+        "main": false,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://insiderone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://academy.insiderone.com/",
+        "main": false,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": [
+       2.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://useinsiderhelp.zendesk.com/hc/en-us",
+      "href": "https://useinsiderhelp.zendesk.com/hc/en-us",
+      "text": "Help Center",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://insiderone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://insideronehelp.zendesk.com/hc/en-us",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://insiderone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://insideronehelp.zendesk.com/hc/en-us",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.2
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.gartner.com/reviews/market/multichannel-marketing-hubs/vendor/insider-one/product/insider-one-164853777",
+      "href": "https://www.gartner.com/reviews/market/multichannel-marketing-hubs/vendor/insider-one/product/insider-one-164853777",
+      "text": "See our user reviews on Gartner Peer Insights",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://insiderone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.gartner.com/reviews/product/insider-one-164853777",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://insiderone.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.gartner.com/reviews/product/insider-one-164853777",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.7
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2210,
+   "domain": "cursor.com",
+   "home": "https://cursor.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://anysphere.inc/",
+      "href": "https://anysphere.inc/",
+      "text": "Anysphere ↗",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cursor.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://anysphere.inc/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cursor.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://anysphere.inc/",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.8
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://grok.com/news/cursor-is-now-grok-build",
+      "href": "https://grok.com/news/cursor-is-now-grok-build",
+      "text": "View announcement",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://grok.com/news/cursor-is-now-grok-build",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://grok.com/news/cursor-is-now-grok-build",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       1.6
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://x.com/cursor_ai",
+      "href": "https://x.com/cursor_ai",
+      "text": "X ↗",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cursor.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/cursor_ai",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://cursor.com/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://x.com/cursor_ai",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed"
+      ],
+      "reached": true,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 1,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "target": "SPAN.inline-block"
+       }
+      ],
+      "costs": [
+       105.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "rank": 2217,
+   "domain": "ubc.ca",
+   "home": "https://www.ubc.ca/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "//www.facebook.com/universityofbc?fref=ts",
+      "href": "https://www.facebook.com/universityofbc?fref=ts",
+      "text": "facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ubc.ca/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.facebook.com/universityofbc?fref=ts",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ubc.ca/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed"
+      ],
+      "reached": false,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "target": "SPAN.icon-facebook-sign"
+       }
+      ],
+      "costs": [
+       14.9
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.liveatubc.ca/wesbrook-village-holiday-market-returns-to-ubc-point-grey/",
+      "href": "https://www.liveatubc.ca/wesbrook-village-holiday-market-returns-to-ubc-point-grey/",
+      "text": "spotlight__image",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.liveatubc.ca/wesbrook-village-holiday-market-returns-to-ubc-point-grey/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.liveatubc.ca/wesbrook-village-holiday-market-returns-to-ubc-point-grey/",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": [
+       2.4
+      ]
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "//instagram.com/universityofbc",
+      "href": "https://instagram.com/universityofbc",
+      "text": "instagram",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ubc.ca/",
+        "main": true,
+        "kind": "same-site"
+       },
+       {
+        "url": "https://www.instagram.com/universityofbc",
+        "main": false,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.ubc.ca/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [
+       "🛡 Click Intent Guard - hidden overlay removed"
+      ],
+      "reached": false,
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "score": 1,
+        "decision": "neutralise",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "target": "SPAN.icon-instagram-sign"
+       }
+      ],
+      "costs": [
+       8
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "unusable": [
+  {
+   "rank": 2127,
+   "domain": "amazonaws.com.cn",
+   "home": "https://www.amazonaws.cn/en/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://aws.amazon.com/cn/",
+      "href": "https://aws.amazon.com/cn/",
+      "text": "Global Website",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.amazonaws.cn/en/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.amazonaws.cn/en/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.nwcdcloud.cn/immp.aspx?hp=scc-djcp",
+      "href": "https://www.nwcdcloud.cn/immp.aspx?hp=scc-djcp",
+      "text": "DJCP",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.amazonaws.cn/en/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.amazonaws.cn/en/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://beian.miit.gov.cn/#/Integrated/index",
+      "href": "https://beian.miit.gov.cn/#/Integrated/index",
+      "text": "宁ICP备17000743号",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.amazonaws.cn/en/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.amazonaws.cn/en/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2128,
+   "domain": "a.co",
+   "home": "https://www.amazon.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer&token=about",
+      "href": "https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer&token=about",
+      "text": "About Amazon",
+      "target": ""
+     },
+     "none": {
+      "clicked": true,
+      "tabs": [
+       {
+        "url": "https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer&token=about",
+        "main": true,
+        "kind": "intended"
+       }
+      ],
+      "toast": [],
+      "reached": true,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.amazon.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2137,
+   "domain": "ay.delivery",
+   "why": "no cross-site link or share button"
+  },
+  {
+   "rank": 2156,
+   "domain": "tenda.com.cn",
+   "home": "https://tenda.com.cn/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://d2jr7195bqwu.cp.xiekeyun.com/home",
+      "href": "https://d2jr7195bqwu.cp.xiekeyun.com/home",
+      "text": "供应商门户",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://tenda.com.cn/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://tenda.com.cn/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://daka.tenda.cn:80/verification/",
+      "href": "https://daka.tenda.cn:80/verification/",
+      "text": "员工信息核验平台",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://tenda.com.cn/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://tenda.com.cn/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://v.douyin.com/xTcooodTCRw/",
+      "href": "https://v.douyin.com/xTcooodTCRw/",
+      "text": "抖音",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://tenda.com.cn/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://tenda.com.cn/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2159,
+   "domain": "fyber.com",
+   "home": "https://www.digitalturbine.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://medium.com/dt-engineering-blog",
+      "href": "https://medium.com/dt-engineering-blog",
+      "text": "Engineering blog",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.digitalturbine.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.digitalturbine.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/digital-turbine/",
+      "href": "https://www.linkedin.com/company/digital-turbine/",
+      "text": "LinkedIn",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.digitalturbine.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.digitalturbine.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2160,
+   "domain": "mmcdn.com",
+   "why": "no cross-site link or share button"
+  },
+  {
+   "rank": 2164,
+   "domain": "ign.com",
+   "why": "no cross-site link or share button"
+  },
+  {
+   "rank": 2173,
+   "domain": "iponweb.net",
+   "why": "no cross-site link or share button"
+  },
+  {
+   "rank": 2176,
+   "domain": "sap.com",
+   "home": "https://www.sap.com/sea/index.html?geotargeting_redirect=true",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://sap.integrityline.com/",
+      "href": "https://sap.integrityline.com/",
+      "text": "",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.sap.com/sea/index.html?geotargeting_redirect=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.sap.com/sea/index.html?geotargeting_redirect=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/SAP",
+      "href": "https://www.facebook.com/SAP",
+      "text": "Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.sap.com/sea/index.html?geotargeting_redirect=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.sap.com/sea/index.html?geotargeting_redirect=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.youtube.com/user/SAP",
+      "href": "https://www.youtube.com/user/SAP",
+      "text": "YouTube",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.sap.com/sea/index.html?geotargeting_redirect=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.sap.com/sea/index.html?geotargeting_redirect=true",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2180,
+   "domain": "bazaarvoice.com",
+   "home": "https://www.bazaarvoice.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/bazaarvoice",
+      "href": "https://www.facebook.com/bazaarvoice",
+      "text": "Bazaarvoice on Facebook Opens in new window",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.bazaarvoice.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.bazaarvoice.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://x.com/bazaarvoice",
+      "href": "https://x.com/bazaarvoice",
+      "text": "Bazaarvoice on X Opens in new window",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.bazaarvoice.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.bazaarvoice.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/bazaarvoice/posts/",
+      "href": "https://www.linkedin.com/company/bazaarvoice/posts/",
+      "text": "Bazaarvoice on LinkedIn Opens in new window",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.bazaarvoice.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.bazaarvoice.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2188,
+   "domain": "ionos.de",
+   "home": "https://www.ionos.de/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/ionos.official",
+      "href": "https://www.instagram.com/ionos.official",
+      "text": "instagram icon",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.ionos.de/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.ionos.de/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "https://www.ionos-group.com/",
+      "href": "https://www.ionos-group.com/",
+      "text": "IONOS Group",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ionos.de/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.ionos.de/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/ionos.deutschland/",
+      "href": "https://www.facebook.com/ionos.deutschland/",
+      "text": "facebook icon",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.ionos.de/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.ionos.de/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2198,
+   "domain": "salesforce-scrt.com",
+   "home": "https://www.salesforce.com/ap/?ir=1",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.g2.com/sellers/salesforce",
+      "href": "https://www.g2.com/sellers/salesforce",
+      "text": "Read the report: G2 Grid leader reports",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.salesforce.com/ap/?ir=1",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.salesforce.com/ap/?ir=1",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "out",
+      "tag": "a",
+      "raw": "http://sfdc.co/agentblazer",
+      "href": "http://sfdc.co/agentblazer",
+      "text": "Trailblazer Community: Join the #Agentblazer movement today ",
+      "target": ""
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.salesforce.com/ap/?ir=1",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.salesforce.com/ap/?ir=1",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.qualified.com/",
+      "href": "https://www.qualified.com/",
+      "text": "Learn more: Qualified",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.salesforce.com/ap/?ir=1",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "tabs": [
+       {
+        "url": "https://www.salesforce.com/ap/?ir=1",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2204,
+   "domain": "itu.int",
+   "why": "no cross-site link or share button"
+  },
+  {
+   "rank": 2214,
+   "domain": "collegeboard.org",
+   "why": "no cross-site link or share button"
+  },
+  {
+   "rank": 2215,
+   "domain": "engadget.com",
+   "home": "https://www.engadget.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/Engadget",
+      "href": "https://www.facebook.com/Engadget",
+      "text": "Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.engadget.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.engadget.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.instagram.com/engadget",
+      "href": "https://www.instagram.com/engadget",
+      "text": "Instagram",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.engadget.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.engadget.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://x.com/engadget",
+      "href": "https://x.com/engadget",
+      "text": "Twitter",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.engadget.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.engadget.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  },
+  {
+   "rank": 2216,
+   "domain": "roche.com",
+   "home": "https://www.roche.com/",
+   "clicks": [
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.linkedin.com/company/roche?trk=hb_tab_compy_id_1602",
+      "href": "https://www.linkedin.com/company/roche?trk=hb_tab_compy_id_1602",
+      "text": "LinkedIn",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.roche.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.roche.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://www.facebook.com/roche",
+      "href": "https://www.facebook.com/roche",
+      "text": "Facebook",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.roche.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.roche.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    },
+    {
+     "target": {
+      "kind": "blank",
+      "tag": "a",
+      "raw": "https://twitter.com/roche",
+      "href": "https://twitter.com/roche",
+      "text": "X",
+      "target": "_blank"
+     },
+     "none": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.roche.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clicked": false,
+      "covered": true,
+      "tabs": [
+       {
+        "url": "https://www.roche.com/",
+        "main": true,
+        "kind": "same-site"
+       }
+      ],
+      "toast": [],
+      "reached": false,
+      "cig": [],
+      "costs": []
+     }
+    }
+   ],
+   "why": "no target clicked in both runs"
+  }
+ ]
+}
