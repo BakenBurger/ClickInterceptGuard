@@ -1,0 +1,2614 @@
+{
+ "tranco_list": "382KL",
+ "date": "2026-12-10T08:46:22.181Z",
+ "sites": [
+  {
+   "rank": 455,
+   "domain": "dailymotion.com",
+   "ok": true,
+   "home": "https://www.dailymotion.com/us",
+   "links": [
+    {
+     "raw": "/search",
+     "href": "https://www.dailymotion.com/search",
+     "text": "Search"
+    },
+    {
+     "raw": "/user/THEREMIRENE",
+     "href": "https://www.dailymotion.com/user/THEREMIRENE",
+     "text": ""
+    },
+    {
+     "raw": "/user/ReelDrama-g6m",
+     "href": "https://www.dailymotion.com/user/ReelDrama-g6m",
+     "text": ""
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3598.9000000003725,
+     "dcl": 1630.2000000001863,
+     "heapMB": 36.91845703125,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 1619.7000000001863,
+     "dcl": 350,
+     "heapMB": 34.340415954589844,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 800.8999999999069,
+     "dcl": 265.5,
+     "heapMB": 34.71511459350586,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2902,
+     "dcl": 1106.6000000000931,
+     "heapMB": 30.55084228515625,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    },
+    {
+     "load": 1065.0999999996275,
+     "dcl": 415.59999999962747,
+     "heapMB": 30.708702087402344,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 884.2000000001863,
+     "dcl": 346.10000000009313,
+     "heapMB": 30.891666412353516,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/search",
+      "href": "https://www.dailymotion.com/search",
+      "text": "Search"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.dailymotion.com/search"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.dailymotion.com/search"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "svg",
+        "page": "https://www.dailymotion.com/us",
+        "ts": 3413
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.dailymotion.com/search",
+        "current": "https://www.dailymotion.com/search",
+        "writer": null,
+        "page": "https://www.dailymotion.com/us",
+        "ts": 3416
+       }
+      ],
+      "costs": [
+       1.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/user/THEREMIRENE",
+      "href": "https://www.dailymotion.com/user/THEREMIRENE",
+      "text": ""
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.dailymotion.com/user/THEREMIRENE"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.dailymotion.com/user/THEREMIRENE"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "IMG.Avatar__image___nRJjE",
+        "page": "https://www.dailymotion.com/us",
+        "ts": 3577
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.dailymotion.com/user/THEREMIRENE",
+        "current": "https://www.dailymotion.com/user/THEREMIRENE",
+        "writer": null,
+        "page": "https://www.dailymotion.com/us",
+        "ts": 3578
+       }
+      ],
+      "costs": [
+       2.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/user/ReelDrama-g6m",
+      "href": "https://www.dailymotion.com/user/ReelDrama-g6m",
+      "text": ""
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.dailymotion.com/user/ReelDrama-g6m"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.dailymotion.com/user/ReelDrama-g6m"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "IMG.Avatar__image___nRJjE",
+        "page": "https://www.dailymotion.com/us",
+        "ts": 3584
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.dailymotion.com/user/ReelDrama-g6m",
+        "current": "https://www.dailymotion.com/user/ReelDrama-g6m",
+        "writer": null,
+        "page": "https://www.dailymotion.com/us",
+        "ts": 3586
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 458,
+   "domain": "drom.ru",
+   "ok": true,
+   "home": "https://www.drom.ru/",
+   "links": [
+    {
+     "raw": "https://www.drom.ru/my_region/",
+     "href": "https://www.drom.ru/my_region/",
+     "text": "Москва"
+    },
+    {
+     "raw": "https://auto.drom.ru/",
+     "href": "https://auto.drom.ru/",
+     "text": "Автомобили"
+    },
+    {
+     "raw": "https://auto.drom.ru/spec/",
+     "href": "https://auto.drom.ru/spec/",
+     "text": "Спецтехника"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3373.100000000093,
+     "dcl": 2474.100000000093,
+     "heapMB": 7.5635833740234375,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 3759.2999999998137,
+     "dcl": 1919.2999999998137,
+     "heapMB": 8.224311828613281,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 1575.3999999999069,
+     "dcl": 790.1000000000931,
+     "heapMB": 9.750587463378906,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2648.4000000003725,
+     "dcl": 1443.5,
+     "heapMB": 13.305854797363281,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 1336.8000000002794,
+     "dcl": 494.20000000018626,
+     "heapMB": 13.876209259033203,
+     "scriptSec": 0,
+     "taskSec": 0.000028
+    },
+    {
+     "load": 922.8999999999069,
+     "dcl": 608.8999999999069,
+     "heapMB": 13.925086975097656,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0.5,
+     "decision": "allow",
+     "element": "IFRAME cdn.flavii.ru/banners/82ab46c6311bf9d630814bb07d8c4cfb/index.html",
+     "page": "https://www.drom.ru/",
+     "ts": 3397
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://www.drom.ru/my_region/",
+      "href": "https://www.drom.ru/my_region/",
+      "text": "Москва"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.drom.ru/my_region/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.drom.ru/my_region/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "DIV._13om1hn2",
+        "page": "https://www.drom.ru/",
+        "ts": 3440
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.drom.ru/my_region/",
+        "current": "https://www.drom.ru/my_region/",
+        "writer": null,
+        "page": "https://www.drom.ru/",
+        "ts": 3442
+       }
+      ],
+      "costs": [
+       1.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://auto.drom.ru/",
+      "href": "https://auto.drom.ru/",
+      "text": "Автомобили"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://auto.drom.ru/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://auto.drom.ru/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A._1tt78qz3",
+        "page": "https://www.drom.ru/",
+        "ts": 4067
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://auto.drom.ru/",
+        "current": "https://auto.drom.ru/",
+        "writer": null,
+        "page": "https://www.drom.ru/",
+        "ts": 4071
+       }
+      ],
+      "costs": [
+       1.9
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://auto.drom.ru/spec/",
+      "href": "https://auto.drom.ru/spec/",
+      "text": "Спецтехника"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://auto.drom.ru/spec/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://auto.drom.ru/spec/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A._1tt78qz3",
+        "page": "https://www.drom.ru/",
+        "ts": 3607
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://auto.drom.ru/spec/",
+        "current": "https://auto.drom.ru/spec/",
+        "writer": null,
+        "page": "https://www.drom.ru/",
+        "ts": 3610
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME cdn.flavii.ru/banners/676fc5678f063b7ba42b7fc9da85989c/index.html",
+        "page": "https://auto.drom.ru/spec/",
+        "ts": 2839
+       }
+      ],
+      "costs": [
+       2.8
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 459,
+   "domain": "duckduckgo.com",
+   "ok": true,
+   "home": "https://duckduckgo.com/",
+   "links": [
+    {
+     "raw": "/about",
+     "href": "https://duckduckgo.com/about",
+     "text": "Learn about DuckDuckGo"
+    },
+    {
+     "raw": "https://duckduckgo.com/settings#aifeatures",
+     "href": "https://duckduckgo.com/settings#aifeatures",
+     "text": "disable in settings"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 446.8000000002794,
+     "dcl": 442.8000000002794,
+     "heapMB": 11.514137268066406,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 251.90000000037253,
+     "dcl": 249.20000000018626,
+     "heapMB": 11.405704498291016,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 249.10000000009313,
+     "dcl": 245.5,
+     "heapMB": 11.342288970947266,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    }
+   ],
+   "mCig": [
+    {
+     "load": 535.7000000001863,
+     "dcl": 530.6000000000931,
+     "heapMB": 17.869903564453125,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 343.20000000018626,
+     "dcl": 340.8000000002794,
+     "heapMB": 17.490097045898438,
+     "scriptSec": 0,
+     "taskSec": 0.00383
+    },
+    {
+     "load": 359.29999999981374,
+     "dcl": 349.10000000009313,
+     "heapMB": 17.633533477783203,
+     "scriptSec": 0,
+     "taskSec": 0.002746
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/about",
+      "href": "https://duckduckgo.com/about",
+      "text": "Learn about DuckDuckGo"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://duckduckgo.com/about"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://duckduckgo.com/about"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 1,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.25,
+        "decision": "allow",
+        "element": "path",
+        "page": "https://duckduckgo.com/",
+        "ts": 2910
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://duckduckgo.com/about",
+        "current": "https://duckduckgo.com/about",
+        "writer": null,
+        "page": "https://duckduckgo.com/",
+        "ts": 2913
+       }
+      ],
+      "costs": [
+       2.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://duckduckgo.com/settings#aifeatures",
+      "href": "https://duckduckgo.com/settings#aifeatures",
+      "text": "disable in settings"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://duckduckgo.com/",
+       "https://duckduckgo.com/settings#aifeatures"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://duckduckgo.com/",
+       "https://duckduckgo.com/settings#aifeatures"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "A",
+        "page": "https://duckduckgo.com/",
+        "ts": 2997
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://duckduckgo.com/settings#aifeatures",
+        "current": "https://duckduckgo.com/settings#aifeatures",
+        "writer": null,
+        "page": "https://duckduckgo.com/",
+        "ts": 3000
+       }
+      ],
+      "costs": [
+       3.4
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 460,
+   "domain": "intel.com",
+   "ok": true,
+   "home": "https://www.intel.com/content/www/us/en/homepage.html",
+   "links": [
+    {
+     "raw": "/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html",
+     "href": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html",
+     "text": "Read more"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2885.6999999997206,
+     "dcl": 2167.899999999907,
+     "heapMB": 17.46591567993164,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 946.5999999996275,
+     "dcl": 378.79999999981374,
+     "heapMB": 18.24414825439453,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 834,
+     "dcl": 331.20000000018626,
+     "heapMB": 16.74301528930664,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    }
+   ],
+   "mCig": [
+    {
+     "load": 2358.5,
+     "dcl": 1586.2999999998137,
+     "heapMB": 20.221675872802734,
+     "scriptSec": 0.000045,
+     "taskSec": 0.001254
+    },
+    {
+     "load": 1743.1000000000931,
+     "dcl": 445.60000000009313,
+     "heapMB": 21.345535278320312,
+     "scriptSec": 0,
+     "taskSec": 0.000041
+    },
+    {
+     "load": 977.5999999996275,
+     "dcl": 357.59999999962747,
+     "heapMB": 18.61113739013672,
+     "scriptSec": 0,
+     "taskSec": 0.000024
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html",
+      "href": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html",
+      "text": "Read more"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A#teaser-17c23fb225.cmp-animated-hero__info-panel-cta",
+        "page": "https://www.intel.com/content/www/us/en/homepage.html",
+        "ts": 3580
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html",
+        "current": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html",
+        "writer": null,
+        "page": "https://www.intel.com/content/www/us/en/homepage.html",
+        "ts": 3585
+       }
+      ],
+      "costs": [
+       4.6
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 461,
+   "domain": "braze.com",
+   "ok": true,
+   "home": "https://www.braze.com/",
+   "links": [
+    {
+     "raw": "/value-of-braze",
+     "href": "https://www.braze.com/value-of-braze",
+     "text": "Why Braze?"
+    },
+    {
+     "raw": "/search",
+     "href": "https://www.braze.com/search",
+     "text": "Search"
+    },
+    {
+     "raw": "https://dashboard.braze.com/developers/sign_in",
+     "href": "https://dashboard.braze.com/developers/sign_in",
+     "text": "Log In"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 5863.0999999996275,
+     "dcl": 754.5999999996275,
+     "heapMB": 60.59858322143555,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 4390.5,
+     "dcl": 601.4000000003725,
+     "heapMB": 61.53953170776367,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 4387.899999999907,
+     "dcl": 608.8999999999069,
+     "heapMB": 58.252864837646484,
+     "scriptSec": 0.000166,
+     "taskSec": 0.001357
+    }
+   ],
+   "mCig": [
+    {
+     "load": 975.4000000003725,
+     "dcl": 603.6000000000931,
+     "heapMB": 45.977943420410156,
+     "scriptSec": 0.000018,
+     "taskSec": 0.00355
+    },
+    {
+     "load": 5691.399999999907,
+     "dcl": 843.3999999999069,
+     "heapMB": 58.12744140625,
+     "scriptSec": 0.000192,
+     "taskSec": 0.012493
+    },
+    {
+     "load": 699.6000000000931,
+     "dcl": 629.2000000001863,
+     "heapMB": 49.73391342163086,
+     "scriptSec": 0.000825,
+     "taskSec": 0.002292
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/value-of-braze",
+      "href": "https://www.braze.com/value-of-braze",
+      "text": "Why Braze?"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.braze.com/value-of-braze"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.braze.com/value-of-braze"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.flex",
+        "page": "https://www.braze.com/",
+        "ts": 5339
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.braze.com/value-of-braze",
+        "current": "https://www.braze.com/value-of-braze",
+        "writer": null,
+        "page": "https://www.braze.com/",
+        "ts": 5351
+       }
+      ],
+      "costs": [
+       1.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "/search",
+      "href": "https://www.braze.com/search",
+      "text": "Search"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.braze.com/search"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.braze.com/search"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "svg",
+        "page": "https://www.braze.com/",
+        "ts": 5982
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.braze.com/search",
+        "current": "https://www.braze.com/search",
+        "writer": null,
+        "page": "https://www.braze.com/",
+        "ts": 5997
+       }
+      ],
+      "costs": [
+       3.3
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://dashboard.braze.com/developers/sign_in",
+      "href": "https://dashboard.braze.com/developers/sign_in",
+      "text": "Log In"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://dashboard.braze.com/sign_in"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://dashboard.braze.com/sign_in"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.flex",
+        "page": "https://www.braze.com/",
+        "ts": 7424
+       },
+       {
+        "module": "H",
+        "src": "write",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.647,
+        "decision": "warn",
+        "original": "https://dashboard.braze.com/developers/sign_in",
+        "current": "https://dashboard.braze.com/developers/sign_in?_gl=1*5b7xkf*_gcl_au*MTEyNjIyODI3MC4xNzk2ODkxNjk4",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-KZ5Y9ZLHBH&cx=c&gtm=4e6c81",
+        "page": "https://www.braze.com/",
+        "ts": 7433
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.647,
+        "decision": "warn",
+        "original": "https://dashboard.braze.com/developers/sign_in",
+        "current": "https://dashboard.braze.com/developers/sign_in?_gl=1*5b7xkf*_gcl_au*MTEyNjIyODI3MC4xNzk2ODkxNjk4",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-KZ5Y9ZLHBH&cx=c&gtm=4e6c81",
+        "page": "https://www.braze.com/",
+        "ts": 7447
+       },
+       {
+        "module": "H",
+        "src": "navigate",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.647,
+        "decision": "warn",
+        "original": "https://dashboard.braze.com/developers/sign_in",
+        "current": "https://dashboard.braze.com/developers/sign_in?_gl=1*5b7xkf*_gcl_au*MTEyNjIyODI3MC4xNzk2ODkxNjk4",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-KZ5Y9ZLHBH&cx=c&gtm=4e6c81",
+        "page": "https://www.braze.com/",
+        "ts": 7539
+       }
+      ],
+      "costs": [
+       3.7
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 464,
+   "domain": "yahoo.co.jp",
+   "ok": true,
+   "home": "https://www.yahoo.co.jp/",
+   "links": [
+    {
+     "raw": "https://ext.yahoo.co.jp/promotion/startpage/",
+     "href": "https://ext.yahoo.co.jp/promotion/startpage/",
+     "text": "ホームページに設定する"
+    },
+    {
+     "raw": "https://travel.yahoo.co.jp/ikCo.ashx?cosid=y_010017&cosuid=ytmh&surl=%2F&sc_e=ytmh",
+     "href": "https://travel.yahoo.co.jp/ikCo.ashx?cosid=y_010017&cosuid=ytmh&surl=%2F&sc_e=ytmh",
+     "text": "トラベル"
+    },
+    {
+     "raw": "https://www.paypay-card.co.jp?utm_source=YTOP&utm_medium=mhd&utm_campaign=pc",
+     "href": "https://www.paypay-card.co.jp/?utm_source=YTOP&utm_medium=mhd&utm_campaign=pc",
+     "text": "カード"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 8137.799999999814,
+     "dcl": 4978.0999999996275,
+     "heapMB": 23.550025939941406,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    },
+    {
+     "load": 4529.199999999721,
+     "dcl": 1213.1999999997206,
+     "heapMB": 25.531116485595703,
+     "scriptSec": 0.000463,
+     "taskSec": 0.000553
+    },
+    {
+     "load": 2582.899999999907,
+     "dcl": 870.3999999999069,
+     "heapMB": 21.09300994873047,
+     "scriptSec": 0,
+     "taskSec": 0.000018
+    }
+   ],
+   "mCig": [
+    {
+     "load": 7016.200000000186,
+     "dcl": 3351.600000000093,
+     "heapMB": 30.39767837524414,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 4826.899999999907,
+     "dcl": 1254.2999999998137,
+     "heapMB": 31.16546630859375,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 2144.9000000003725,
+     "dcl": 1225.5,
+     "heapMB": 21.522689819335938,
+     "scriptSec": 0,
+     "taskSec": 0.000032
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 0,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "score": 0,
+     "decision": "allow",
+     "element": "IFRAME ",
+     "page": "https://www.yahoo.co.jp/",
+     "ts": 3044
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://ext.yahoo.co.jp/promotion/startpage/",
+      "href": "https://ext.yahoo.co.jp/promotion/startpage/",
+      "text": "ホームページに設定する"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://ext.yahoo.co.jp/promotion/startpage/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://ext.yahoo.co.jp/promotion/startpage/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "SPAN.fQMqQTGJTbIMxjQwZA2zk",
+        "page": "https://www.yahoo.co.jp/",
+        "ts": 5739
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://ext.yahoo.co.jp/promotion/startpage/",
+        "current": "https://ext.yahoo.co.jp/promotion/startpage/",
+        "writer": null,
+        "page": "https://www.yahoo.co.jp/",
+        "ts": 5741
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://travel.yahoo.co.jp/ikCo.ashx?cosid=y_010017&cosuid=ytmh&surl=%2F&sc_e=ytmh",
+      "href": "https://travel.yahoo.co.jp/ikCo.ashx?cosid=y_010017&cosuid=ytmh&surl=%2F&sc_e=ytmh",
+      "text": "トラベル"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://travel.yahoo.co.jp/?ikCo=y_010017&sc_e=ytmh"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://travel.yahoo.co.jp/?ikCo=y_010017&sc_e=ytmh"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "SPAN._2Uq6Pw5lfFfxr_OD36xHp6",
+        "page": "https://www.yahoo.co.jp/",
+        "ts": 4837
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://travel.yahoo.co.jp/ikCo.ashx?cosid=y_010017&cosuid=ytmh&surl=%2F&sc_e=ytmh",
+        "current": "https://travel.yahoo.co.jp/ikCo.ashx?cosid=y_010017&cosuid=ytmh&surl=%2F&sc_e=ytmh",
+        "writer": null,
+        "page": "https://www.yahoo.co.jp/",
+        "ts": 4839
+       }
+      ],
+      "costs": [
+       3.3
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.paypay-card.co.jp?utm_source=YTOP&utm_medium=mhd&utm_campaign=pc",
+      "href": "https://www.paypay-card.co.jp/?utm_source=YTOP&utm_medium=mhd&utm_campaign=pc",
+      "text": "カード"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.paypay-card.co.jp/?utm_source=YTOP&utm_medium=mhd&utm_campaign=pc"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.paypay-card.co.jp/?utm_source=YTOP&utm_medium=mhd&utm_campaign=pc"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "SPAN._2Uq6Pw5lfFfxr_OD36xHp6",
+        "page": "https://www.yahoo.co.jp/",
+        "ts": 6802
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.paypay-card.co.jp/?utm_source=YTOP&utm_medium=mhd&utm_campaign=pc",
+        "current": "https://www.paypay-card.co.jp/?utm_source=YTOP&utm_medium=mhd&utm_campaign=pc",
+        "writer": null,
+        "page": "https://www.yahoo.co.jp/",
+        "ts": 6803
+       }
+      ],
+      "costs": [
+       2.3
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 465,
+   "domain": "aol.com",
+   "ok": true,
+   "home": "https://www.aol.com/",
+   "links": [
+    {
+     "raw": "https://mail.aol.com",
+     "href": "https://mail.aol.com/",
+     "text": "Mail"
+    },
+    {
+     "raw": "https://www.aol.com/articles/noaa-map-shows-17-states-095913000.html",
+     "href": "https://www.aol.com/articles/noaa-map-shows-17-states-095913000.html",
+     "text": "NOAA map shows 17 states facing heavy sn"
+    },
+    {
+     "raw": "https://www.aol.com/articles/walmart-stores-expected-change-early-101054000.html",
+     "href": "https://www.aol.com/articles/walmart-stores-expected-change-early-101054000.html",
+     "text": "Worcester Telegram\n\nAll Walmart stores a"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 2284.2000000001863,
+     "dcl": 1197.1000000000931,
+     "heapMB": 50.822227478027344,
+     "scriptSec": 0.006644,
+     "taskSec": 0.007155
+    },
+    {
+     "load": 1596.5,
+     "dcl": 636.7000000001863,
+     "heapMB": 65.1630973815918,
+     "scriptSec": 0.000105,
+     "taskSec": 0.010864
+    },
+    {
+     "load": 618.6000000000931,
+     "dcl": 602.2999999998137,
+     "heapMB": 68.38467788696289,
+     "scriptSec": 0.031222,
+     "taskSec": 0.255927
+    }
+   ],
+   "mCig": [
+    {
+     "load": 24887.799999999814,
+     "dcl": 1510.2999999998137,
+     "heapMB": 62.50626754760742,
+     "scriptSec": 0,
+     "taskSec": 0.000025
+    },
+    {
+     "load": 1857.7999999998137,
+     "dcl": 920,
+     "heapMB": 55.411251068115234,
+     "scriptSec": 0.001215,
+     "taskSec": 0.066009
+    },
+    {
+     "load": 1549.6999999997206,
+     "dcl": 727.5,
+     "heapMB": 64.64913940429688,
+     "scriptSec": 0.000649,
+     "taskSec": 0.000956
+    }
+   ],
+   "homeCig": [
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 0.5,
+     "decision": "allow",
+     "element": "IFRAME 18091e6c1177969d5166b7b6ab29856f.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+     "page": "https://www.aol.com/",
+     "ts": 7839
+    },
+    {
+     "module": "V",
+     "src": "scan",
+     "features": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 1,
+      "cross_site_action": 1,
+      "positioned_on_top": 1,
+      "third_party_inserted": 1
+     },
+     "score": 0.75,
+     "decision": "neutralise",
+     "element": "IFRAME 18091e6c1177969d5166b7b6ab29856f.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+     "page": "https://www.aol.com/",
+     "ts": 7843
+    }
+   ],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://mail.aol.com",
+      "href": "https://mail.aol.com/",
+      "text": "Mail"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.aol.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.aol.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.aol.com/articles/noaa-map-shows-17-states-095913000.html",
+      "href": "https://www.aol.com/articles/noaa-map-shows-17-states-095913000.html",
+      "text": "NOAA map shows 17 states facing heavy sn"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.aol.com/articles/noaa-map-shows-17-states-095913000.html"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.aol.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "HTML#atomic.desktop",
+        "page": "https://www.aol.com/",
+        "ts": 5903
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME 8fe6e86756be455c19eff08839bb2ecc.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+        "page": "https://www.aol.com/",
+        "ts": 6390
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0.75,
+        "decision": "neutralise",
+        "element": "IFRAME 8fe6e86756be455c19eff08839bb2ecc.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+        "page": "https://www.aol.com/",
+        "ts": 6392
+       }
+      ],
+      "costs": [
+       4.4
+      ]
+     },
+     "same": false
+    },
+    {
+     "link": {
+      "raw": "https://www.aol.com/articles/walmart-stores-expected-change-early-101054000.html",
+      "href": "https://www.aol.com/articles/walmart-stores-expected-change-early-101054000.html",
+      "text": "Worcester Telegram\n\nAll Walmart stores a"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.aol.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.aol.com/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "IFRAME af8a427e59d5d284f542656152862a55.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+        "page": "https://www.aol.com/",
+        "ts": 5003
+       },
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "HTML#atomic.desktop",
+        "page": "https://www.aol.com/",
+        "ts": 5050
+       },
+       {
+        "module": "V",
+        "src": "scan",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 1,
+         "cross_site_action": 1,
+         "positioned_on_top": 1,
+         "third_party_inserted": 1
+        },
+        "score": 0.75,
+        "decision": "neutralise",
+        "element": "IFRAME af8a427e59d5d284f542656152862a55.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+        "page": "https://www.aol.com/",
+        "ts": 5449
+       }
+      ],
+      "costs": [
+       1
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 466,
+   "domain": "hostgator.com",
+   "ok": true,
+   "home": "https://www.hostgator.com/",
+   "links": [
+    {
+     "raw": "/checkout/",
+     "href": "https://www.hostgator.com/checkout/",
+     "text": "shopping_cart\n0"
+    },
+    {
+     "raw": "https://www.hostgator.com/pricing",
+     "href": "https://www.hostgator.com/pricing",
+     "text": "View Pricing"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3166.399999999907,
+     "dcl": 747.5,
+     "heapMB": 31.706924438476562,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 1071.5750000001863,
+     "dcl": 166.9550000000745,
+     "heapMB": 16.756824493408203,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    },
+    {
+     "load": 400.46999999973923,
+     "dcl": 135.95000000018626,
+     "heapMB": 14.994293212890625,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "mCig": [
+    {
+     "load": 3289.100000000093,
+     "dcl": 519.1000000000931,
+     "heapMB": 34.76488494873047,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 1067.7949999999255,
+     "dcl": 297.47500000009313,
+     "heapMB": 16.85519790649414,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    },
+    {
+     "load": 592.1350000002421,
+     "dcl": 207.68000000016764,
+     "heapMB": 14.642826080322266,
+     "scriptSec": 0,
+     "taskSec": 0.000014
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/checkout/",
+      "href": "https://www.hostgator.com/checkout/",
+      "text": "shopping_cart\n0"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.hostgator.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.hostgator.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://www.hostgator.com/pricing",
+      "href": "https://www.hostgator.com/pricing",
+      "text": "View Pricing"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.hostgator.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://www.hostgator.com/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 467,
+   "domain": "g.page",
+   "ok": true,
+   "home": "https://business.google.com/en-all/business-profile/?ppsrc=GPDA2",
+   "links": [
+    {
+     "raw": "https://business.google.com/en-all/",
+     "href": "https://business.google.com/en-all/",
+     "text": "Google Business"
+    },
+    {
+     "raw": "https://business.google.com/en-all/business-profile/",
+     "href": "https://business.google.com/en-all/business-profile/",
+     "text": "Google Business Profile"
+    },
+    {
+     "raw": "https://business.google.com/en-all/business-profile/retail/",
+     "href": "https://business.google.com/en-all/business-profile/retail/",
+     "text": "Retail"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 3281.7999999998137,
+     "dcl": 2104.899999999907,
+     "heapMB": 44.87540817260742,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 2753.5,
+     "dcl": 801.1999999997206,
+     "heapMB": 25.302425384521484,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 1037.6000000000931,
+     "dcl": 494.90000000037253,
+     "heapMB": 35.088172912597656,
+     "scriptSec": 0,
+     "taskSec": 0.000019
+    }
+   ],
+   "mCig": [
+    {
+     "load": 3507.600000000093,
+     "dcl": 1362.1000000000931,
+     "heapMB": 25.377262115478516,
+     "scriptSec": 0,
+     "taskSec": 0.000015
+    },
+    {
+     "load": 2041.3000000002794,
+     "dcl": 960.2000000001863,
+     "heapMB": 40.60195541381836,
+     "scriptSec": 0,
+     "taskSec": 0.00002
+    },
+    {
+     "load": 1522.1000000000931,
+     "dcl": 628.6999999997206,
+     "heapMB": 29.49663543701172,
+     "scriptSec": 0,
+     "taskSec": 0.000017
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "https://business.google.com/en-all/",
+      "href": "https://business.google.com/en-all/",
+      "text": "Google Business"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://business.google.com/en-all/business-profile/?ppsrc=GPDA2"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://business.google.com/en-all/business-profile/?ppsrc=GPDA2"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://business.google.com/en-all/business-profile/",
+      "href": "https://business.google.com/en-all/business-profile/",
+      "text": "Google Business Profile"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://business.google.com/en-all/business-profile/?ppsrc=GPDA2"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://business.google.com/en-all/business-profile/?ppsrc=GPDA2"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://business.google.com/en-all/business-profile/retail/",
+      "href": "https://business.google.com/en-all/business-profile/retail/",
+      "text": "Retail"
+     },
+     "none": {
+      "clickedOk": false,
+      "finals": [
+       "https://business.google.com/en-all/business-profile/?ppsrc=GPDA2"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": false,
+      "finals": [
+       "https://business.google.com/en-all/business-profile/?ppsrc=GPDA2"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 471,
+   "domain": "trendmicro.com",
+   "ok": true,
+   "home": "https://www.trendmicro.com/en_us/business.html",
+   "links": [
+    {
+     "raw": "/en_us/forHome.html",
+     "href": "https://www.trendmicro.com/en_us/forHome.html",
+     "text": "Looking for home security solutions?"
+    },
+    {
+     "raw": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html",
+     "href": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html",
+     "text": "Under Attack?"
+    },
+    {
+     "raw": "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security",
+     "href": "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security",
+     "text": "Learn more"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 5444,
+     "dcl": 2164.2000000001863,
+     "heapMB": 44.53288269042969,
+     "scriptSec": 0,
+     "taskSec": 0.000027
+    },
+    {
+     "load": 2419.899999999907,
+     "dcl": 326.60000000009313,
+     "heapMB": 36.07283020019531,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 2300.2999999998137,
+     "dcl": 438.39999999990687,
+     "heapMB": 48.40885925292969,
+     "scriptSec": 0.000288,
+     "taskSec": 0.000468
+    }
+   ],
+   "mCig": [
+    {
+     "load": 3810.6999999997206,
+     "dcl": 1547.2999999998137,
+     "heapMB": 42.468257904052734,
+     "scriptSec": 0,
+     "taskSec": 0.000029
+    },
+    {
+     "load": 2527.899999999907,
+     "dcl": 574.3999999999069,
+     "heapMB": 37.534690856933594,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 2032.6000000000931,
+     "dcl": 508.79999999981374,
+     "heapMB": 43.55903244018555,
+     "scriptSec": 0,
+     "taskSec": 0.000011
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "/en_us/forHome.html",
+      "href": "https://www.trendmicro.com/en_us/forHome.html",
+      "text": "Looking for home security solutions?"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.trendmicro.com/en_us/forHome.html"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.trendmicro.com/en_us/forHome.html"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A",
+        "page": "https://www.trendmicro.com/en_us/business.html",
+        "ts": 4886
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.trendmicro.com/en_us/forHome.html",
+        "current": "https://www.trendmicro.com/en_us/forHome.html",
+        "writer": null,
+        "page": "https://www.trendmicro.com/en_us/business.html",
+        "ts": 4904
+       }
+      ],
+      "costs": [
+       2.6
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html",
+      "href": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html",
+      "text": "Under Attack?"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://resources.trendaisecurity.com/GLB-Under-Attack-Form.html?_gl=1*pzs2dg*_gcl_au*MjA4Mjg5MjI3Mi4xNzk2ODkyMTA4*_ga*NDY2MTgyNTY3LjE3OTY4OTIxMDg.*_ga_J4XSRG212B*czE3OTY4OTIxMDkkbzEkZzEkdDE3OTY4OTIxNTckajEyJGwwJGgxNDUyMDUzNzA0*_ga_4ZVKMRSC6W*czE3OTY4OTIxMTIkbzEkZzAkdDE3OTY4OTIxNDckajI1JGwwJGgw"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://resources.trendaisecurity.com/GLB-Under-Attack-Form.html?_gl=1*14tcky0*_gcl_au*NzI2MzkwMjUyLjE3OTY4OTIxMTU.*_ga*MTUwMTMzOTcxMS4xNzk2ODkyMTE1*_ga_J4XSRG212B*czE3OTY4OTIxMTUkbzEkZzEkdDE3OTY4OTIxNjYkajkkbDAkaDc2OTQ2MDc3Mw..*_ga_4ZVKMRSC6W*czE3OTY4OTIxMTkkbzEkZzAkdDE3OTY4OTIxNTMkajI2JGwwJGgw"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A.under-attack-link",
+        "page": "https://www.trendmicro.com/en_us/business.html",
+        "ts": 4999
+       },
+       {
+        "module": "H",
+        "src": "write",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.647,
+        "decision": "warn",
+        "original": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html",
+        "current": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html?_gl=1*14tcky0*_gcl_au*NzI2MzkwMjUyLjE3OTY4OTIxMTU.*_ga*MTUwMTMzOTcxMS4xNzk2ODkyMTE1*_ga_J4XSRG212B*czE3OTY4OTIxMTUkbzEkZzEkdDE3OTY4OTIxNjYkajkkbDAkaDc2OTQ2MDc3Mw..*_ga_4ZVKMRSC6W*czE3OTY4OTIxMTkkbzEkZzAkdDE3OTY4OTIxNTMkajI2JGwwJGgw",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-J4XSRG212B&cx=c&gtm=4e6c81",
+        "page": "https://www.trendmicro.com/en_us/business.html",
+        "ts": 5011
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.647,
+        "decision": "warn",
+        "original": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html",
+        "current": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html?_gl=1*14tcky0*_gcl_au*NzI2MzkwMjUyLjE3OTY4OTIxMTU.*_ga*MTUwMTMzOTcxMS4xNzk2ODkyMTE1*_ga_J4XSRG212B*czE3OTY4OTIxMTUkbzEkZzEkdDE3OTY4OTIxNjYkajkkbDAkaDc2OTQ2MDc3Mw..*_ga_4ZVKMRSC6W*czE3OTY4OTIxMTkkbzEkZzAkdDE3OTY4OTIxNTMkajI2JGwwJGgw",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-J4XSRG212B&cx=c&gtm=4e6c81",
+        "page": "https://www.trendmicro.com/en_us/business.html",
+        "ts": 5015
+       },
+       {
+        "module": "H",
+        "src": "navigate",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.647,
+        "decision": "warn",
+        "original": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html",
+        "current": "https://resources.trendmicro.com/GLB-Under-Attack-Form.html?_gl=1*14tcky0*_gcl_au*NzI2MzkwMjUyLjE3OTY4OTIxMTU.*_ga*MTUwMTMzOTcxMS4xNzk2ODkyMTE1*_ga_J4XSRG212B*czE3OTY4OTIxMTUkbzEkZzEkdDE3OTY4OTIxNjYkajkkbDAkaDc2OTQ2MDc3Mw..*_ga_4ZVKMRSC6W*czE3OTY4OTIxMTkkbzEkZzAkdDE3OTY4OTIxNTMkajI2JGwwJGgw",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-J4XSRG212B&cx=c&gtm=4e6c81",
+        "page": "https://www.trendmicro.com/en_us/business.html",
+        "ts": 5107
+       }
+      ],
+      "costs": [
+       3.3
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security",
+      "href": "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security",
+      "text": "Learn more"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.trendmicro.com/en_us/business.html",
+       "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security?_gl=1*pwioxo*_gcl_au*MjA4Mjg5MjI3Mi4xNzk2ODkyMTA4*_ga*NDY2MTgyNTY3LjE3OTY4OTIxMDg.*_ga_J4XSRG212B*czE3OTY4OTIxMDkkbzEkZzEkdDE3OTY4OTIxNzQkajYwJGwwJGgxNDUyMDUzNzA0*_ga_4ZVKMRSC6W*czE3OTY4OTIxMTIkbzEkZzAkdDE3OTY4OTIxNjIkajEwJGwwJGgw"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.trendmicro.com/en_us/business.html",
+       "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security?_gl=1*wa2g3w*_gcl_au*NzI2MzkwMjUyLjE3OTY4OTIxMTU.*_ga*MTUwMTMzOTcxMS4xNzk2ODkyMTE1*_ga_J4XSRG212B*czE3OTY4OTIxMTUkbzEkZzEkdDE3OTY4OTIxODIkajYwJGwwJGg3Njk0NjA3NzM.*_ga_4ZVKMRSC6W*czE3OTY4OTIxMTkkbzEkZzAkdDE3OTY4OTIxNzEkajgkbDAkaDA."
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 1,
+         "positioned_on_top": 0,
+         "third_party_inserted": 1
+        },
+        "score": 0.5,
+        "decision": "allow",
+        "element": "A#s1a-btn-learn-more-anthropic-010546.button",
+        "page": "https://www.trendmicro.com/en_us/business.html",
+        "ts": 4593
+       },
+       {
+        "module": "H",
+        "src": "write",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.647,
+        "decision": "warn",
+        "original": "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security",
+        "current": "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security?_gl=1*wa2g3w*_gcl_au*NzI2MzkwMjUyLjE3OTY4OTIxMTU.*_ga*MTUwMTMzOTcxMS4xNzk2ODkyMTE1*_ga_J4XSRG212B*czE3OTY4OTIxMTUkbzEkZzEkdDE3OTY4OTIxODIkajYwJGwwJGg3Njk0NjA3NzM.*_ga_4ZVKMRSC6W*czE3OTY4OTIxMTkkbzEkZzAkdDE3OTY4OTIxNzEkajgkbDAkaDA.",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-J4XSRG212B&cx=c&gtm=4e6c81",
+        "page": "https://www.trendmicro.com/en_us/business.html",
+        "ts": 4615
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 1,
+         "cross_site": 0,
+         "third_party_writer": 1,
+         "post_load": 1,
+         "click_time": 1,
+         "wraps_original": 1,
+         "element_swap": 0
+        },
+        "score": 0.647,
+        "decision": "warn",
+        "original": "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security",
+        "current": "https://newsroom.trendmicro.com/2026-04-15-TrendAI-TM-Partners-with-Anthropic-to-Extend-Leadership-in-AI-Security?_gl=1*wa2g3w*_gcl_au*NzI2MzkwMjUyLjE3OTY4OTIxMTU.*_ga*MTUwMTMzOTcxMS4xNzk2ODkyMTE1*_ga_J4XSRG212B*czE3OTY4OTIxMTUkbzEkZzEkdDE3OTY4OTIxODIkajYwJGwwJGg3Njk0NjA3NzM.*_ga_4ZVKMRSC6W*czE3OTY4OTIxMTkkbzEkZzAkdDE3OTY4OTIxNzEkajgkbDAkaDA.",
+        "writer": "https://www.googletagmanager.com/gtag/js?id=G-J4XSRG212B&cx=c&gtm=4e6c81",
+        "page": "https://www.trendmicro.com/en_us/business.html",
+        "ts": 4619
+       }
+      ],
+      "costs": [
+       5.9
+      ]
+     },
+     "same": true
+    }
+   ]
+  },
+  {
+   "rank": 473,
+   "domain": "mi.com",
+   "ok": true,
+   "home": "https://www.mi.com/us/",
+   "links": [
+    {
+     "raw": "//www.mi.com/us/wearables/",
+     "href": "https://www.mi.com/us/wearables/",
+     "text": "Wearables"
+    },
+    {
+     "raw": "//www.mi.com/us/smart-home/",
+     "href": "https://www.mi.com/us/smart-home/",
+     "text": "Smart Home"
+    },
+    {
+     "raw": "//www.mi.com/us/life-style/",
+     "href": "https://www.mi.com/us/life-style/",
+     "text": "Lifestyle"
+    }
+   ],
+   "mNone": [
+    {
+     "load": 9717.899999999907,
+     "dcl": 3842.2999999998137,
+     "heapMB": 125.76361465454102,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 7376.399999999907,
+     "dcl": 431.70000000018626,
+     "heapMB": 120.5676383972168,
+     "scriptSec": 0,
+     "taskSec": 0.000021
+    },
+    {
+     "load": 5713.0999999996275,
+     "dcl": 337.59999999962747,
+     "heapMB": 120.06736373901367,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    }
+   ],
+   "mCig": [
+    {
+     "load": 9431.5,
+     "dcl": 1896.1000000000931,
+     "heapMB": 139.8958740234375,
+     "scriptSec": 0,
+     "taskSec": 0.000016
+    },
+    {
+     "load": 7812.600000000093,
+     "dcl": 345.6999999997206,
+     "heapMB": 104.25862503051758,
+     "scriptSec": 0,
+     "taskSec": 0.000023
+    },
+    {
+     "load": 6870.5,
+     "dcl": 409.6999999997206,
+     "heapMB": 105.04595184326172,
+     "scriptSec": 0,
+     "taskSec": 0.000013
+    }
+   ],
+   "homeCig": [],
+   "clicks": [
+    {
+     "link": {
+      "raw": "//www.mi.com/us/wearables/",
+      "href": "https://www.mi.com/us/wearables/",
+      "text": "Wearables"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.mi.com/us/wearables/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.mi.com/us/wearables/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "SPAN",
+        "page": "https://www.mi.com/us/",
+        "ts": 7980
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.mi.com/us/wearables/",
+        "current": "https://www.mi.com/us/wearables/",
+        "writer": null,
+        "page": "https://www.mi.com/us/",
+        "ts": 7989
+       }
+      ],
+      "costs": [
+       2.7
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "//www.mi.com/us/smart-home/",
+      "href": "https://www.mi.com/us/smart-home/",
+      "text": "Smart Home"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.mi.com/us/smart-home/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.mi.com/us/smart-home/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "SPAN",
+        "page": "https://www.mi.com/us/",
+        "ts": 7095
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.mi.com/us/smart-home/",
+        "current": "https://www.mi.com/us/smart-home/",
+        "writer": null,
+        "page": "https://www.mi.com/us/",
+        "ts": 7098
+       }
+      ],
+      "costs": [
+       2.1
+      ]
+     },
+     "same": true
+    },
+    {
+     "link": {
+      "raw": "//www.mi.com/us/life-style/",
+      "href": "https://www.mi.com/us/life-style/",
+      "text": "Lifestyle"
+     },
+     "none": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.mi.com/us/life-style/"
+      ],
+      "cig": [],
+      "costs": []
+     },
+     "cig": {
+      "clickedOk": true,
+      "finals": [
+       "https://www.mi.com/us/life-style/"
+      ],
+      "cig": [
+       {
+        "module": "V",
+        "src": "click",
+        "features": {
+         "low_opacity": 0,
+         "no_visible_content": 0,
+         "covers_interactive": 0,
+         "cross_site_action": 0,
+         "positioned_on_top": 0,
+         "third_party_inserted": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "element": "SPAN",
+        "page": "https://www.mi.com/us/",
+        "ts": 8198
+       },
+       {
+        "module": "H",
+        "src": "click",
+        "features": {
+         "href_changed": 0,
+         "cross_site": 0,
+         "third_party_writer": 0,
+         "post_load": 0,
+         "click_time": 0,
+         "wraps_original": 0,
+         "element_swap": 0
+        },
+        "score": 0,
+        "decision": "allow",
+        "original": "https://www.mi.com/us/life-style/",
+        "current": "https://www.mi.com/us/life-style/",
+        "writer": null,
+        "page": "https://www.mi.com/us/",
+        "ts": 8200
+       }
+      ],
+      "costs": [
+       15
+      ]
+     },
+     "same": true
+    }
+   ]
+  }
+ ]
+}

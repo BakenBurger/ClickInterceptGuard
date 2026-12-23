@@ -6,7 +6,7 @@ from your answers and puts the automated result next to it) and "How to test" (t
 
 | File | What it is |
 |---|---|
-| `manual-test-30-v2.xlsx` | The sheet used for the manual test (30 links, also listed in `data/manual30-links.csv`). The final filled copy with the 7:3 weights is the one on the PC; the poster's manual vs automated table comes from it. |
+| `manual-test-30-v2.xlsx` | The sheet used for the manual test (30 links, also listed in `data/site-lists/manual30-links.csv`). The final filled copy with the 7:3 weights is the one on the PC; the poster's manual vs automated table comes from it. |
 | `manual-test-30-v2-OLDWEIGHTS-result.xlsx` | First pass of the same sheet, filled while the extension still had the OLD (pre-7:3) weights by mistake. Kept for the record; do not quote it. |
 | `manual-test-30.xlsx` | Blank first version of the sheet. |
 
@@ -23,8 +23,8 @@ from your answers and puts the automated result next to it) and "How to test" (t
 `eval/clicktruth.mjs` does the same 30 clicks automatically, and `eval/compare_manual.py` compares the two row by row:
 
 ```
-node eval/clicktruth.mjs --list data/manual30-links.csv --name manual30
-python eval/compare_manual.py <your filled sheet>.xlsx results/clicktruth/manual30/clicks.csv
+node eval/clicktruth.mjs --list data/site-lists/manual30-links.csv --name manual30
+python eval/compare_manual.py <your filled sheet>.xlsx results/4-click-check/manual30/clicks.csv
 ```
 
-A cloud run of the same 30 links is already in `results/clicktruth/manual30-cloud/` (`MANUAL-VS-AUTO.md` = the comparison).
+A cloud run of the same 30 links is already in `results/4-click-check/manual30-cloud/` (`MANUAL-VS-AUTO.md` = the comparison).

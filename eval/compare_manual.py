@@ -1,7 +1,7 @@
 """Compare the manual check with the automated click-truth check on the SAME links, row by row.
 
-Usage:  python eval/compare_manual.py <filled manual sheet .xlsx> results/clicktruth/manual30/clicks.csv
-        (the automated run: node eval/clicktruth.mjs --list data/manual30-links.csv --name manual30)
+Usage:  python eval/compare_manual.py <filled manual sheet .xlsx> results/4-click-check/manual30/clicks.csv
+        (the automated run: node eval/clicktruth.mjs --list data/site-lists/manual30-links.csv --name manual30)
 
 Both sides use the same definitions (the strict ones):
   truth (hijack)  = an ad / other-site tab or redirect appeared WITHOUT the extension
@@ -9,7 +9,7 @@ Both sides use the same definitions (the strict ones):
 Prints the agreement of the two truth labels (count and Cohen's kappa), the agreement of the flagged
 column, both confusion matrices with precision / recall / F1 / FPR / FNR, and every row where they
 disagree with the path of the automated evidence (screenshots, URL chain, extension log) for that row.
-Writes results/clicktruth/manual30/MANUAL-VS-AUTO.md next to the CSV.
+Writes results/4-click-check/manual30/MANUAL-VS-AUTO.md next to the CSV.
 """
 import csv, os, sys
 import openpyxl

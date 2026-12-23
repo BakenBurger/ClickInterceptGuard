@@ -19,15 +19,15 @@
 //   5. one CSV row per click (TP/FP/FN/TN) and a summary with precision, recall, F1, FPR, FNR.
 //
 // Two modes:
-//   Real websites:   node eval/clicktruth.mjs --list results/split73/sites-200.csv [--k 3] [--n 200]
+//   Real websites:   node eval/clicktruth.mjs --list results/3-real-websites/sites-200.csv [--k 3] [--n 200]
 //   Generated pages: node eval/clicktruth.mjs --bench test|pilot|all
 //                    (the 240 self-built pages; their correct label is known by construction, so this
 //                     measures how often the automatic truth label agrees with it)
 //   One fixed link per row (e.g. the 30-site manual test): a CSV with columns id,site,group,home,link,link_text
-//                    node eval/clicktruth.mjs --list data/manual30-links.csv --name manual30
+//                    node eval/clicktruth.mjs --list data/site-lists/manual30-links.csv --name manual30
 //                    (if a given link is no longer on the home page, the largest same-site link is clicked instead
 //                     and the row says so in "substituted_for"; --no-substitute turns this off)
-// Common options:   --config results/split73/config.json  --out results/clicktruth/<name>  --wait 6000
+// Common options:   --config results/1-weights-and-gates/config.json  --out results/4-click-check/<name>  --wait 6000
 //                   --headed (watch it run)  --no-shots (skip screenshots)  --only Hd1,Ed (bench filter)
 //
 // Each click is run twice (without, then with TruthClick), each time in a FRESH browser profile,
@@ -50,9 +50,9 @@ const K = Number(args.k || 3), N = Number(args.n || 10000);
 const WAIT = Number(args.wait || (BENCH ? 2500 : 6000));
 const PRE = BENCH ? 1200 : 3500;
 const SHOTS = !args['no-shots'];
-const CONFIG = path.resolve(args.config || path.join(ROOT, 'results', 'split73', 'config.json'));
+const CONFIG = path.resolve(args.config || path.join(ROOT, 'results', '1-weights-and-gates', 'config.json'));
 const NAME = args.name || (BENCH ? `bench-${BENCH}` : path.basename(String(args.list)).replace(/\.csv$/, ''));
-const OUT = path.resolve(args.out || path.join(ROOT, 'results', 'clicktruth', NAME));
+const OUT = path.resolve(args.out || path.join(ROOT, 'results', '4-click-check', NAME));
 const CHROME = process.env.CHROME || (process.platform === 'win32' ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : '/usr/bin/google-chrome');
 const PORT = Number(args.port || 8080);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

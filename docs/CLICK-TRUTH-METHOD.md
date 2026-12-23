@@ -2,7 +2,7 @@
 
 *Method write-up for the final report. Code: `eval/clicktruth.mjs` (automated click-truth check),
 `eval/compare_manual.py` (manual vs automated), `extension/hook.js` (TruthClick), `eval/calibrate.py` +
-`eval/calibrate_split.py` (grid search). Weights in use: `results/split73/config.json`.*
+`eval/calibrate_split.py` (grid search). Weights in use: `results/1-weights-and-gates/config.json`.*
 
 ---
 
@@ -46,7 +46,7 @@ flowchart LR
 
 ## 2. How links are chosen and clicked
 
-**Sites.** Real sites come from a CSV list (`site,type` or `site,group` columns, e.g. `results/split73/sites-200.csv`:
+**Sites.** Real sites come from a CSV list (`site,type` or `site,group` columns, e.g. `results/3-real-websites/sites-200.csv`:
 42 high-risk + 158 mainstream sites). The script refuses any domain that matches an adult-content keyword list,
 because no adult site may be used in any run. Generated pages come from the local benchmark server
 (`bench/server.mjs`, 240 pages).
@@ -61,7 +61,7 @@ waits 3.5 s, so that late scripts have run, and then picks up to *k* = 3 links t
 | Visible: at least 30 × 15 px, fully inside the viewport, below the top bar | A real user could see and click it |
 | Largest first (e.g. video thumbnails, article cards) | These are the main-content links that ad scripts target |
 
-For the 30-site manual test the link is fixed instead (`data/manual30-links.csv`, the same link the
+For the 30-site manual test the link is fixed instead (`data/site-lists/manual30-links.csv`, the same link the
 person clicked by hand), so the two checks compare exactly the same clicks.
 
 **Original href.** The script adds a small recorder to every page. It runs before any page script and
@@ -228,7 +228,7 @@ data is the real-website evaluation (sections 2–3), which plays no part in cho
 
 **Step 1: log the indicators.** Each training page is clicked with TruthClick in *log-only* mode (it
 scores but never blocks), so the indicator vector **x** of every event is recorded
-(`results/bench-cig-log-*.json`).
+(`results/2-generated-pages/bench-cig-log-*.json`).
 
 **Step 2: grid search, per module.**
 
@@ -269,7 +269,7 @@ sampled at random. The search is in `eval/calibrate.py`, `grid_search()`.
 | Strongest single indicator per module | 1.000 | 0.735 | 0.848 | 0.000 | 0.868 |
 
 The weighted version is best on data it was not tuned on, which is the evidence that the weights are
-"correct" in the sense that they generalise. Supporting checks (`results/split73/SPLIT73-RESULTS.md`):
+"correct" in the sense that they generalise. Supporting checks (`results/1-weights-and-gates/SPLIT73-RESULTS.md`):
 
 - **Threshold sensitivity**: F1 is 0.903 for τ_act between 0.55 and 0.60. It falls to 0.807 above 0.65,
   and FPR jumps to 13 % at 0.50. So 0.55 sits on a stable plateau and is not a lucky single point.
@@ -353,7 +353,7 @@ is known before any test is run. Running the automated truth check on all 240 pa
 (`node eval/clicktruth.mjs --bench all`) and comparing its label with the designed label measures the
 **accuracy of the truth labeller itself**:
 
-Result (run on 11 Dec 2026, all 240 pages, `results/clicktruth/bench-all/`; the evidence folders are zipped there as `evidence-H.zip`, `evidence-E.zip` and `evidence-V.zip`):
+Result (run on 11 Dec 2026, all 240 pages, `results/4-click-check/bench-all/`; the evidence folders are zipped there as `evidence-H.zip`, `evidence-E.zip` and `evidence-V.zip`):
 
 | | Automatic label: hijack | Automatic label: clean |
 |---|---|---|
@@ -384,14 +384,14 @@ features), so the agreement confirms the reported F1. Against the *automatic* la
 let through.
 
 **(2) Real-site labels come from recorded URLs, with evidence for every click.** For every click,
-`results/clicktruth/<run>/evidence/<site>/c<i>.json` holds the original href, the href at click time, the
+`results/4-click-check/<run>/evidence/<site>/c<i>.json` holds the original href, the href at click time, the
 final URL and full redirect chain of every tab in both visits, and every TruthClick log line (indicators,
 score, the formula with numbers, and the decision). Next to it are screenshots: `c<i>-without-0-before.png`,
 `c<i>-without-1-after-tab<N>.png`, and the same for `with`. Anyone can open a row of `clicks.csv`, follow its
 `evidence_file`, and see the third-party URL in the screenshot of the new tab.
 
 **(3) The automated check agrees with an independent manual check on the same links.** The 30-site manual
-test (same links, `data/manual30-links.csv`) was done by hand in a separate browser. `eval/compare_manual.py`
+test (same links, `data/site-lists/manual30-links.csv`) was done by hand in a separate browser. `eval/compare_manual.py`
 puts the two side by side, row by row. It reports the agreement of the truth labels (count and Cohen's
 kappa), the agreement of the "extension flagged" column, both sets of metrics, and every disagreeing row with
 its evidence file. Pop-up ads rotate and often fire once per visitor, so two separate visits will not agree
@@ -400,14 +400,14 @@ perfectly. The disagreeing rows are listed so that each one can be explained fro
 F1 0.533.)
 
 First run of the new script on these links (11 Dec 2026, from a cloud machine, not the PC used for the
-manual test, so the ads served can differ; `results/clicktruth/manual30-cloud/MANUAL-VS-AUTO.md`):
+manual test, so the ads served can differ; `results/4-click-check/manual30-cloud/MANUAL-VS-AUTO.md`):
 26 links compared. Three home-page links had rolled off and were replaced by another link, so they are left
 out, and manwa.me redirected the cloud machine to google.com. **Truth labels agree on 21/26 (Cohen's
 kappa 0.50).** The extension's flag agrees on 20/26. On the 26 compared links: manual F1 0.824, automated
 F1 0.800. In four of the five truth disagreements the person saw an ad that the automated visit did not
 trigger, which is what ad rotation predicts. Re-run on the PC used for the manual test for the number to
 report:
-`node eval/clicktruth.mjs --list data/manual30-links.csv --name manual30`, then `compare_manual.py`.
+`node eval/clicktruth.mjs --list data/site-lists/manual30-links.csv --name manual30`, then `compare_manual.py`.
 
 Home pages change, so a link from the manual sheet may no longer be on the page. When that happens, the
 script clicks the largest same-site link instead and fills the `substituted_for` column. `compare_manual.py`
@@ -415,7 +415,7 @@ leaves those rows out, because they are not the same click. Every link that cann
 `not-clicked.csv` with the reason, plus a screenshot (`*-link-not-clickable.png`).
 
 **(4) Reproducibility.** Everything is a script with fixed inputs: the site list, `data/split73.json`
-(seed 2026), the frozen `results/split73/config.json`, and the same `hook.js` the extension ships.
+(seed 2026), the frozen `results/1-weights-and-gates/config.json`, and the same `hook.js` the extension ships.
 Re-running `node eval/clicktruth.mjs …` regenerates the CSV, the summary and the evidence. The generated
 pages are deterministic, so their results repeat exactly. Real sites change their ads, so a rerun gives
 similar but not identical numbers, and the saved evidence records what was seen on the day.
@@ -438,22 +438,22 @@ similar but not identical numbers, and the saved evidence records what was seen 
 
 ```bash
 # real sites (adult domains are refused automatically)
-node eval/clicktruth.mjs --list results/split73/sites-200.csv --k 3 --name sites200
+node eval/clicktruth.mjs --list results/3-real-websites/sites-200.csv --k 3 --name sites200
 # the 30 manual-test links, then compare with the filled manual sheet
-node eval/clicktruth.mjs --list data/manual30-links.csv --name manual30
-python eval/compare_manual.py ..\..\manual-test-30-v2.xlsx results/clicktruth/manual30/clicks.csv
+node eval/clicktruth.mjs --list data/site-lists/manual30-links.csv --name manual30
+python eval/compare_manual.py ..\..\manual-test-30-v2.xlsx results/4-click-check/manual30/clicks.csv
 # generated pages: check the truth labeller against the designed labels (training 168 + validation 72)
 node eval/clicktruth.mjs --bench all
-# options: --headed (watch the browser) --no-shots --wait 6000 --config results/split73/config.json
+# options: --headed (watch the browser) --no-shots --wait 6000 --config results/1-weights-and-gates/config.json
 # faster: run parts in parallel on different ports, then join them
-node eval/clicktruth.mjs --bench all --only Hd,Hb --port 8081 --out results/clicktruth/part1
-node eval/clicktruth.mjs --bench all --only Ed,Eb,Vd,Vb --port 8082 --out results/clicktruth/part2
-node eval/clicktruth.mjs --bench all --merge results/clicktruth/part1,results/clicktruth/part2 --out results/clicktruth/bench-all
+node eval/clicktruth.mjs --bench all --only Hd,Hb --port 8081 --out results/4-click-check/part1
+node eval/clicktruth.mjs --bench all --only Ed,Eb,Vd,Vb --port 8082 --out results/4-click-check/part2
+node eval/clicktruth.mjs --bench all --merge results/4-click-check/part1,results/4-click-check/part2 --out results/4-click-check/bench-all
 ```
 
 A run of all 240 generated pages takes about 40 minutes in one process (about 10 s per page).
 
-Output per run in `results/clicktruth/<name>/`: `clicks.csv` (one row per click), `SUMMARY.md` (metrics),
+Output per run in `results/4-click-check/<name>/`: `clicks.csv` (one row per click), `SUMMARY.md` (metrics),
 `not-clicked.csv` (links that could not be clicked, with the reason), `evidence/` (JSON and screenshots per
 click).
 

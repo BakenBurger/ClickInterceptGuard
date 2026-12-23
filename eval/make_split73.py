@@ -4,7 +4,7 @@ get a 5th pilot variant, so pilot = 168 (80 deceptive, 88 benign) and test = 72 
 Which variants go to pilot is drawn at random per template. Writes data/split73.json."""
 import json, os, random, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-R = os.path.join(ROOT, 'results')
+R = os.path.join(ROOT, 'results', '2-generated-pages')
 pages = json.load(open(f'{R}/bench-cig-log-pilot.json'))['results'] + json.load(open(f'{R}/bench-cig-log-test.json'))['results']
 tmpl = {}
 for p in pages: tmpl[p['template']] = (p['type'], p['label'])

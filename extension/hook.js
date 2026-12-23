@@ -893,7 +893,7 @@
   //   - by itself when a score reaches that module's warn level.
   // It is a "so far" score: E hijacks and click-time rewrites only happen at the click, which the
   // click pipeline above still handles. Nothing here is logged or emitted, and hover is off unless the
-  // config sets it, so evaluation runs (whose config is rebuilt from results/split73/config.json) are unchanged.
+  // config sets it, so evaluation runs (whose config is rebuilt from results/1-weights-and-gates/config.json) are unchanged.
   // In simple words: hold the Alt key over a link or element to see its H/V score so far in a small tooltip.
   // This only DISPLAYS information; it never blocks anything.
   let tipHost = null;

@@ -133,7 +133,7 @@ neutralise. The box becomes click-through and "Play" is clicked for you.
 | Make test pages | `bench/cases.mjs`, `bench/server.mjs` | 240 generated pages (hijacks and honest look-alikes) on fake `*.test` websites. |
 | Collect indicators | `eval/run-bench.mjs --mode cig-log` | Clicks each page with TruthClick in log-only mode and saves every `[CIG]` line. |
 | Choose weights | `eval/calibrate.py` via `eval/calibrate_split.py` | Grid search on the 168 training pages: tries every weight 0–3 and every threshold, keeps best F1 with ≤ 5 % false alarms. |
-| Freeze them | `results/split73/config.json` → `extension/config.js` | The chosen numbers go into the extension and are not changed again. |
+| Freeze them | `results/1-weights-and-gates/config.json` → `extension/config.js` | The chosen numbers go into the extension and are not changed again. |
 | Test | `eval/run-bench.mjs --mode cig`, `eval/clicktruth.mjs` | Validation pages, then real normal and ad-heavy websites: click each link without and with TruthClick and compare. |
 
 How the test scripts "see" TruthClick's decisions: every scored event is printed in the browser console as

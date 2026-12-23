@@ -1,9 +1,9 @@
 # IN SIMPLE WORDS: calibrate.py was first written for a different train/test split. The supervisor asked for a
 # 7:3 split (168 training pages, 72 validation pages). This file runs calibrate.py WITHOUT changing it:
 # it loads all 240 logged pages, re-divides them using data/split73.json, swaps in this new 'load' function,
-# and writes the results into results/split73/ (config.json there = the weights now used by the extension).
+# and writes the results into results/1-weights-and-gates/ (config.json there = the weights now used by the extension).
 """Re-run eval/calibrate.py unchanged on a different pilot/test split of the same 240 logged pages.
-Usage: python3 eval/calibrate_split.py data/split73.json results/split73"""
+Usage: python3 eval/calibrate_split.py data/split73.json results/1-weights-and-gates"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import calibrate as C
