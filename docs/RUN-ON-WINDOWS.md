@@ -38,6 +38,7 @@ Tip: use a new `--out` file name when you re-run something, so the files the rep
 | `eval/compare73.mjs` | prints blocked / restored / breakage for run-bench result files (the comparison table) | Node | `node eval/compare73.mjs results/my-cig.json results/my-popupguard.json` (no files = the saved results) |
 | `eval/make_split73.py` | makes the 168 : 72 split (seed 2026) | Python | `python eval/make_split73.py 2026 data/my-split.json` |
 | `eval/calibrate.py` + `calibrate_split.py` | grid search for the weights | Python + numpy | `python eval/calibrate_split.py data/split73.json results/my-calib` (gives the same config.json) |
+| `eval/gate_ablation.py` | detection with and without the gates, why E and V keep one weight, and the 0-3 weight range | Python + numpy | `python eval/gate_ablation.py` (about 1 minute, no browser) |
 | `eval/pick-adsites.mjs` | finds pop-up-ad sites in the Tranco list (HTML only) | Node, internet, `easylist.txt`, `top-1m.csv` | `node eval/pick-adsites.mjs --nonadult --want 10 --out data/my-candidates.csv` |
 | `eval/screen-adheavy-extra.mjs` | stricter screening of more high-risk sites | same as above | `node eval/screen-adheavy-extra.mjs --want 10 --minutes 10 --out data/my-extra.csv` |
 | `eval/adsites.mjs` | real high-risk sites, each click with and without TruthClick | Node, normal Chrome, internet | `node eval/adsites.mjs --list data/split73/sites-adheavy.csv --out results/split73/my-adsites.json` |

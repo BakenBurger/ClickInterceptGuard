@@ -16,6 +16,9 @@ Shared notes so every Claude working on this folder (VS Code, claude.ai project)
 - Precision 0.800, recall 0.632, F1 0.706, FPR 0.012, FNR 0.368 (a block of a known EasyList ad domain counts as a hijack). Strict: F1 0.429, FPR 0.034, FNR 0.538.
 - The older v3.1 numbers (v3.1: 41/42, F1 0.956; removed from the repo) are **superseded**. Don't use them.
 
+## Gate test (added 2026-12-23, for Chapter 3 and 4)
+- `python eval/gate_ablation.py` = detection with and without the E/V gates, ties in the grid search, weight range 0-1 to 0-4. Reads the saved logs only (no browser), about 1 minute. Output: `results/split73/GATE-ABLATION.md` + `gate-ablation.json`. It does not change `config.json`.
+
 ## Manual test
 - Sheet: `..\..\manual-test-30-v2.xlsx` (30 ad-heavy sites, one link each; "Metrics" tab computes manual vs automated).
 - First pass was done with the OLD weights by mistake. The user is redoing the "WITH ext" columns with the 7:3 weights (2026-12-11 evening). Previous answers are saved in the claude.ai project.

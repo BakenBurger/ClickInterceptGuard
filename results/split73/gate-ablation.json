@@ -1,0 +1,464 @@
+{
+ "training_pages": 168,
+ "validation_pages": 72,
+ "versions": {
+  "Gates and weights (current TruthClick)": {
+   "training": {
+    "tp": 62,
+    "fp": 0,
+    "fn": 18,
+    "tn": 88,
+    "precision": 1.0,
+    "recall": 0.775,
+    "f1": 0.8732,
+    "fpr": 0.0,
+    "fnr": 0.225,
+    "accuracy": 0.8929,
+    "auc": 0.947
+   },
+   "validation": {
+    "tp": 28,
+    "fp": 0,
+    "fn": 6,
+    "tn": 38,
+    "precision": 1.0,
+    "recall": 0.8235,
+    "f1": 0.9032,
+    "fpr": 0.0,
+    "fnr": 0.1765,
+    "accuracy": 0.9167,
+    "auc": 0.969
+   }
+  },
+  "Gates only, no weights": {
+   "training": {
+    "tp": 80,
+    "fp": 35,
+    "fn": 0,
+    "tn": 53,
+    "precision": 0.6957,
+    "recall": 1.0,
+    "f1": 0.8205,
+    "fpr": 0.3977,
+    "fnr": 0.0,
+    "accuracy": 0.7917
+   },
+   "validation": {
+    "tp": 34,
+    "fp": 13,
+    "fn": 0,
+    "tn": 25,
+    "precision": 0.7234,
+    "recall": 1.0,
+    "f1": 0.8395,
+    "fpr": 0.3421,
+    "fnr": 0.0,
+    "accuracy": 0.8194
+   }
+  },
+  "Weights only, same weights": {
+   "training": {
+    "tp": 80,
+    "fp": 26,
+    "fn": 0,
+    "tn": 62,
+    "precision": 0.7547,
+    "recall": 1.0,
+    "f1": 0.8602,
+    "fpr": 0.2955,
+    "fnr": 0.0,
+    "accuracy": 0.8452,
+    "auc": 0.8449
+   },
+   "validation": {
+    "tp": 34,
+    "fp": 10,
+    "fn": 0,
+    "tn": 28,
+    "precision": 0.7727,
+    "recall": 1.0,
+    "f1": 0.8718,
+    "fpr": 0.2632,
+    "fnr": 0.0,
+    "accuracy": 0.8611,
+    "auc": 0.8607
+   }
+  },
+  "Weights only, tuned again without gates": {
+   "training": {
+    "tp": 62,
+    "fp": 0,
+    "fn": 18,
+    "tn": 88,
+    "precision": 1.0,
+    "recall": 0.775,
+    "f1": 0.8732,
+    "fpr": 0.0,
+    "fnr": 0.225,
+    "accuracy": 0.8929,
+    "auc": 0.9636
+   },
+   "validation": {
+    "tp": 28,
+    "fp": 0,
+    "fn": 6,
+    "tn": 38,
+    "precision": 1.0,
+    "recall": 0.8235,
+    "f1": 0.9032,
+    "fpr": 0.0,
+    "fnr": 0.1765,
+    "accuracy": 0.9167,
+    "auc": 0.9756
+   }
+  }
+ },
+ "single_weight": {
+  "E": {
+   "with_gate": {
+    "weights": {
+     "w": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    },
+    "best_training_f1": 0.9057,
+    "tied": 2090,
+    "tried": 4095,
+    "fewest_indicators": 1
+   },
+   "without_gate": {
+    "weights": {
+     "w": {
+      "third_party": 1,
+      "cross_site_target": 1,
+      "broad_scope": 2,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "warn": 0.3,
+     "act": 0.75
+    },
+    "best_training_f1": 0.9057,
+    "tied": 1485,
+    "tried": 4095,
+    "fewest_indicators": 2
+   }
+  },
+  "V": {
+   "with_gate": {
+    "weights": {
+     "w": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    },
+    "best_training_f1": 1.0,
+    "tied": 2151,
+    "tried": 4095,
+    "fewest_indicators": 1
+   },
+   "without_gate": {
+    "weights": {
+     "w": {
+      "low_opacity": 0,
+      "no_visible_content": 1,
+      "covers_interactive": 1,
+      "cross_site_action": 2,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "warn": 0.3,
+     "act": 0.75
+    },
+    "best_training_f1": 1.0,
+    "tied": 1914,
+    "tried": 4095,
+    "fewest_indicators": 2
+   }
+  }
+ },
+ "weight_range": {
+  "0 to 1": {
+   "weights": {
+    "H": {
+     "w": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 0,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 1,
+      "element_swap": 1
+     },
+     "warn": 0.3,
+     "act": 0.65
+    },
+    "E": {
+     "w": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    },
+    "V": {
+     "w": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    }
+   },
+   "training": {
+    "tp": 62,
+    "fp": 4,
+    "fn": 18,
+    "tn": 84,
+    "precision": 0.9394,
+    "recall": 0.775,
+    "f1": 0.8493,
+    "fpr": 0.0455,
+    "fnr": 0.225,
+    "accuracy": 0.869,
+    "auc": 0.9396
+   },
+   "validation": {
+    "tp": 28,
+    "fp": 2,
+    "fn": 6,
+    "tn": 36,
+    "precision": 0.9333,
+    "recall": 0.8235,
+    "f1": 0.875,
+    "fpr": 0.0526,
+    "fnr": 0.1765,
+    "accuracy": 0.8889,
+    "auc": 0.9613
+   }
+  },
+  "0 to 2": {
+   "weights": {
+    "H": {
+     "w": {
+      "href_changed": 1,
+      "cross_site": 2,
+      "third_party_writer": 1,
+      "post_load": 2,
+      "click_time": 1,
+      "wraps_original": 1,
+      "element_swap": 2
+     },
+     "warn": 0.3,
+     "act": 0.7
+    },
+    "E": {
+     "w": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    },
+    "V": {
+     "w": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    }
+   },
+   "training": {
+    "tp": 62,
+    "fp": 4,
+    "fn": 18,
+    "tn": 84,
+    "precision": 0.9394,
+    "recall": 0.775,
+    "f1": 0.8493,
+    "fpr": 0.0455,
+    "fnr": 0.225,
+    "accuracy": 0.869,
+    "auc": 0.9445
+   },
+   "validation": {
+    "tp": 28,
+    "fp": 2,
+    "fn": 6,
+    "tn": 36,
+    "precision": 0.9333,
+    "recall": 0.8235,
+    "f1": 0.875,
+    "fpr": 0.0526,
+    "fnr": 0.1765,
+    "accuracy": 0.8889,
+    "auc": 0.9667
+   }
+  },
+  "0 to 3": {
+   "weights": {
+    "H": {
+     "w": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 2,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 1,
+      "element_swap": 3
+     },
+     "warn": 0.3,
+     "act": 0.55
+    },
+    "E": {
+     "w": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    },
+    "V": {
+     "w": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    }
+   },
+   "training": {
+    "tp": 62,
+    "fp": 0,
+    "fn": 18,
+    "tn": 88,
+    "precision": 1.0,
+    "recall": 0.775,
+    "f1": 0.8732,
+    "fpr": 0.0,
+    "fnr": 0.225,
+    "accuracy": 0.8929,
+    "auc": 0.947
+   },
+   "validation": {
+    "tp": 28,
+    "fp": 0,
+    "fn": 6,
+    "tn": 38,
+    "precision": 1.0,
+    "recall": 0.8235,
+    "f1": 0.9032,
+    "fpr": 0.0,
+    "fnr": 0.1765,
+    "accuracy": 0.9167,
+    "auc": 0.969
+   }
+  },
+  "0 to 4": {
+   "weights": {
+    "H": {
+     "w": {
+      "href_changed": 1,
+      "cross_site": 1,
+      "third_party_writer": 2,
+      "post_load": 1,
+      "click_time": 1,
+      "wraps_original": 1,
+      "element_swap": 3
+     },
+     "warn": 0.3,
+     "act": 0.55
+    },
+    "E": {
+     "w": {
+      "third_party": 0,
+      "cross_site_target": 0,
+      "broad_scope": 1,
+      "suppresses_default": 0,
+      "new_window": 0,
+      "deferred": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    },
+    "V": {
+     "w": {
+      "low_opacity": 0,
+      "no_visible_content": 0,
+      "covers_interactive": 0,
+      "cross_site_action": 1,
+      "positioned_on_top": 0,
+      "third_party_inserted": 0
+     },
+     "warn": 0.3,
+     "act": 0.5
+    }
+   },
+   "training": {
+    "tp": 62,
+    "fp": 0,
+    "fn": 18,
+    "tn": 88,
+    "precision": 1.0,
+    "recall": 0.775,
+    "f1": 0.8732,
+    "fpr": 0.0,
+    "fnr": 0.225,
+    "accuracy": 0.8929,
+    "auc": 0.947
+   },
+   "validation": {
+    "tp": 28,
+    "fp": 0,
+    "fn": 6,
+    "tn": 38,
+    "precision": 1.0,
+    "recall": 0.8235,
+    "f1": 0.9032,
+    "fpr": 0.0,
+    "fnr": 0.1765,
+    "accuracy": 0.9167,
+    "auc": 0.969
+   }
+  }
+ }
+}
