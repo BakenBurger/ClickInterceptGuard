@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 let files = process.argv.slice(2);
 if (!files.length) {
-  const dir = path.join(ROOT, 'results', 'split73');
+  const dir = path.join(ROOT, 'results', '2-generated-pages');
   files = ['none', 'cig', 'ubol', 'popupguard', 'popupstrict', 'redirectblocker-on', 'redirectshield-on']
     .map((m) => path.join(dir, `bench-${m}-test73.json`));
 }

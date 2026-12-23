@@ -24,7 +24,7 @@ Added 21 Dec 2026 (user asked to grow the test to 200 sites; high-risk first, th
     used, so that the total is exactly --total sites (default 200).
 
 Usage: python eval/regroup_s73.py <easylist.txt> [--total 200]   (download: https://easylist.to/easylist/easylist.txt)
-Writes results/split73/REGROUPED-S73.md and results/split73/sites-200.csv
+Writes results/3-real-websites/REGROUPED-S73.md and results/3-real-websites/sites-200.csv
 (sites-200.csv = the old sites-114.csv plus the new sites, with the group of every site; column in_poster_run = Y for
 the 114 sites behind the poster)
 """
@@ -32,7 +32,8 @@ import csv, glob, json, os, re, sys
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-R = os.path.join(ROOT, 'results', 'split73')
+R = os.path.join(ROOT, 'results', '3-real-websites')
+RAW = os.path.join(R, 'raw')
 
 HIGH_RISK = set('''liteapks.com naijaprey.tv animevost.org manwa.me katfile.com animesdigital.org animeallstar30.com
 mtl-novel.com klmanga.chat babu88q.com 77w19.com streamruby.com apksum.com mangayi.com smartpelis.tv todaytvseries.one episodebd.com
@@ -108,18 +109,18 @@ def usable_real(s):
 
 # the 114 sites behind the poster (11 Dec 2026 runs)
 for name in ['adsites-s73-adheavy.json', 'adsites-s73-adheavy-extra.json']:
-    for s in json.load(open(os.path.join(R, name), encoding='utf-8'))['sites']: ad_site(s, 'ad-heavy', 'poster (11 Dec)')
-for s in json.load(open(os.path.join(R, 'realsites-s73-normal.json'), encoding='utf-8'))['sites']:
+    for s in json.load(open(os.path.join(RAW, name), encoding='utf-8'))['sites']: ad_site(s, 'ad-heavy', 'poster (11 Dec)')
+for s in json.load(open(os.path.join(RAW, 'realsites-s73-normal.json'), encoding='utf-8'))['sites']:
     if usable_real(s): real_site(s, 'normal', 'poster (11 Dec)')
 n_poster = len(rows)
 
 # new high-risk sites (21 Dec 2026)
-for name in sorted(glob.glob(os.path.join(R, 'adsites-s73-highrisk-batch*.json'))):
+for name in sorted(glob.glob(os.path.join(RAW, 'adsites-s73-highrisk-batch*.json'))):
     for s in json.load(open(name, encoding='utf-8'))['sites']:
         HIGH_RISK.add(s['domain']); ad_site(s, 'new high-risk', 'added 21 Dec')
 # new mainstream sites (21 Dec 2026): first usable ones in Tranco rank order, until the total is TOTAL
 extra = {}
-for name in sorted(glob.glob(os.path.join(R, 'realsites-s73-mainstream-extra-p*.json'))):
+for name in sorted(glob.glob(os.path.join(RAW, 'realsites-s73-mainstream-extra-p*.json'))):
     for s in json.load(open(name, encoding='utf-8'))['sites']:
         if usable_real(s) and s['domain'] not in {r['site'] for r in rows}: extra[s['domain']] = s
 extra = sorted(extra.values(), key=lambda s: s['rank'])

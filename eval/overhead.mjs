@@ -28,7 +28,7 @@ async function measure(ctx, url) {
 const { srv, cases } = await startServer(PORT);
 const pages = cases.filter((c) => c.split === 'test' && c.label === 0);
 const none = await launch('none', null, {}, PORT);
-const cig = await launch('cig', path.join(ROOT, 'results', 'config.json'), {}, PORT);
+const cig = await launch('cig', path.join(ROOT, 'results', '5-overhead', 'config.json'), {}, PORT);
 for (const c of pages.slice(0, 3)) { await measure(none, c.url); await measure(cig, c.url); } // warm-up
 const rows = [];
 for (const c of pages) {
@@ -38,7 +38,7 @@ for (const c of pages) {
   }
 }
 await none.close(); await cig.close(); srv.close();
-fs.writeFileSync(path.join(ROOT, 'results', 'overhead-bench.json'), JSON.stringify({ reps: REPS, pages: pages.length, rows }, null, 1));
+fs.writeFileSync(path.join(ROOT, 'results', '5-overhead', 'overhead-bench.json'), JSON.stringify({ reps: REPS, pages: pages.length, rows }, null, 1));
 const med = (a) => { const s = [...a].sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };
 for (const k of ['load', 'dcl', 'heapMB', 'scriptMs']) {
   const a = rows.filter((r) => r.mode === 'none').map((r) => r[k]); const b = rows.filter((r) => r.mode === 'cig').map((r) => r[k]);

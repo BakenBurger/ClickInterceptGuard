@@ -2,6 +2,15 @@
 
 Shared notes so every Claude working on this folder (VS Code, claude.ai project) stays in sync. Last updated 2026-12-18 by the claude.ai project. Update this file when you change something below.
 
+## Folder move (2026-12-23, user asked; read before using any path below)
+- Files were moved into clearer folders. `START-HERE.md` lists what is where. Contents were not changed, only the paths inside scripts and guides. Older notes below may still use the old paths:
+  - `results/split73/` -> `results/1-weights-and-gates/` (config.json, calibration, gate test), `results/2-generated-pages/` (bench-*.json), `results/3-real-websites/` (sites-200, REGROUPED-S73; raw run files in `raw/`)
+  - `results/bench-cig-log-*.json` -> `results/2-generated-pages/`; `results/clicktruth/` -> `results/4-click-check/`
+  - `results/config.json` (OLD weights, only for overhead.mjs) and `overhead-bench.json` -> `results/5-overhead/`
+  - `results/v1/realsites-a/b/c.json` were put back as `results/6-early-test-42-sites/` (first version: 6 of 42 sites wrongly blocked)
+  - `data/split73/` and `data/manual30-links.csv` -> `data/site-lists/`; `SUBMISSION-README.md` -> `docs/`
+- `eval/` was not split up, because the report names scripts by path (for example `eval/calibrate.py`).
+
 ## Current settings (do not change without the user)
 - **Weights in use: 7:3 pilot/test split**, from `results/split73/config.json`. `extension/config.js` must hold the same H/E/V weights.
 - `extension/config.js` must also keep `"mode": "enforce"`, `"eGate": true`, `"vGate": true` and **`"hover": true`** (this setting turns on the Alt-key info tooltip). Don't regenerate config.js from config.json without adding these back.

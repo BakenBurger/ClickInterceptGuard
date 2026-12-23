@@ -1,4 +1,4 @@
-// Real-world hijack run on ad-heavy sites (site list: data/split73/sites-adheavy.csv, sites-adheavy-extra.csv).
+// Real-world hijack run on ad-heavy sites (site list: data/site-lists/sites-adheavy.csv, sites-adheavy-extra.csv).
 // For each site, up to K visible same-site links (largest first, e.g. video thumbnails) are clicked once
 // WITHOUT and once WITH TruthClick, each time in a fresh browser profile (pop-under networks usually
 // fire once per visitor, so a reused profile would hide them). After each click every tab is classified:
@@ -6,7 +6,7 @@
 //   unwanted  - a page on another site/organisation (pop-up, pop-under or redirect the user did not ask for)
 // The extension is injected into every frame at document start (the same MAIN-world code the extension runs;
 // branded Chrome 137+ ignores --load-extension). Downloads are refused, dialogs dismissed, no logins.
-// Usage: node eval/adsites.mjs [--list data/split73/sites-adheavy.csv] [--n 50] [--k 3] [--out results/split73/adsites-s73-adheavy.json]
+// Usage: node eval/adsites.mjs [--list data/site-lists/sites-adheavy.csv] [--n 50] [--k 3] [--out results/3-real-websites/raw/adsites-s73-adheavy.json]
 import { chromium } from 'playwright-core';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -15,9 +15,9 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = Object.fromEntries(process.argv.slice(2).reduce((a, x, i, arr) => (x.startsWith('--') ? [...a, [x.slice(2), arr[i + 1]]] : a), []));
 const N = Number(args.n || 50), K = Number(args.k || 3);
-const LIST = path.resolve(args.list || path.join(ROOT, 'data', 'split73', 'sites-adheavy.csv'));
-const OUT = path.resolve(args.out || path.join(ROOT, 'results', 'split73', 'adsites-s73-adheavy.json'));
-const CONFIG = path.resolve(args.config || path.join(ROOT, 'results', 'split73', 'config.json'));
+const LIST = path.resolve(args.list || path.join(ROOT, 'data', 'site-lists', 'sites-adheavy.csv'));
+const OUT = path.resolve(args.out || path.join(ROOT, 'results', '3-real-websites', 'raw', 'adsites-s73-adheavy.json'));
+const CONFIG = path.resolve(args.config || path.join(ROOT, 'results', '1-weights-and-gates', 'config.json'));
 const CHROME = process.env.CHROME || (process.platform === 'win32' ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : '/usr/bin/google-chrome');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

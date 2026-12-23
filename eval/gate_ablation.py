@@ -14,7 +14,7 @@
 #   1. With and without the gates (the main result)
 #   2. Why E and V keep only one weight
 #   3. Is 0-3 a good range for the weights?
-# The same tables are saved in results/split73/GATE-ABLATION.md and gate-ablation.json.
+# The same tables are saved in results/1-weights-and-gates/GATE-ABLATION.md and gate-ablation.json.
 #
 # Two things it cannot switch off:
 #   - H needs a changed link. If the link did not change, there is nothing to score.
@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 import calibrate as C
 
-OUT = os.path.join(C.ROOT, 'results', 'split73')
+OUT = os.path.join(C.ROOT, 'results', '1-weights-and-gates')
 MODULES = list(C.FEATS)
 
 
@@ -91,7 +91,7 @@ def row(name, r):
 
 def main():
     print('Working... this takes about 1 minute.', flush=True)
-    current = read('results', 'split73', 'config.json')
+    current = read('results', '1-weights-and-gates', 'config.json')
     res = {'training_pages': len(train), 'validation_pages': len(valid), 'versions': {}, 'single_weight': {}, 'weight_range': {}}
 
     def add(name, train_r, valid_r):
@@ -143,7 +143,7 @@ def main():
     with open(os.path.join(OUT, 'GATE-ABLATION.md'), 'w', encoding='utf-8') as f:
         f.write(text)
     print('\n' + text)
-    print('Saved: results/split73/GATE-ABLATION.md and results/split73/gate-ablation.json')
+    print('Saved: results/1-weights-and-gates/GATE-ABLATION.md and results/1-weights-and-gates/gate-ablation.json')
 
 
 if __name__ == '__main__':

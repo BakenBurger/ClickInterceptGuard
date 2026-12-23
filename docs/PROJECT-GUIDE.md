@@ -66,10 +66,10 @@ Benign twins are important: they prove the extension does **not** block honest b
 |---|---|---|
 | `run-bench.mjs` | Opens each generated page in Chrome (Playwright), clicks the `#goal` link with a real mouse click, records where every tab ends up and TruthClick's log. Modes: `cig-log` (log only, for calibration), `cig` (enforce), `none`, and the 5 comparison extensions. | `results/bench-*.json` |
 | `calibrate.py` | **Grid search**: tries every weight combination (0–3 per indicator) and every threshold, keeps the best F1 with ≤ 5 % false positives on the training pages. Also does ablation and sensitivity on the validation pages. | `config.json`, `calibration.json` |
-| `make_split73.py`, `calibrate_split.py` | Make the 7:3 split (168/72, seed 2026) and run `calibrate.py` on it. | `data/split73.json`, `results/split73/config.json` |
-| `adsites.mjs` | Real **ad-heavy** websites: clicks up to 3 links per site, once without and once with TruthClick, each in a fresh browser. | `results/split73/adsites-*.json` |
-| `realsites.mjs` | Real **normal** websites (`data/split73/sites-normal.csv`): false alarms, page breakage, load time, memory. | `results/split73/realsites-*.json` |
-| `clicktruth.mjs` | The **automated version of the manual check** (asked by Dr Xu). Records the original link, every URL reached, decides the truth label, and saves screenshots as evidence. Fully explained in `docs/CLICK-TRUTH-METHOD.md`. | `results/clicktruth/<name>/` |
+| `make_split73.py`, `calibrate_split.py` | Make the 7:3 split (168/72, seed 2026) and run `calibrate.py` on it. | `data/split73.json`, `results/1-weights-and-gates/config.json` |
+| `adsites.mjs` | Real **ad-heavy** websites: clicks up to 3 links per site, once without and once with TruthClick, each in a fresh browser. | `results/3-real-websites/raw/adsites-*.json` |
+| `realsites.mjs` | Real **normal** websites (`data/site-lists/sites-normal.csv`): false alarms, page breakage, load time, memory. | `results/3-real-websites/raw/realsites-*.json` |
+| `clicktruth.mjs` | The **automated version of the manual check** (asked by Dr Xu). Records the original link, every URL reached, decides the truth label, and saves screenshots as evidence. Fully explained in `docs/CLICK-TRUTH-METHOD.md`. | `results/4-click-check/<name>/` |
 | `compare_manual.py` | Compares your filled manual sheet (xlsx) with `clicktruth.mjs`, row by row (agreement, kappa, both confusion matrices). | `MANUAL-VS-AUTO.md` |
 | `screen-adheavy-extra.mjs` | Find and screen candidate ad-heavy sites (excluded categories and gambling sites removed). | `data/…csv` |
 | `summary_s73_adheavy.py` | Turns the real-website JSON results into the summary table. | `results/split73/SUMMARY-S73-ADHEAVY.md` |
@@ -77,11 +77,11 @@ Benign twins are important: they prove the extension does **not** block honest b
 ### 1.4 `data/` and `results/`
 
 - `data/split73.json` = which of the 240 pages are training (168) and which are validation (72).
-- `data/manual30-links.csv` = the 30 links of the manual test.
+- `data/site-lists/manual30-links.csv` = the 30 links of the manual test.
 - `data/easylist.txt` = public ad-domain list, only used by the evaluation to recognise known ad domains (the extension does **not** use it).
-- `results/split73/` = **the current results** (7:3 weights). `results/split73/config.json` is the weight file in use.
-- `results/bench-cig-log-pilot.json` + `bench-cig-log-test.json` = TruthClick's indicator logs on all 240 generated pages; the grid search reads them.
-- `results/clicktruth/` = the automated click-truth check.
+- `results/1-weights-and-gates/`, `results/2-generated-pages/` and `results/3-real-websites/` = **the current results** (7:3 weights). `results/1-weights-and-gates/config.json` is the weight file in use.
+- `results/2-generated-pages/bench-cig-log-pilot.json` + `bench-cig-log-test.json` = TruthClick's indicator logs on all 240 generated pages; the grid search reads them.
+- `results/4-click-check/` = the automated click-truth check.
 - Old versions (pre-7:3 weights, v1/v2 runs, old figures) were removed from the folder on 2026-12-18; they are still in the git history if ever needed.
 
 ---
@@ -130,7 +130,7 @@ Gate: E is only judged when the navigation **leaves the site** and is not a blan
 **V – transparent overlay (6)**: `low_opacity` (< 0.1), `no_visible_content`, `covers_interactive` (covers a link/button), `cross_site_action` (the click would go to another site), `positioned_on_top`, `third_party_inserted`.
 Gates: V only judges layers the user **cannot see**, that **cover** something clickable.
 
-### 2.3 The weights now in use (`extension/config.js` = `results/split73/config.json`)
+### 2.3 The weights now in use (`extension/config.js` = `results/1-weights-and-gates/config.json`)
 
 | Module | Weights | warn | act |
 |---|---|---|---|
@@ -156,7 +156,7 @@ S = (1+1+2+1+3) / (1+1+2+1+1+1+3) = 8/10 = 0.80 ≥ 0.55 → **neutralise**.
                                                                         ▼
                                   calibrate.py (grid search on 168 training pages)
                                                                         │
-                                         results/split73/config.json ◄──┘  → copied into extension/config.js
+                                         results/1-weights-and-gates/config.json ◄──┘  → copied into extension/config.js
                                                                         │
               run-bench.mjs --mode cig on 72 validation pages ──► F1 0.903 (and comparison extensions)
                                                                         │
@@ -356,7 +356,7 @@ Ad blockers use filter lists and miss unknown domains. Pop-up/redirect blockers 
 ones. TRIDENT (USENIX Sec 2023) needs a modified browser and only blocks. TruthClick is a normal extension, links each
 block to the **click that caused it**, and **restores** the intended action. On the 72 validation pages, the best
 comparison extension (Redirect Shield) blocked 79 % but restored only 21 % and broke 21 % of honest pages;
-TruthClick blocked 82 %, restored 82 % and broke 0 %. *(This comparison is in `results/split73/` and the report, not on the poster.)*
+TruthClick blocked 82 %, restored 82 % and broke 0 %. *(This comparison is in `results/2-generated-pages/` and the report, not on the poster.)*
 
 **Q8. How does it know the original link?**
 It loads at `document_start`, before any page script, and records each link's address when the link first appears

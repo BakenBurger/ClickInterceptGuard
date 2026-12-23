@@ -41,18 +41,18 @@ Tip: use a new `--out` file name when you re-run something, so the files the rep
 | `eval/gate_ablation.py` | detection with and without the gates, why E and V keep one weight, and the 0-3 weight range | Python + numpy | `python eval/gate_ablation.py` (about 1 minute, no browser) |
 | `eval/pick-adsites.mjs` | finds pop-up-ad sites in the Tranco list (HTML only) | Node, internet, `easylist.txt`, `top-1m.csv` | `node eval/pick-adsites.mjs --nonadult --want 10 --out data/my-candidates.csv` |
 | `eval/screen-adheavy-extra.mjs` | stricter screening of more high-risk sites | same as above | `node eval/screen-adheavy-extra.mjs --want 10 --minutes 10 --out data/my-extra.csv` |
-| `eval/adsites.mjs` | real high-risk sites, each click with and without TruthClick | Node, normal Chrome, internet | `node eval/adsites.mjs --list data/split73/sites-adheavy.csv --out results/split73/my-adsites.json` |
-| `eval/realsites.mjs` | mainstream sites: false alarms, breakage | Node, normal Chrome, internet | `node eval/realsites.mjs --domains data/split73/sites-normal.csv --n 50 --k 3 --inject --version s73 --out results/split73/my-realsites.json` |
+| `eval/adsites.mjs` | real high-risk sites, each click with and without TruthClick | Node, normal Chrome, internet | `node eval/adsites.mjs --list data/site-lists/sites-adheavy.csv --out results/3-real-websites/my-adsites.json` |
+| `eval/realsites.mjs` | mainstream sites: false alarms, breakage | Node, normal Chrome, internet | `node eval/realsites.mjs --domains data/site-lists/sites-normal.csv --n 50 --k 3 --inject --version s73 --out results/3-real-websites/my-realsites.json` |
 | `eval/regroup_s73.py` | groups the 200 sites and computes F1, FPR, ... | Python, `easylist.txt` | `python eval/regroup_s73.py data/easylist.txt` |
-| `eval/clicktruth.mjs` | automated version of the manual check, with evidence | Node, normal Chrome | `node eval/clicktruth.mjs --list data/manual30-links.csv --name my-manual30` or `--bench test` |
-| `eval/compare_manual.py` | manual sheet vs automated result | Python + openpyxl | `python eval/compare_manual.py manual-test/manual-test-30-v2-FINAL-result.xlsx results/clicktruth/my-manual30/clicks.csv` |
-| `eval/overhead.mjs` | speed and memory with and without the extension | Chrome for Testing (`$env:CHROME`) | `node eval/overhead.mjs 5` (overwrites results/overhead-bench.json: copy that file somewhere first) |
+| `eval/clicktruth.mjs` | automated version of the manual check, with evidence | Node, normal Chrome | `node eval/clicktruth.mjs --list data/site-lists/manual30-links.csv --name my-manual30` or `--bench test` |
+| `eval/compare_manual.py` | manual sheet vs automated result | Python + openpyxl | `python eval/compare_manual.py manual-test/manual-test-30-v2-FINAL-result.xlsx results/4-click-check/my-manual30/clicks.csv` |
+| `eval/overhead.mjs` | speed and memory with and without the extension | Chrome for Testing (`$env:CHROME`) | `node eval/overhead.mjs 5` (overwrites results/5-overhead/overhead-bench.json: copy that file somewhere first) |
 | `extension/` | the extension itself | Chrome | chrome://extensions > Developer mode > Load unpacked > pick the `extension` folder |
 
 ## What to expect
 
 - Generated pages (`run-bench`, `clicktruth --bench`, `calibrate`, `make_split73`): the same results as the report,
-  because the pages never change. Checked on 21 Dec 2026: the grid search gives exactly `results/split73/config.json`
+  because the pages never change. Checked on 21 Dec 2026: the grid search gives exactly `results/1-weights-and-gates/config.json`
   and the split gives exactly `data/split73.json`.
 - Real websites (`adsites`, `realsites`, `clicktruth --list`, `pick`/`screen`): the method is the same but the numbers
   will differ a little, because websites and their ads change every day.

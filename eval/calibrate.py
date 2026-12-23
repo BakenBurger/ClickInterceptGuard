@@ -11,9 +11,9 @@
 # (The 7:3 split run uses eval/calibrate_split.py, which runs this same file on the 168/72 split.)
 """Calibrate per-module weights and thresholds on the PILOT split, then evaluate variants on the TEST split.
 
-Input : feature logs from the extension in log-only mode (results/bench-cig-log-pilot.json, ...-test.json)
-Output: results/split73/config.json (when run through calibrate_split.py; frozen weights + tau_warn / tau_act, loaded by the extension)
-        results/split73/calibration.json (grid-search details, ablation and sensitivity on the test split)
+Input : feature logs from the extension in log-only mode (results/2-generated-pages/bench-cig-log-pilot.json, ...-test.json)
+Output: results/1-weights-and-gates/config.json (when run through calibrate_split.py; frozen weights + tau_warn / tau_act, loaded by the extension)
+        results/1-weights-and-gates/calibration.json (grid-search details, ablation and sensitivity on the test split)
 
 Score of one event for module m:  S = sum_i w_i x_i / sum_i w_i  (x_i in {0,1}, w_i in {0,1,2,3}).
 Score of a page for module m   :  max over that module's events on the page.
@@ -25,7 +25,7 @@ import itertools, json, sys, os
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RES = os.path.join(ROOT, 'results')
+RES = os.path.join(ROOT, 'results', '2-generated-pages')
 FEATS = {
     'H': ['href_changed', 'cross_site', 'third_party_writer', 'post_load', 'click_time', 'wraps_original', 'element_swap'],
     'E': ['third_party', 'cross_site_target', 'broad_scope', 'suppresses_default', 'new_window', 'deferred'],

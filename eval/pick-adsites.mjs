@@ -1,5 +1,5 @@
 // Restored 2026-12-21 from git history (removed in the 2026-12-17 sync) as the record of how the first 25 ad-heavy
-// sites (data/split73/sites-adheavy.csv) were chosen. They were picked with --nonadult. Always use --nonadult:
+// sites (data/site-lists/sites-adheavy.csv) were chosen. They were picked with --nonadult. Always use --nonadult:
 // adult sites are not allowed in any run. The 39 extra ad-heavy sites came from eval/screen-adheavy-extra.mjs.
 // Picks "ad-heavy" real sites for the real-world hijack run (RQ1 on real sites).
 // Selection rule: walk the Tranco list in rank order, fetch each home page as plain HTML (no JavaScript is run),
