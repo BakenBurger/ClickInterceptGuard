@@ -14,7 +14,6 @@
 | The early test where 6 of 42 websites were wrongly blocked | `results/6-early-test-42-sites/` |
 | How to run every script on Windows | `docs/RUN-ON-WINDOWS.md` |
 | How the code works, in simple English | `docs/HOW-THE-CODE-WORKS.md` |
-| Viva questions and presentation guide | `docs/PROJECT-GUIDE.md` |
 
 ## Folders
 

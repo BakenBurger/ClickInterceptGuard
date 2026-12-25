@@ -1,8 +1,8 @@
 # How the TruthClick code works (plain English)
 
 This is the short, beginner version. It follows **one click** from start to end and names the function
-that does each step, so you can open the file and read the comment above it. For line numbers, the
-presentation script and examiner questions, see `docs/PROJECT-GUIDE.md`.
+that does each step, so you can open the file and read the comment above it. For the results
+and how to run everything, see `README.md`.
 
 Every source file now starts with an "In simple words" comment, and every important function in
 `extension/hook.js` has a plain-English comment above it.

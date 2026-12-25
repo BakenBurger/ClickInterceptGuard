@@ -11,6 +11,9 @@ Shared notes so every Claude working on this folder (VS Code, claude.ai project)
   - `data/split73/` and `data/manual30-links.csv` -> `data/site-lists/`; `SUBMISSION-README.md` -> `docs/`
 - `eval/` was not split up, because the report names scripts by path (for example `eval/calibrate.py`).
 
+## Private notes (2026-12-26, user asked)
+- `docs/PROJECT-GUIDE.md` is the user's private file and was removed from GitHub. It is in `.gitignore`: do not add it back. Don't commit personal notes to this public repo; the README and guides here are for other readers.
+
 ## Current settings (do not change without the user)
 - **Weights in use: 7:3 pilot/test split**, from `results/split73/config.json`. `extension/config.js` must hold the same H/E/V weights.
 - `extension/config.js` must also keep `"mode": "enforce"`, `"eGate": true`, `"vGate": true` and **`"hover": true`** (this setting turns on the Alt-key info tooltip). Don't regenerate config.js from config.json without adding these back.
@@ -43,7 +46,7 @@ Shared notes so every Claude working on this folder (VS Code, claude.ai project)
 - 2026-12-11 ~10 PM MYT: the user's first `manual30` run on the PC clicked only 2 of 30 links (old script gave no reason). Fixed: looser link matching, `not-clicked.csv` + screenshot with the reason, and a stand-in link (column `substituted_for`) when the sheet's link has rolled off the home page. A cloud run of the fixed script is in `results/clicktruth/manual30-cloud/` (29 clicks; vs the filled manual sheet: truth agreement 21/26, kappa 0.50, manual F1 0.824 vs automated 0.800). The PC run (`--name manual30`) should be redone with the fixed script.
 
 ## Beginner comments (added 2026-12-17)
-- Plain-English comments were added to `extension/*.js`, `eval/clicktruth.mjs`, `eval/run-bench.mjs`, `eval/calibrate.py`, `eval/calibrate_split.py` (comments only; code checked token-for-token identical). `docs/HOW-THE-CODE-WORKS.md` is the beginner walkthrough (incl. `manifest.json` explained). Line numbers in `docs/PROJECT-GUIDE.md` and `docs/CLICK-TRUTH-METHOD.md` were updated to the commented files. The user did not write most of the code: keep comments in simple English.
+- Plain-English comments were added to `extension/*.js`, `eval/clicktruth.mjs`, `eval/run-bench.mjs`, `eval/calibrate.py`, `eval/calibrate_split.py` (comments only; code checked token-for-token identical). `docs/HOW-THE-CODE-WORKS.md` is the beginner walkthrough (incl. `manifest.json` explained). Line numbers in `docs/CLICK-TRUTH-METHOD.md` were updated to the commented files. The user did not write most of the code: keep comments in simple English.
 
 ## Clean-up (2026-12-18)
 - **2026-12-21 (later, user asked): repo trimmed to the submission set (PR 9).** 111 files not needed for the report were removed again (old pre-7:3 results, results/v1, results/screenshots, fpsites test, old report scripts, run1/run2/log/screening leftovers, old manual sheets, REALWORLD-S73.md, SUMMARY-S73-ADHEAVY.md, config-old-weights.js). Kept `results/config.json` because `eval/overhead.mjs` reads it. `SUBMISSION-README.md` explains the folders. Everything removed is in git history (restore with `git checkout 8edee45 -- <path>`).
