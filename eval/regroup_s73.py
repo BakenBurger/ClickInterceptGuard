@@ -8,7 +8,7 @@ from the SAME per-click data. No site is visited again; each click keeps its own
 
   high-risk   free streaming / anime / manga / novel / APK-mod / torrent / file-hosting sites + 2 gambling sites (30)
   mainstream  the 34 mainstream sites from the old ad-heavy list + the 50 normal Tranco sites (84)
-  The 2 gambling sites (babu88q.com: casino + sportsbook; 77w19.com: online slots) are kept in high-risk (user's choice, 21 Dec).
+  The 2 gambling sites (babu88q.com: casino + sportsbook; 77w19.com: online slots) are kept in high-risk.
 
 Click truth (unchanged, same as before):
   lenient positive = an unwanted tab/redirect to another site appeared without OR with TruthClick,
@@ -16,7 +16,7 @@ Click truth (unchanged, same as before):
   strict positive  = an unwanted tab/redirect appeared without TruthClick
   predicted        = TruthClick neutralised something on that click. Normal-site clicks are negatives.
 
-Added 21 Dec 2026 (user asked to grow the test to 200 sites; high-risk first, then mainstream):
+Added 21 Dec 2026 (test grown to 200 sites; high-risk first, then mainstream):
   - new high-risk sites: adsites-s73-highrisk-batch*.json (found by eval/screen-adheavy-extra.mjs --catdomain,
     titles checked by hand; no adult, no gambling)
   - new mainstream sites: realsites-s73-mainstream-extra-p*.json (Tranco 382KL from rank 2,126 on, in rank order,

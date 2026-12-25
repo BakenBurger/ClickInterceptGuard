@@ -7,7 +7,7 @@
 // The detailed technical description follows.
 // TruthClick - automated click-truth check (the automated version of the manual check).
 //
-// For every link click it records, with evidence an examiner can re-check:
+// For every link click it records, with evidence anyone can re-check:
 //   1. the ORIGINAL href of the link, captured when the page finished parsing (DOMContentLoaded),
 //      and the href the element had at the moment of the click (an H-type rewrite shows up as a difference);
 //   2. where the click really went WITHOUT the extension: every main-frame URL of the clicked tab
@@ -103,7 +103,7 @@ const EL = path.join(ROOT, 'data', 'easylist.txt');
 if (fs.existsSync(EL)) for (const line of fs.readFileSync(EL, 'utf8').split('\n')) { const m = line.trim().match(/^\|\|([a-z0-9.-]+)\^(?:\$(.*))?$/i); if (m && !(m[2] || '').includes('domain=')) AD.add(m[1].toLowerCase()); }
 const isAd = (u) => { let h = ''; try { h = new URL(u).hostname.toLowerCase(); } catch (_) { return false; } const p = h.split('.'); for (let i = 0; i < p.length - 1; i++) if (AD.has(p.slice(i).join('.'))) return true; return false; };
 
-// The user's rule: no adult sites in any run.
+// Study rule: no adult sites in any run.
 // Safety filter: any site whose address matches this pattern is refused and never opened.
 const ADULT = /(porn|xxx|sex|adult|hentai|nsfw|xvideo|xhamster|redtube|youporn|onlyfans|camgirl|milf|erotic|nude|jav)/i;
 

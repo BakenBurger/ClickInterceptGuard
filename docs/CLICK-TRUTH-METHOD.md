@@ -8,8 +8,8 @@
 
 ## 1. The question this answers
 
-The supervisor asked whether the manual check ("click a link and see whether it jumps to a third party")
-can be automated. It can. `eval/clicktruth.mjs` is a Node.js script that drives a real Chrome browser
+Can the manual check ("click a link and see whether it jumps to a third party") be automated?
+It can. `eval/clicktruth.mjs` is a Node.js script that drives a real Chrome browser
 with Playwright. For every link it
 
 1. records the link's **original href** when the page loads,
@@ -345,7 +345,7 @@ V gate skips it → allow. → **TN**.
 
 ## 8. How correctness is verified
 
-An examiner does not have to trust the script. Every claim can be checked in four independent ways.
+Readers do not have to trust the script. Every claim can be checked in four independent ways.
 
 **(1) Generated pages are labelled by construction, and the automatic truth label is checked against
 them.** Each of the 240 generated pages was written to either hijack the click or not, so its correct label
