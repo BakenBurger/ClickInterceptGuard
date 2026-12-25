@@ -1,5 +1,5 @@
 // In simple words: this file holds TruthClick's SETTINGS. hook.js reads them when a page starts loading.
-// Do not change the numbers without the user (they must match results/1-weights-and-gates/config.json).
+// Do not change the numbers by hand (they must match results/1-weights-and-gates/config.json).
 //
 // For each module (H = changed links, E = scripts that redirect / open pop-ups, V = invisible overlays):
 //   "w"    = the weight of each indicator (0 = ignored, 1 = normal, 2 = important, 3 = very important).

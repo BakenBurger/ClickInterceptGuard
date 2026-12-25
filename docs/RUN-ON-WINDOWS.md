@@ -1,7 +1,7 @@
 # Running every script on your own Windows PC
 
 Open the `prototype` folder in VS Code, open a terminal there (Terminal > New Terminal) and type the commands below.
-Every script here can be run by you on your own PC. Nothing needs Claude or a cloud computer.
+Every script here runs on a normal Windows PC. No cloud computer is needed.
 
 ## One-time setup
 

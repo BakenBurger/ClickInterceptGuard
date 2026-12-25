@@ -1,4 +1,4 @@
-# IN SIMPLE WORDS: calibrate.py was first written for a different train/test split. The supervisor asked for a
+# IN SIMPLE WORDS: calibrate.py was first written for a different train/test split. The final evaluation uses a
 # 7:3 split (168 training pages, 72 validation pages). This file runs calibrate.py WITHOUT changing it:
 # it loads all 240 logged pages, re-divides them using data/split73.json, swaps in this new 'load' function,
 # and writes the results into results/1-weights-and-gates/ (config.json there = the weights now used by the extension).

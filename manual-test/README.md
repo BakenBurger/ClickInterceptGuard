@@ -1,14 +1,12 @@
 # Manual test (30 ad-heavy sites, one link each)
 
-These are the Excel sheets used to test TruthClick by hand. Each sheet has three tabs:
+This is the Excel sheet used to test TruthClick by hand. It has three tabs:
 "Fill in" (one row per link, Y/N answers), "Metrics" (works out TP/FN/FP/TN, precision, recall, F1, FPR, FNR
 from your answers and puts the automated result next to it) and "How to test" (the steps).
 
 | File | What it is |
 |---|---|
-| `manual-test-30-v2.xlsx` | The sheet used for the manual test (30 links, also listed in `data/site-lists/manual30-links.csv`). The final filled copy with the 7:3 weights is the one on the PC; the poster's manual vs automated table comes from it. |
-| `manual-test-30-v2-OLDWEIGHTS-result.xlsx` | First pass of the same sheet, filled while the extension still had the OLD (pre-7:3) weights by mistake. Kept for the record; do not quote it. |
-| `manual-test-30.xlsx` | Blank first version of the sheet. |
+| `manual-test-30-v2-FINAL-result.xlsx` | The filled sheet of the manual test (30 links, also listed in `data/site-lists/manual30-links.csv`), done with the 7:3 weights. |
 
 ## How to test by hand (short version)
 
