@@ -24,7 +24,7 @@ Looking for one file? See `START-HERE.md`.
 | `eval/overhead.mjs` | Runtime overhead on the generated benign pages (reads `results/5-overhead/config.json`, the earlier configuration). |
 | `eval/clicktruth.mjs`, `eval/compare_manual.py` | Automated click-truth check (the automated version of the manual test) and the manual-vs-automated comparison. Method: `docs/CLICK-TRUTH-METHOD.md`. |
 | `manual-test/` | The Excel sheets of the manual test (30 ad-heavy sites); `manual-test-30-v2-FINAL-result.xlsx` is the filled one with the 7:3 weights. See `manual-test/README.md`. |
-| `docs/` | `RUN-ON-WINDOWS.md` (how to run every script on your own Windows PC), `HOW-THE-CODE-WORKS.md` (plain-English walkthrough of one click, and `manifest.json` explained line by line, since JSON cannot hold comments), `CLICK-TRUTH-METHOD.md` (final-report write-up), `PROJECT-GUIDE.md` (presentation/viva guide). |
+| `docs/` | `RUN-ON-WINDOWS.md` (how to run every script on your own Windows PC), `HOW-THE-CODE-WORKS.md` (plain-English walkthrough of one click, and `manifest.json` explained line by line, since JSON cannot hold comments), `CLICK-TRUTH-METHOD.md` (final-report write-up). |
 | `eval/realsites.mjs` | Mainstream-site run (Tranco sites in rank order): false alarms, breakage (with vs without), page-load and memory overhead. |
 | `baselines/` | Not included (third-party code): download the CRX files from the Chrome Web Store, see below. |
 | `results/` | All results, in six numbered folders. `START-HERE.md` lists which file to open for what. |
